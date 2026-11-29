@@ -18,17 +18,17 @@
     "authorization": "not_verified",
     "playback": "not_tested",
     "validation": {
-      "connection_error": 40,
+      "connection_error": 37,
       "dns_error": 27,
       "forbidden_or_geo_restricted": 42,
       "http_error": 70,
       "not_found": 23,
-      "reachable_hls": 186,
+      "reachable_hls": 187,
       "reachable_non_hls": 9,
       "server_error": 4,
-      "timeout": 54
+      "timeout": 56
     },
-    "validation_checked_at": "2026-11-29T16:18:19+00:00",
+    "validation_checked_at": "2026-11-29T17:09:02+00:00",
     "recovery": {
       "checked": 5,
       "result_connection_error": 1,
@@ -108,7 +108,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:19+00:00",
+            "checked_at": "2026-11-29T17:09:02+00:00",
             "http_status": 200,
             "final_url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8",
             "result": "reachable_hls",
@@ -130,7 +130,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:18:19+00:00",
+            "checked_at": "2026-11-29T17:09:02+00:00",
             "http_status": 404,
             "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-8155/ngrp:LVW8155_41E1ciuCvO_all/playlist.m3u8",
             "result": "not_found",
@@ -221,7 +221,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:19+00:00",
+            "checked_at": "2026-11-29T17:09:02+00:00",
             "http_status": 206,
             "final_url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8",
             "result": "reachable_hls",
@@ -330,7 +330,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:19+00:00",
+            "checked_at": "2026-11-29T17:09:02+00:00",
             "http_status": 200,
             "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8",
             "result": "reachable_hls",
@@ -423,7 +423,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:19+00:00",
+            "checked_at": "2026-11-29T17:09:02+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -454,7 +454,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:19+00:00",
+            "checked_at": "2026-11-29T17:09:02+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -554,7 +554,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:19+00:00",
+            "checked_at": "2026-11-29T17:09:02+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/AGRO_CANAL/index.m3u8",
             "result": "http_error",
@@ -583,7 +583,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:19+00:00",
+            "checked_at": "2026-11-29T17:09:02+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/AGRO_CANAL/index.m3u8",
             "result": "http_error",
@@ -612,7 +612,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:19+00:00",
+            "checked_at": "2026-11-29T17:09:03+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -641,7 +641,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:19+00:00",
+            "checked_at": "2026-11-29T17:09:03+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/agro_canal/index.m3u8",
             "result": "reachable_hls",
@@ -661,7 +661,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:18:19+00:00",
+            "checked_at": "2026-11-29T17:09:03+00:00",
             "http_status": 404,
             "final_url": "https://aovivo.equipea.com.br:5443/aovivort/streams/pshRLrnv6isXq7RG4747567774043229.m3u8",
             "result": "not_found",
@@ -758,7 +758,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:19+00:00",
+            "checked_at": "2026-11-29T17:09:03+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/AGROMAIS/index.m3u8",
             "result": "http_error",
@@ -787,7 +787,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:19+00:00",
+            "checked_at": "2026-11-29T17:09:03+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -816,7 +816,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:20+00:00",
+            "checked_at": "2026-11-29T17:09:03+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -845,7 +845,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:20+00:00",
+            "checked_at": "2026-11-29T17:09:03+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/AGROMAIS/index.m3u8",
             "result": "http_error",
@@ -874,7 +874,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:20+00:00",
+            "checked_at": "2026-11-29T17:09:03+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/AGRO_MAIS/index.m3u8",
             "result": "reachable_hls",
@@ -974,7 +974,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:20+00:00",
+            "checked_at": "2026-11-29T17:09:03+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -1074,7 +1074,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:20+00:00",
+            "checked_at": "2026-11-29T17:09:04+00:00",
             "http_status": 206,
             "final_url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8",
             "result": "reachable_hls",
@@ -1167,7 +1167,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:20+00:00",
+            "checked_at": "2026-11-29T17:09:04+00:00",
             "http_status": 200,
             "final_url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8",
             "result": "reachable_hls",
@@ -1258,7 +1258,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:20+00:00",
+            "checked_at": "2026-11-29T17:09:04+00:00",
             "http_status": 200,
             "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8",
             "result": "reachable_hls",
@@ -1349,7 +1349,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:21+00:00",
+            "checked_at": "2026-11-29T17:09:04+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/ARTE1/index.m3u8",
             "result": "http_error",
@@ -1378,7 +1378,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:21+00:00",
+            "checked_at": "2026-11-29T17:09:04+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -1407,7 +1407,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:21+00:00",
+            "checked_at": "2026-11-29T17:09:04+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/ARTE1/index.m3u8",
             "result": "http_error",
@@ -1436,7 +1436,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:21+00:00",
+            "checked_at": "2026-11-29T17:09:04+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/ARTE_1/index.m3u8",
             "result": "reachable_hls",
@@ -1539,7 +1539,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:21+00:00",
+            "checked_at": "2026-11-29T17:09:05+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -1641,7 +1641,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:21+00:00",
+            "checked_at": "2026-11-29T17:09:05+00:00",
             "http_status": 206,
             "final_url": "https://awtv.nuvemplay.live/hls/stream.m3u8",
             "result": "reachable_hls",
@@ -1733,7 +1733,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:22+00:00",
+            "checked_at": "2026-11-29T17:09:05+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/AXN/index.m3u8",
             "result": "reachable_hls",
@@ -1762,7 +1762,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:22+00:00",
+            "checked_at": "2026-11-29T17:09:05+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -1862,7 +1862,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:22+00:00",
+            "checked_at": "2026-11-29T17:09:05+00:00",
             "http_status": 403,
             "final_url": "http://170.84.165.204/BAND_HD/index.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -1882,7 +1882,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:18:22+00:00",
+            "checked_at": "2026-11-29T17:09:05+00:00",
             "http_status": 404,
             "final_url": "https://media.cdntvms.com.br/band_sat/index.m3u8",
             "result": "not_found",
@@ -1982,7 +1982,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:22+00:00",
+            "checked_at": "2026-11-29T17:09:05+00:00",
             "http_status": 403,
             "final_url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -2002,7 +2002,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:23+00:00",
+            "checked_at": "2026-11-29T17:09:06+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/BAND_SPORTS/index.m3u8",
             "result": "http_error",
@@ -2031,7 +2031,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:23+00:00",
+            "checked_at": "2026-11-29T17:09:06+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/BAND_SPORTS/index.m3u8",
             "result": "reachable_hls",
@@ -2060,7 +2060,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:24+00:00",
+            "checked_at": "2026-11-29T17:09:06+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -2163,7 +2163,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:24+00:00",
+            "checked_at": "2026-11-29T17:09:06+00:00",
             "http_status": 403,
             "final_url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -2183,7 +2183,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:24+00:00",
+            "checked_at": "2026-11-29T17:09:06+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/BAND_NEWS/index.m3u8",
             "result": "http_error",
@@ -2212,7 +2212,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:24+00:00",
+            "checked_at": "2026-11-29T17:09:07+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -2241,7 +2241,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:24+00:00",
+            "checked_at": "2026-11-29T17:09:07+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/BAND_NEWS/index.m3u8",
             "result": "http_error",
@@ -2270,7 +2270,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:25+00:00",
+            "checked_at": "2026-11-29T17:09:07+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/BAND_NEWS/index.m3u8",
             "result": "reachable_hls",
@@ -2299,7 +2299,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:25+00:00",
+            "checked_at": "2026-11-29T17:09:07+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -2402,7 +2402,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:25+00:00",
+            "checked_at": "2026-11-29T17:09:07+00:00",
             "http_status": 206,
             "final_url": "https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8",
             "result": "reachable_hls",
@@ -2494,7 +2494,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:26+00:00",
+            "checked_at": "2026-11-29T17:09:08+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -2594,7 +2594,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:26+00:00",
+            "checked_at": "2026-11-29T17:09:08+00:00",
             "http_status": 403,
             "final_url": "https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -2694,7 +2694,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:26+00:00",
+            "checked_at": "2026-11-29T17:09:08+00:00",
             "http_status": 200,
             "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
             "result": "reachable_hls",
@@ -2783,7 +2783,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:27+00:00",
+            "checked_at": "2026-11-29T17:09:09+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -2886,7 +2886,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:18:27+00:00",
+            "checked_at": "2026-11-29T17:09:09+00:00",
             "http_status": 404,
             "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/playlist.m3u8",
             "result": "not_found",
@@ -2977,7 +2977,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:27+00:00",
+            "checked_at": "2026-11-29T17:09:10+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -3078,7 +3078,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:27+00:00",
+            "checked_at": "2026-11-29T17:09:10+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -3109,7 +3109,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:27+00:00",
+            "checked_at": "2026-11-29T17:09:10+00:00",
             "http_status": 206,
             "final_url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
             "result": "reachable_hls",
@@ -3210,7 +3210,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:27+00:00",
+            "checked_at": "2026-11-29T17:09:10+00:00",
             "http_status": 200,
             "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8",
             "result": "reachable_hls",
@@ -3301,7 +3301,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:28+00:00",
+            "checked_at": "2026-11-29T17:09:11+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/CANAL_DO_BOI/index.m3u8",
             "result": "http_error",
@@ -3330,7 +3330,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:28+00:00",
+            "checked_at": "2026-11-29T17:09:11+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/CANAL_DO_BOI/index.m3u8",
             "result": "http_error",
@@ -3359,7 +3359,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:28+00:00",
+            "checked_at": "2026-11-29T17:09:11+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/CANAL_DO_BOI/index.m3u8",
             "result": "reachable_hls",
@@ -3388,7 +3388,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:28+00:00",
+            "checked_at": "2026-11-29T17:09:11+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -3417,7 +3417,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:28+00:00",
+            "checked_at": "2026-11-29T17:09:11+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/canal_do_boi/index.m3u8",
             "result": "reachable_hls",
@@ -3506,7 +3506,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:28+00:00",
+            "checked_at": "2026-11-29T17:09:11+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -3608,7 +3608,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:28+00:00",
+            "checked_at": "2026-11-29T17:09:11+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -3708,7 +3708,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:28+00:00",
+            "checked_at": "2026-11-29T17:09:11+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/CANAL_EDUCACAO/index.m3u8",
             "result": "http_error",
@@ -3737,7 +3737,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:28+00:00",
+            "checked_at": "2026-11-29T17:09:11+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -3766,7 +3766,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:28+00:00",
+            "checked_at": "2026-11-29T17:09:11+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/CANAL_EDUCACAO/index.m3u8",
             "result": "http_error",
@@ -3795,7 +3795,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:28+00:00",
+            "checked_at": "2026-11-29T17:09:12+00:00",
             "http_status": 200,
             "final_url": "https://canaleducacao-stream.ebc.com.br/index.m3u8",
             "result": "reachable_hls",
@@ -3892,7 +3892,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:28+00:00",
+            "checked_at": "2026-11-29T17:09:12+00:00",
             "http_status": 200,
             "final_url": "https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8",
             "result": "reachable_hls",
@@ -3990,7 +3990,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:29+00:00",
+            "checked_at": "2026-11-29T17:09:12+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/FUTURA/index.m3u8",
             "result": "http_error",
@@ -4019,7 +4019,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:29+00:00",
+            "checked_at": "2026-11-29T17:09:12+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/FUTURA/index.m3u8",
             "result": "reachable_hls",
@@ -4048,7 +4048,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:29+00:00",
+            "checked_at": "2026-11-29T17:09:12+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/futura/index.m3u8",
             "result": "reachable_hls",
@@ -4139,7 +4139,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:29+00:00",
+            "checked_at": "2026-11-29T17:09:12+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -4168,7 +4168,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:29+00:00",
+            "checked_at": "2026-11-29T17:09:12+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/TV_BRASIL_2/index.m3u8",
             "result": "http_error",
@@ -4197,7 +4197,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:29+00:00",
+            "checked_at": "2026-11-29T17:09:12+00:00",
             "http_status": 200,
             "final_url": "https://canalgov-stream.ebc.com.br/index.m3u8",
             "result": "reachable_hls",
@@ -4288,7 +4288,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:29+00:00",
+            "checked_at": "2026-11-29T17:09:12+00:00",
             "http_status": 400,
             "final_url": "https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8",
             "result": "http_error",
@@ -4388,7 +4388,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:29+00:00",
+            "checked_at": "2026-11-29T17:09:12+00:00",
             "http_status": 206,
             "final_url": "https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8",
             "result": "reachable_hls",
@@ -4482,7 +4482,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:30+00:00",
+            "checked_at": "2026-11-29T17:09:12+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -4582,7 +4582,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:30+00:00",
+            "checked_at": "2026-11-29T17:09:13+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -4611,7 +4611,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:30+00:00",
+            "checked_at": "2026-11-29T17:09:13+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/canal_rural/index.m3u8",
             "result": "reachable_hls",
@@ -4710,7 +4710,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:30+00:00",
+            "checked_at": "2026-11-29T17:09:13+00:00",
             "http_status": 403,
             "final_url": "https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -4732,7 +4732,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:30+00:00",
+            "checked_at": "2026-11-29T17:09:13+00:00",
             "http_status": 503,
             "final_url": "https://arkyvbre1g.zoeweb.tv/fiocruz/fiocruz.stream/playlist.m3u8",
             "result": "server_error",
@@ -4844,7 +4844,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:30+00:00",
+            "checked_at": "2026-11-29T17:09:13+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -4944,7 +4944,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:30+00:00",
+            "checked_at": "2026-11-29T17:09:14+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -5044,7 +5044,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:31+00:00",
+            "checked_at": "2026-11-29T17:09:14+00:00",
             "http_status": 200,
             "final_url": "https://video24.mais.uol.com.br/live/6146.m3u8",
             "result": "reachable_hls",
@@ -5135,7 +5135,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:31+00:00",
+            "checked_at": "2026-11-29T17:09:14+00:00",
             "http_status": 206,
             "final_url": "https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8",
             "result": "reachable_hls",
@@ -5228,7 +5228,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:31+00:00",
+            "checked_at": "2026-11-29T17:09:15+00:00",
             "http_status": 206,
             "final_url": "https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8",
             "result": "reachable_hls",
@@ -5321,7 +5321,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:32+00:00",
+            "checked_at": "2026-11-29T17:09:15+00:00",
             "http_status": 206,
             "final_url": "https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8",
             "result": "reachable_hls",
@@ -5412,7 +5412,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:32+00:00",
+            "checked_at": "2026-11-29T17:09:15+00:00",
             "http_status": 403,
             "final_url": "http://138.204.86.4:8080/CAZE_TV/playlist.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -5503,7 +5503,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:32+00:00",
+            "checked_at": "2026-11-29T17:09:16+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/CHEF_TV/index.m3u8",
             "result": "http_error",
@@ -5603,7 +5603,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:33+00:00",
+            "checked_at": "2026-11-29T17:09:16+00:00",
             "http_status": 206,
             "final_url": "https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8",
             "result": "reachable_hls",
@@ -5694,7 +5694,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:33+00:00",
+            "checked_at": "2026-11-29T17:09:16+00:00",
             "http_status": 200,
             "final_url": "https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8",
             "result": "reachable_hls",
@@ -5714,7 +5714,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:33+00:00",
+            "checked_at": "2026-11-29T17:09:16+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -5814,7 +5814,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:33+00:00",
+            "checked_at": "2026-11-29T17:09:16+00:00",
             "http_status": 200,
             "final_url": "https://play.redecinturaoverde.com.br/playlist.m3u8",
             "result": "reachable_non_hls",
@@ -5914,7 +5914,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:33+00:00",
+            "checked_at": "2026-11-29T17:09:16+00:00",
             "http_status": 206,
             "final_url": "https://stmv1.srvif.com/classique/classique/playlist.m3u8",
             "result": "reachable_hls",
@@ -6005,7 +6005,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:33+00:00",
+            "checked_at": "2026-11-29T17:09:16+00:00",
             "http_status": 206,
             "final_url": "https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8",
             "result": "reachable_hls",
@@ -6099,7 +6099,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:33+00:00",
+            "checked_at": "2026-11-29T17:09:17+00:00",
             "http_status": 206,
             "final_url": "https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8",
             "result": "reachable_hls",
@@ -6121,7 +6121,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:34+00:00",
+            "checked_at": "2026-11-29T17:09:17+00:00",
             "http_status": 206,
             "final_url": "https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8",
             "result": "reachable_hls",
@@ -6212,7 +6212,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:34+00:00",
+            "checked_at": "2026-11-29T17:09:17+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -6315,7 +6315,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:34+00:00",
+            "checked_at": "2026-11-29T17:09:17+00:00",
             "http_status": 206,
             "final_url": "https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8",
             "result": "reachable_hls",
@@ -6409,7 +6409,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:34+00:00",
+            "checked_at": "2026-11-29T17:09:17+00:00",
             "http_status": 206,
             "final_url": "https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8",
             "result": "reachable_hls",
@@ -6429,7 +6429,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:34+00:00",
+            "checked_at": "2026-11-29T17:09:18+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -6532,7 +6532,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:35+00:00",
+            "checked_at": "2026-11-29T17:09:18+00:00",
             "http_status": 206,
             "final_url": "https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8",
             "result": "reachable_hls",
@@ -6632,7 +6632,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:35+00:00",
+            "checked_at": "2026-11-29T17:09:18+00:00",
             "http_status": 206,
             "final_url": "https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8",
             "result": "reachable_hls",
@@ -6724,7 +6724,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:35+00:00",
+            "checked_at": "2026-11-29T17:09:18+00:00",
             "http_status": 200,
             "final_url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8",
             "result": "reachable_hls",
@@ -6832,7 +6832,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:35+00:00",
+            "checked_at": "2026-11-29T17:09:18+00:00",
             "http_status": 403,
             "final_url": "http://170.84.165.204/CANAL_21_HD/index.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -6854,7 +6854,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:35+00:00",
+            "checked_at": "2026-11-29T17:09:19+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -6967,7 +6967,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:35+00:00",
+            "checked_at": "2026-11-29T17:09:19+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -6996,7 +6996,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:35+00:00",
+            "checked_at": "2026-11-29T17:09:19+00:00",
             "http_status": 206,
             "final_url": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8",
             "result": "reachable_hls",
@@ -7087,7 +7087,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:35+00:00",
+            "checked_at": "2026-11-29T17:09:19+00:00",
             "http_status": 206,
             "final_url": "https://br.conectmy.com.br/DespertarTV/index.m3u8",
             "result": "reachable_hls",
@@ -7178,7 +7178,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:36+00:00",
+            "checked_at": "2026-11-29T17:09:19+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/ZOOMOO_KIDS/index.m3u8",
             "result": "http_error",
@@ -7207,7 +7207,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:36+00:00",
+            "checked_at": "2026-11-29T17:09:19+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/ZOOMOO/index.m3u8",
             "result": "http_error",
@@ -7236,7 +7236,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:36+00:00",
+            "checked_at": "2026-11-29T17:09:20+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/zoomoo/index.m3u8",
             "result": "reachable_hls",
@@ -7327,7 +7327,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:37+00:00",
+            "checked_at": "2026-11-29T17:09:20+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -7356,7 +7356,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:37+00:00",
+            "checked_at": "2026-11-29T17:09:20+00:00",
             "http_status": 206,
             "final_url": "https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8",
             "result": "reachable_hls",
@@ -7447,7 +7447,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:37+00:00",
+            "checked_at": "2026-11-29T17:09:20+00:00",
             "http_status": 206,
             "final_url": "https://stmv1.srvsite.com/ely/ely/playlist.m3u8",
             "result": "reachable_hls",
@@ -7547,7 +7547,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:37+00:00",
+            "checked_at": "2026-11-29T17:09:20+00:00",
             "http_status": 200,
             "final_url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
             "result": "reachable_hls",
@@ -7567,7 +7567,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:37+00:00",
+            "checked_at": "2026-11-29T17:09:20+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -7670,7 +7670,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:37+00:00",
+            "checked_at": "2026-11-29T17:09:20+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -7699,7 +7699,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:37+00:00",
+            "checked_at": "2026-11-29T17:09:21+00:00",
             "http_status": 200,
             "final_url": "http://181.78.197.59:8000/play/a081/index.m3u8",
             "result": "reachable_hls",
@@ -7793,7 +7793,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:38+00:00",
+            "checked_at": "2026-11-29T17:09:21+00:00",
             "http_status": 200,
             "final_url": "http://181.78.197.59:8000/play/a07n/index.m3u8",
             "result": "reachable_hls",
@@ -7887,7 +7887,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:38+00:00",
+            "checked_at": "2026-11-29T17:09:21+00:00",
             "http_status": 200,
             "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
             "result": "reachable_hls",
@@ -7907,7 +7907,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:38+00:00",
+            "checked_at": "2026-11-29T17:09:21+00:00",
             "http_status": 403,
             "final_url": "https://video01.logicahost.com.br/ypetv/ypetv/playlist.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -8007,7 +8007,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:38+00:00",
+            "checked_at": "2026-11-29T17:09:21+00:00",
             "http_status": 206,
             "final_url": "https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8",
             "result": "reachable_hls",
@@ -8098,7 +8098,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:18:39+00:00",
+            "checked_at": "2026-11-29T17:09:21+00:00",
             "http_status": 404,
             "final_url": "http://190.128.214.97:64333/play/a006/index.m3u8",
             "result": "not_found",
@@ -8118,7 +8118,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:39+00:00",
+            "checked_at": "2026-11-29T17:09:22+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/FISH_TV/index.m3u8",
             "result": "http_error",
@@ -8147,7 +8147,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:39+00:00",
+            "checked_at": "2026-11-29T17:09:22+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/FISH_TV/index.m3u8",
             "result": "http_error",
@@ -8176,7 +8176,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:39+00:00",
+            "checked_at": "2026-11-29T17:09:22+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/FISH_TV/index.m3u8",
             "result": "reachable_hls",
@@ -8276,7 +8276,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:39+00:00",
+            "checked_at": "2026-11-29T17:09:22+00:00",
             "http_status": 206,
             "final_url": "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8",
             "result": "reachable_hls",
@@ -8298,7 +8298,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:39+00:00",
+            "checked_at": "2026-11-29T17:09:22+00:00",
             "http_status": 206,
             "final_url": "http://flash.softhost.com.br:1935/fonte/fontetv/live.m3u8",
             "result": "reachable_hls",
@@ -8389,7 +8389,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:18:39+00:00",
+            "checked_at": "2026-11-29T17:09:22+00:00",
             "http_status": 404,
             "final_url": "https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8",
             "result": "not_found",
@@ -8480,7 +8480,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:40+00:00",
+            "checked_at": "2026-11-29T17:09:22+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -8580,7 +8580,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:40+00:00",
+            "checked_at": "2026-11-29T17:09:22+00:00",
             "http_status": 206,
             "final_url": "https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8",
             "result": "reachable_hls",
@@ -8600,7 +8600,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:40+00:00",
+            "checked_at": "2026-11-29T17:09:23+00:00",
             "http_status": 206,
             "final_url": "https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8",
             "result": "reachable_hls",
@@ -8691,7 +8691,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:40+00:00",
+            "checked_at": "2026-11-29T17:09:23+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -8793,7 +8793,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:40+00:00",
+            "checked_at": "2026-11-29T17:09:23+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -8893,7 +8893,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:40+00:00",
+            "checked_at": "2026-11-29T17:09:23+00:00",
             "http_status": 200,
             "final_url": "http://79.127.238.228:14093",
             "result": "reachable_non_hls",
@@ -8993,7 +8993,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:40+00:00",
+            "checked_at": "2026-11-29T17:09:23+00:00",
             "http_status": 200,
             "final_url": "http://79.127.238.228:14455",
             "result": "reachable_non_hls",
@@ -9011,14 +9011,14 @@
           "source_file": "streams/br.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "connection_error",
+          "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:40+00:00",
+            "checked_at": "2026-11-29T17:09:23+00:00",
             "http_status": null,
             "final_url": null,
-            "result": "connection_error",
+            "result": "timeout",
             "hls_status": "not_confirmed",
-            "detail": "[Errno 113] No route to host",
+            "detail": "connection_timeout",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
@@ -9114,7 +9114,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:40+00:00",
+            "checked_at": "2026-11-29T17:09:23+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -9216,7 +9216,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:18:40+00:00",
+            "checked_at": "2026-11-29T17:09:23+00:00",
             "http_status": 404,
             "final_url": "https://vs20.live.opencaster.com/globiosat_73a904af/index.m3u8",
             "result": "not_found",
@@ -9305,14 +9305,14 @@
           "source_file": "streams/br.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "connection_error",
+          "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:40+00:00",
+            "checked_at": "2026-11-29T17:09:23+00:00",
             "http_status": null,
             "final_url": null,
-            "result": "connection_error",
+            "result": "timeout",
             "hls_status": "not_confirmed",
-            "detail": "[Errno 113] No route to host",
+            "detail": "connection_timeout",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
@@ -9407,7 +9407,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:41+00:00",
+            "checked_at": "2026-11-29T17:09:26+00:00",
             "http_status": 206,
             "final_url": "https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8",
             "result": "reachable_hls",
@@ -9503,7 +9503,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:41+00:00",
+            "checked_at": "2026-11-29T17:09:26+00:00",
             "http_status": 206,
             "final_url": "https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8",
             "result": "reachable_hls",
@@ -9599,7 +9599,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:41+00:00",
+            "checked_at": "2026-11-29T17:09:26+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -9628,7 +9628,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:41+00:00",
+            "checked_at": "2026-11-29T17:09:28+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/HISTORY/index.m3u8",
             "result": "reachable_hls",
@@ -9728,7 +9728,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:41+00:00",
+            "checked_at": "2026-11-29T17:09:28+00:00",
             "http_status": 206,
             "final_url": "https://igrejamundial.nuvemplay.live/hls/stream.m3u8",
             "result": "reachable_hls",
@@ -9821,7 +9821,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:42+00:00",
+            "checked_at": "2026-11-29T17:09:28+00:00",
             "http_status": 206,
             "final_url": "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8",
             "result": "reachable_hls",
@@ -9912,7 +9912,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:42+00:00",
+            "checked_at": "2026-11-29T17:09:28+00:00",
             "http_status": 206,
             "final_url": "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8",
             "result": "reachable_hls",
@@ -10003,7 +10003,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:42+00:00",
+            "checked_at": "2026-11-29T17:09:28+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -10032,7 +10032,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:43+00:00",
+            "checked_at": "2026-11-29T17:09:28+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/jp_news/index.m3u8",
             "result": "reachable_hls",
@@ -10054,7 +10054,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:43+00:00",
+            "checked_at": "2026-11-29T17:09:28+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -10160,7 +10160,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:43+00:00",
+            "checked_at": "2026-11-29T17:09:28+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -10260,7 +10260,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:43+00:00",
+            "checked_at": "2026-11-29T17:09:28+00:00",
             "http_status": 206,
             "final_url": "https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -10335,7 +10335,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:43+00:00",
+            "checked_at": "2026-11-29T17:09:29+00:00",
             "http_status": 206,
             "final_url": "https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -10410,7 +10410,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:44+00:00",
+            "checked_at": "2026-11-29T17:09:29+00:00",
             "http_status": 206,
             "final_url": "https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8",
             "result": "reachable_hls",
@@ -10499,7 +10499,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:44+00:00",
+            "checked_at": "2026-11-29T17:09:29+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -10599,7 +10599,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:44+00:00",
+            "checked_at": "2026-11-29T17:09:29+00:00",
             "http_status": 206,
             "final_url": "https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8",
             "result": "reachable_hls",
@@ -10698,7 +10698,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:44+00:00",
+            "checked_at": "2026-11-29T17:09:29+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -10798,7 +10798,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:44+00:00",
+            "checked_at": "2026-11-29T17:09:29+00:00",
             "http_status": 206,
             "final_url": "https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8",
             "result": "reachable_hls",
@@ -10889,7 +10889,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:44+00:00",
+            "checked_at": "2026-11-29T17:09:29+00:00",
             "http_status": 200,
             "final_url": "https://play.mbcbrasil.tv.br/playlist.m3u8",
             "result": "reachable_non_hls",
@@ -10991,7 +10991,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:45+00:00",
+            "checked_at": "2026-11-29T17:09:29+00:00",
             "http_status": 403,
             "final_url": "https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -11091,7 +11091,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:45+00:00",
+            "checked_at": "2026-11-29T17:09:29+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/MUSIC/index.m3u8",
             "result": "http_error",
@@ -11120,7 +11120,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:45+00:00",
+            "checked_at": "2026-11-29T17:09:30+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -11223,7 +11223,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:45+00:00",
+            "checked_at": "2026-11-29T17:09:30+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -11326,7 +11326,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:45+00:00",
+            "checked_at": "2026-11-29T17:09:30+00:00",
             "http_status": 206,
             "final_url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
             "result": "reachable_hls",
@@ -11417,7 +11417,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:45+00:00",
+            "checked_at": "2026-11-29T17:09:30+00:00",
             "http_status": 218,
             "final_url": "https://x1colegal.com/hls/stream.m3u8",
             "result": "http_error",
@@ -11521,7 +11521,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:45+00:00",
+            "checked_at": "2026-11-29T17:09:30+00:00",
             "http_status": 206,
             "final_url": "http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8",
             "result": "reachable_hls",
@@ -11610,7 +11610,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:45+00:00",
+            "checked_at": "2026-11-29T17:09:30+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/NOVO_TEMPO/index.m3u8",
             "result": "http_error",
@@ -11639,7 +11639,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:45+00:00",
+            "checked_at": "2026-11-29T17:09:30+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/NOVO_TEMPO/index.m3u8",
             "result": "http_error",
@@ -11668,7 +11668,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:45+00:00",
+            "checked_at": "2026-11-29T17:09:30+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/novo_tempo/index.m3u8",
             "result": "reachable_hls",
@@ -11751,7 +11751,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:45+00:00",
+            "checked_at": "2026-11-29T17:09:30+00:00",
             "http_status": 206,
             "final_url": "https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8",
             "result": "reachable_hls",
@@ -11850,7 +11850,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:45+00:00",
+            "checked_at": "2026-11-29T17:09:30+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -11942,7 +11942,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:45+00:00",
+            "checked_at": "2026-11-29T17:09:30+00:00",
             "http_status": 206,
             "final_url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8",
             "result": "reachable_hls",
@@ -12034,7 +12034,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:45+00:00",
+            "checked_at": "2026-11-29T17:09:30+00:00",
             "http_status": 200,
             "final_url": "https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8",
             "result": "reachable_hls",
@@ -12125,7 +12125,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:46+00:00",
+            "checked_at": "2026-11-29T17:09:30+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/PLAY_TV/index.m3u8",
             "result": "http_error",
@@ -12154,7 +12154,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:46+00:00",
+            "checked_at": "2026-11-29T17:09:30+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -12183,7 +12183,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:46+00:00",
+            "checked_at": "2026-11-29T17:09:31+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/PLAY_TV/index.m3u8",
             "result": "http_error",
@@ -12212,7 +12212,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:46+00:00",
+            "checked_at": "2026-11-29T17:09:31+00:00",
             "http_status": 206,
             "final_url": "https://isaocorp.cloudecast.com/playtv/index.m3u8",
             "result": "reachable_hls",
@@ -12301,7 +12301,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:46+00:00",
+            "checked_at": "2026-11-29T17:09:31+00:00",
             "http_status": 200,
             "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
             "result": "reachable_hls",
@@ -12392,7 +12392,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:46+00:00",
+            "checked_at": "2026-11-29T17:09:31+00:00",
             "http_status": 206,
             "final_url": "https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8",
             "result": "reachable_hls",
@@ -12475,7 +12475,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:46+00:00",
+            "checked_at": "2026-11-29T17:09:31+00:00",
             "http_status": 206,
             "final_url": "http://200.194.238.229:8383/live/primer/playlist.m3u8",
             "result": "reachable_hls",
@@ -12566,7 +12566,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:46+00:00",
+            "checked_at": "2026-11-29T17:09:31+00:00",
             "http_status": 200,
             "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8",
             "result": "reachable_hls",
@@ -12658,7 +12658,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:46+00:00",
+            "checked_at": "2026-11-29T17:09:31+00:00",
             "http_status": 403,
             "final_url": "https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -12758,7 +12758,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:46+00:00",
+            "checked_at": "2026-11-29T17:09:31+00:00",
             "http_status": 403,
             "final_url": "http://170.84.165.204/Record_HD/index.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -12778,7 +12778,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:18:47+00:00",
+            "checked_at": "2026-11-29T17:09:31+00:00",
             "http_status": 404,
             "final_url": "https://media.cdntvms.com.br/record_nacional_sat/index.m3u8",
             "result": "not_found",
@@ -12807,7 +12807,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:47+00:00",
+            "checked_at": "2026-11-29T17:09:31+00:00",
             "http_status": 200,
             "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8",
             "result": "reachable_hls",
@@ -12901,7 +12901,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:47+00:00",
+            "checked_at": "2026-11-29T17:09:31+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/RECORD_NEWS/index.m3u8",
             "result": "http_error",
@@ -12930,7 +12930,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:47+00:00",
+            "checked_at": "2026-11-29T17:09:32+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -12959,7 +12959,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:47+00:00",
+            "checked_at": "2026-11-29T17:09:32+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/RECORD_NEWS/index.m3u8",
             "result": "http_error",
@@ -12988,7 +12988,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:47+00:00",
+            "checked_at": "2026-11-29T17:09:32+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/RECORD_NEWS/index.m3u8",
             "result": "reachable_hls",
@@ -13017,7 +13017,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:47+00:00",
+            "checked_at": "2026-11-29T17:09:32+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -13046,7 +13046,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:48+00:00",
+            "checked_at": "2026-11-29T17:09:32+00:00",
             "http_status": 403,
             "final_url": "http://170.84.165.204/Record_news/index.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -13066,7 +13066,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:48+00:00",
+            "checked_at": "2026-11-29T17:09:32+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/record_news/index.m3u8",
             "result": "reachable_hls",
@@ -13086,7 +13086,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:48+00:00",
+            "checked_at": "2026-11-29T17:09:32+00:00",
             "http_status": 206,
             "final_url": "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8",
             "result": "reachable_hls",
@@ -13106,7 +13106,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:48+00:00",
+            "checked_at": "2026-11-29T17:09:32+00:00",
             "http_status": 400,
             "final_url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2116",
             "result": "http_error",
@@ -13137,7 +13137,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:48+00:00",
+            "checked_at": "2026-11-29T17:09:32+00:00",
             "http_status": 403,
             "final_url": "https://playplusnews-lh.akamaihd.net/i/pp_nws@377849/master.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -13233,7 +13233,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:48+00:00",
+            "checked_at": "2026-11-29T17:09:32+00:00",
             "http_status": 403,
             "final_url": "https://playpluspa-lh.akamaihd.net/i/pp_pa@377468/index_720_av-p.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -13327,7 +13327,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:48+00:00",
+            "checked_at": "2026-11-29T17:09:32+00:00",
             "http_status": 403,
             "final_url": "https://playplusbsa-lh.akamaihd.net/i/pp_bsa@377860/index_720_av-p.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -13421,7 +13421,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:48+00:00",
+            "checked_at": "2026-11-29T17:09:32+00:00",
             "http_status": 403,
             "final_url": "https://playplusgoya-lh.akamaihd.net/i/pp_gna@377833/index_720_av-p.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -13515,7 +13515,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:48+00:00",
+            "checked_at": "2026-11-29T17:09:33+00:00",
             "http_status": 403,
             "final_url": "https://playplussdr-lh.akamaihd.net/i/pp_sdr@377858/index_720_av-b.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -13609,7 +13609,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:48+00:00",
+            "checked_at": "2026-11-29T17:09:33+00:00",
             "http_status": 403,
             "final_url": "https://playplusrjo-lh.akamaihd.net/i/pp_rj@377859/index_720_av-p.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -13703,7 +13703,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:48+00:00",
+            "checked_at": "2026-11-29T17:09:33+00:00",
             "http_status": 403,
             "final_url": "https://playpluspoa-lh.akamaihd.net/i/pp_poa@377864/index_720_av-p.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -13797,7 +13797,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:48+00:00",
+            "checked_at": "2026-11-29T17:09:33+00:00",
             "http_status": 403,
             "final_url": "https://playplusspo-lh.akamaihd.net/i/pp_sp@350176/index_720_av-p.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -13889,7 +13889,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:48+00:00",
+            "checked_at": "2026-11-29T17:09:33+00:00",
             "http_status": 200,
             "final_url": "http://200.77.176.130:8000/udp/224.0.0.4:49152",
             "result": "reachable_non_hls",
@@ -13988,7 +13988,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:48+00:00",
+            "checked_at": "2026-11-29T17:09:33+00:00",
             "http_status": 206,
             "final_url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
             "result": "reachable_hls",
@@ -14017,7 +14017,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:18:48+00:00",
+            "checked_at": "2026-11-29T17:09:33+00:00",
             "http_status": 404,
             "final_url": "http://170.84.165.204/REDEBRASIL/index.m3u8",
             "result": "not_found",
@@ -14037,7 +14037,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:48+00:00",
+            "checked_at": "2026-11-29T17:09:33+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -14137,7 +14137,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:48+00:00",
+            "checked_at": "2026-11-29T17:09:33+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/CNT/index.m3u8",
             "result": "http_error",
@@ -14166,7 +14166,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:48+00:00",
+            "checked_at": "2026-11-29T17:09:33+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/CNT/index.m3u8",
             "result": "http_error",
@@ -14195,7 +14195,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:49+00:00",
+            "checked_at": "2026-11-29T17:09:33+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -14224,7 +14224,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:49+00:00",
+            "checked_at": "2026-11-29T17:09:33+00:00",
             "http_status": 403,
             "final_url": "http://170.84.165.204/CNT_HD/index.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -14244,7 +14244,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:49+00:00",
+            "checked_at": "2026-11-29T17:09:33+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/cnt/index.m3u8",
             "result": "reachable_hls",
@@ -14334,7 +14334,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:49+00:00",
+            "checked_at": "2026-11-29T17:09:33+00:00",
             "http_status": 200,
             "final_url": "http://168.205.87.198:8555/live/1368/123456/150.m3u8",
             "result": "reachable_non_hls",
@@ -14427,7 +14427,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:49+00:00",
+            "checked_at": "2026-11-29T17:09:33+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/REDE_FAMILIA/index.m3u8",
             "result": "http_error",
@@ -14456,7 +14456,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:49+00:00",
+            "checked_at": "2026-11-29T17:09:33+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/rede_familia/index.m3u8",
             "result": "reachable_hls",
@@ -14545,7 +14545,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:49+00:00",
+            "checked_at": "2026-11-29T17:09:33+00:00",
             "http_status": 403,
             "final_url": "https://cdn-sp2.satlabscloud.com.br/RBS_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq",
             "result": "forbidden_or_geo_restricted",
@@ -14574,7 +14574,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:49+00:00",
+            "checked_at": "2026-11-29T17:09:34+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -14672,7 +14672,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:49+00:00",
+            "checked_at": "2026-11-29T17:09:34+00:00",
             "http_status": 200,
             "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
             "result": "reachable_hls",
@@ -14692,7 +14692,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:49+00:00",
+            "checked_at": "2026-11-29T17:09:34+00:00",
             "http_status": 206,
             "final_url": "https://redegospel-aovivo.nuvemplay.live/hls/stream.m3u8",
             "result": "reachable_hls",
@@ -14712,7 +14712,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:49+00:00",
+            "checked_at": "2026-11-29T17:09:34+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -14741,7 +14741,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:49+00:00",
+            "checked_at": "2026-11-29T17:09:34+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -14844,7 +14844,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:50+00:00",
+            "checked_at": "2026-11-29T17:09:34+00:00",
             "http_status": 206,
             "final_url": "https://maystreaming.cloudecast.com/redemeio/index.m3u8",
             "result": "reachable_hls",
@@ -14942,7 +14942,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:50+00:00",
+            "checked_at": "2026-11-29T17:09:34+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -15042,7 +15042,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:50+00:00",
+            "checked_at": "2026-11-29T17:09:34+00:00",
             "http_status": 206,
             "final_url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8",
             "result": "reachable_hls",
@@ -15064,7 +15064,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:50+00:00",
+            "checked_at": "2026-11-29T17:09:34+00:00",
             "http_status": 301,
             "final_url": "https://d3qih78jev1r42.cloudfront.net:443/live/3282,8114,ec4b5a296d97fa99bf990662f5b4f8e1;base64np;Mc8VDxqNjXKCAf8!/amlst:Mc_tFgfGiHOdQXPB/chunklist_.m3u8",
             "result": "http_error",
@@ -15172,7 +15172,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:50+00:00",
+            "checked_at": "2026-11-29T17:09:34+00:00",
             "http_status": 206,
             "final_url": "https://isaocorp.cloudecast.com/ngt/index.m3u8",
             "result": "reachable_hls",
@@ -15192,7 +15192,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:50+00:00",
+            "checked_at": "2026-11-29T17:09:34+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -15292,7 +15292,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:50+00:00",
+            "checked_at": "2026-11-29T17:09:34+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -15394,7 +15394,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:50+00:00",
+            "checked_at": "2026-11-29T17:09:34+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -15492,7 +15492,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:50+00:00",
+            "checked_at": "2026-11-29T17:09:35+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/REDE_SECULO_21/index.m3u8",
             "result": "http_error",
@@ -15521,7 +15521,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:51+00:00",
+            "checked_at": "2026-11-29T17:09:35+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/seculo21/index.m3u8",
             "result": "reachable_hls",
@@ -15604,7 +15604,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:51+00:00",
+            "checked_at": "2026-11-29T17:09:35+00:00",
             "http_status": 200,
             "final_url": "https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8",
             "result": "reachable_hls",
@@ -15695,7 +15695,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:51+00:00",
+            "checked_at": "2026-11-29T17:09:35+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/REDE_TV/index.m3u8",
             "result": "http_error",
@@ -15724,7 +15724,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:51+00:00",
+            "checked_at": "2026-11-29T17:09:35+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/REDE_TV/index.m3u8",
             "result": "http_error",
@@ -15753,7 +15753,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:51+00:00",
+            "checked_at": "2026-11-29T17:09:35+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/REDE_TV/index.m3u8",
             "result": "reachable_hls",
@@ -15782,7 +15782,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:51+00:00",
+            "checked_at": "2026-11-29T17:09:35+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -15811,7 +15811,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:51+00:00",
+            "checked_at": "2026-11-29T17:09:35+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/rede_tv/index.m3u8",
             "result": "reachable_hls",
@@ -15833,7 +15833,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:51+00:00",
+            "checked_at": "2026-11-29T17:09:35+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -15936,7 +15936,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:51+00:00",
+            "checked_at": "2026-11-29T17:09:36+00:00",
             "http_status": 200,
             "final_url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8",
             "result": "reachable_hls",
@@ -16027,7 +16027,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:51+00:00",
+            "checked_at": "2026-11-29T17:09:36+00:00",
             "http_status": 200,
             "final_url": "http://46.151.196.223:14244",
             "result": "reachable_non_hls",
@@ -16047,7 +16047,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:52+00:00",
+            "checked_at": "2026-11-29T17:09:36+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/REDE_VIDA/index.m3u8",
             "result": "http_error",
@@ -16076,7 +16076,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:52+00:00",
+            "checked_at": "2026-11-29T17:09:36+00:00",
             "http_status": 403,
             "final_url": "http://170.84.165.204/REDEVIDA_HD/index.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -16096,7 +16096,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:52+00:00",
+            "checked_at": "2026-11-29T17:09:36+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/rede_vida/index.m3u8",
             "result": "reachable_hls",
@@ -16116,7 +16116,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:52+00:00",
+            "checked_at": "2026-11-29T17:09:36+00:00",
             "http_status": 403,
             "final_url": "https://cdn-5.nxplay.com.br/REDE_VIDA/index.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -16207,7 +16207,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:52+00:00",
+            "checked_at": "2026-11-29T17:09:36+00:00",
             "http_status": 206,
             "final_url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8",
             "result": "reachable_hls",
@@ -16308,7 +16308,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:52+00:00",
+            "checked_at": "2026-11-29T17:09:36+00:00",
             "http_status": 206,
             "final_url": "https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8",
             "result": "reachable_hls",
@@ -16411,7 +16411,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:52+00:00",
+            "checked_at": "2026-11-29T17:09:36+00:00",
             "http_status": 206,
             "final_url": "https://acesso.ecast.site:3648/live/ritlive.m3u8",
             "result": "reachable_hls",
@@ -16431,7 +16431,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:52+00:00",
+            "checked_at": "2026-11-29T17:09:36+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -16460,7 +16460,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:53+00:00",
+            "checked_at": "2026-11-29T17:09:36+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -16489,7 +16489,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:53+00:00",
+            "checked_at": "2026-11-29T17:09:37+00:00",
             "http_status": 403,
             "final_url": "http://170.84.165.204/RIT_TV/index.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -16509,7 +16509,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:53+00:00",
+            "checked_at": "2026-11-29T17:09:37+00:00",
             "http_status": 403,
             "final_url": "https://cdn-5.nxplay.com.br/RIT_TV/index.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -16600,7 +16600,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:53+00:00",
+            "checked_at": "2026-11-29T17:09:37+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -16631,7 +16631,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:53+00:00",
+            "checked_at": "2026-11-29T17:09:37+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -16731,7 +16731,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:54+00:00",
+            "checked_at": "2026-11-29T17:09:37+00:00",
             "http_status": 403,
             "final_url": "https://video09.logicahost.com.br/sbtcuiaba/sbtcuiaba/playlist.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -16823,7 +16823,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:54+00:00",
+            "checked_at": "2026-11-29T17:09:38+00:00",
             "http_status": 200,
             "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
             "result": "reachable_hls",
@@ -16925,7 +16925,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:54+00:00",
+            "checked_at": "2026-11-29T17:09:38+00:00",
             "http_status": 504,
             "final_url": "https://8994803e454548319ffc0775bc04e0c1.mediatailor.us-east-1.amazonaws.com/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-TVZyn/index.m3u8",
             "result": "server_error",
@@ -17028,7 +17028,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:55+00:00",
+            "checked_at": "2026-11-29T17:09:39+00:00",
             "http_status": 200,
             "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8",
             "result": "reachable_hls",
@@ -17048,7 +17048,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:55+00:00",
+            "checked_at": "2026-11-29T17:09:39+00:00",
             "http_status": 206,
             "final_url": "https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8",
             "result": "reachable_hls",
@@ -17068,7 +17068,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:18:55+00:00",
+            "checked_at": "2026-11-29T17:09:39+00:00",
             "http_status": 404,
             "final_url": "https://media.cdntvms.com.br/sbt_sat/index.m3u8",
             "result": "not_found",
@@ -17166,9 +17166,9 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:55+00:00",
+            "checked_at": "2026-11-29T17:09:39+00:00",
             "http_status": 200,
-            "final_url": "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/395f949e-ec46-4c79-a9ad-7bb85a03161b:TUL/master.m3u8",
+            "final_url": "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/60f75763-efc8-4c81-bdd7-135a8df35a55:CHS/master.m3u8",
             "result": "reachable_hls",
             "hls_status": "accessible",
             "detail": "hls_accessible",
@@ -17260,7 +17260,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:55+00:00",
+            "checked_at": "2026-11-29T17:09:39+00:00",
             "http_status": 200,
             "final_url": "https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8",
             "result": "reachable_hls",
@@ -17350,7 +17350,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:55+00:00",
+            "checked_at": "2026-11-29T17:09:39+00:00",
             "http_status": 403,
             "final_url": "https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -17440,7 +17440,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:56+00:00",
+            "checked_at": "2026-11-29T17:09:40+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -17543,7 +17543,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:56+00:00",
+            "checked_at": "2026-11-29T17:09:40+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -17644,7 +17644,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:56+00:00",
+            "checked_at": "2026-11-29T17:09:40+00:00",
             "http_status": 400,
             "final_url": "https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8",
             "result": "http_error",
@@ -17673,7 +17673,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:56+00:00",
+            "checked_at": "2026-11-29T17:09:40+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/SESC_TV/index.m3u8",
             "result": "http_error",
@@ -17702,7 +17702,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:56+00:00",
+            "checked_at": "2026-11-29T17:09:40+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -17731,7 +17731,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:56+00:00",
+            "checked_at": "2026-11-29T17:09:40+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/sesc_tv/index.m3u8",
             "result": "reachable_hls",
@@ -17822,7 +17822,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:56+00:00",
+            "checked_at": "2026-11-29T17:09:40+00:00",
             "http_status": 504,
             "final_url": "https://d38s7rrdbnh4oy.cloudfront.net/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-Saudades/index.m3u8",
             "result": "server_error",
@@ -17925,7 +17925,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:56+00:00",
+            "checked_at": "2026-11-29T17:09:40+00:00",
             "http_status": 206,
             "final_url": "https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8",
             "result": "reachable_hls",
@@ -18016,7 +18016,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:56+00:00",
+            "checked_at": "2026-11-29T17:09:40+00:00",
             "http_status": 218,
             "final_url": "https://x1colegal.com/hls/stream.m3u8",
             "result": "http_error",
@@ -18096,7 +18096,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:57+00:00",
+            "checked_at": "2026-11-29T17:09:41+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/SONY_CHANNEL/index.m3u8",
             "result": "reachable_hls",
@@ -18125,7 +18125,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:57+00:00",
+            "checked_at": "2026-11-29T17:09:41+00:00",
             "http_status": 403,
             "final_url": "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -18214,7 +18214,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:57+00:00",
+            "checked_at": "2026-11-29T17:09:41+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/SONY_MOVIES/index.m3u8",
             "result": "http_error",
@@ -18243,7 +18243,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:57+00:00",
+            "checked_at": "2026-11-29T17:09:41+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -18272,7 +18272,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:57+00:00",
+            "checked_at": "2026-11-29T17:09:41+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/SONY_MOVIES/index.m3u8",
             "result": "http_error",
@@ -18301,7 +18301,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:57+00:00",
+            "checked_at": "2026-11-29T17:09:41+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/SONY_MOVIES/index.m3u8",
             "result": "reachable_hls",
@@ -18404,7 +18404,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:58+00:00",
+            "checked_at": "2026-11-29T17:09:42+00:00",
             "http_status": 200,
             "final_url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8",
             "result": "reachable_hls",
@@ -18495,7 +18495,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:58+00:00",
+            "checked_at": "2026-11-29T17:09:42+00:00",
             "http_status": 403,
             "final_url": "http://195.178.110.110/sportv2/index.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -18589,7 +18589,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:18:58+00:00",
+            "checked_at": "2026-11-29T17:09:42+00:00",
             "http_status": 403,
             "final_url": "http://195.178.110.110/sportv3/index.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -18609,7 +18609,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:58+00:00",
+            "checked_at": "2026-11-29T17:09:42+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -18712,7 +18712,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:58+00:00",
+            "checked_at": "2026-11-29T17:09:42+00:00",
             "http_status": 200,
             "final_url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8",
             "result": "reachable_hls",
@@ -18809,7 +18809,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:58+00:00",
+            "checked_at": "2026-11-29T17:09:42+00:00",
             "http_status": 206,
             "final_url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8",
             "result": "reachable_hls",
@@ -18900,7 +18900,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:58+00:00",
+            "checked_at": "2026-11-29T17:09:42+00:00",
             "http_status": 200,
             "final_url": "http://46.151.196.223:14326",
             "result": "reachable_non_hls",
@@ -18994,7 +18994,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:58+00:00",
+            "checked_at": "2026-11-29T17:09:42+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/TERRAVIVA/index.m3u8",
             "result": "http_error",
@@ -19023,7 +19023,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:18:59+00:00",
+            "checked_at": "2026-11-29T17:09:42+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -19052,7 +19052,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:59+00:00",
+            "checked_at": "2026-11-29T17:09:42+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/TERRAVIVA/index.m3u8",
             "result": "http_error",
@@ -19081,7 +19081,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:18:59+00:00",
+            "checked_at": "2026-11-29T17:09:43+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/TERRA_VIVA/index.m3u8",
             "result": "reachable_hls",
@@ -19110,7 +19110,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:18:59+00:00",
+            "checked_at": "2026-11-29T17:09:43+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -19139,7 +19139,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:00+00:00",
+            "checked_at": "2026-11-29T17:09:43+00:00",
             "http_status": 206,
             "final_url": "https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfVXBseW5rLU5ld2NvX0hMUw/playlist.m3u8",
             "result": "reachable_hls",
@@ -19230,7 +19230,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:00+00:00",
+            "checked_at": "2026-11-29T17:09:43+00:00",
             "http_status": 400,
             "final_url": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529",
             "result": "http_error",
@@ -19333,7 +19333,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:00+00:00",
+            "checked_at": "2026-11-29T17:09:43+00:00",
             "http_status": 200,
             "final_url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8",
             "result": "reachable_hls",
@@ -19425,7 +19425,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:00+00:00",
+            "checked_at": "2026-11-29T17:09:43+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/TRAVEL_BOX_BRASIL/index.m3u8",
             "result": "http_error",
@@ -19454,7 +19454,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:00+00:00",
+            "checked_at": "2026-11-29T17:09:43+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -19557,7 +19557,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:19:00+00:00",
+            "checked_at": "2026-11-29T17:09:43+00:00",
             "http_status": 403,
             "final_url": "https://stmv.webtvninjas.com.br/tv3/tv3/playlist.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -19657,7 +19657,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:00+00:00",
+            "checked_at": "2026-11-29T17:09:43+00:00",
             "http_status": 200,
             "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8",
             "result": "reachable_hls",
@@ -19746,7 +19746,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:00+00:00",
+            "checked_at": "2026-11-29T17:09:43+00:00",
             "http_status": 200,
             "final_url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
             "result": "reachable_hls",
@@ -19837,7 +19837,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:00+00:00",
+            "checked_at": "2026-11-29T17:09:43+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -19937,7 +19937,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:00+00:00",
+            "checked_at": "2026-11-29T17:09:43+00:00",
             "http_status": 206,
             "final_url": "https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8",
             "result": "reachable_hls",
@@ -20037,7 +20037,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:01+00:00",
+            "checked_at": "2026-11-29T17:09:43+00:00",
             "http_status": 200,
             "final_url": "https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8",
             "result": "reachable_hls",
@@ -20129,7 +20129,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:01+00:00",
+            "checked_at": "2026-11-29T17:09:44+00:00",
             "http_status": 206,
             "final_url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8",
             "result": "reachable_hls",
@@ -20229,7 +20229,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:01+00:00",
+            "checked_at": "2026-11-29T17:09:44+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/TV_APARECIDA/index.m3u8",
             "result": "http_error",
@@ -20258,7 +20258,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:01+00:00",
+            "checked_at": "2026-11-29T17:09:44+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -20287,7 +20287,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:01+00:00",
+            "checked_at": "2026-11-29T17:09:44+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/TV_APARECIDA/index.m3u8",
             "result": "http_error",
@@ -20316,7 +20316,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:01+00:00",
+            "checked_at": "2026-11-29T17:09:44+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/TV_APARECIDA/index.m3u8",
             "result": "reachable_hls",
@@ -20345,7 +20345,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:02+00:00",
+            "checked_at": "2026-11-29T17:09:44+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -20376,7 +20376,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:02+00:00",
+            "checked_at": "2026-11-29T17:09:45+00:00",
             "http_status": 200,
             "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8",
             "result": "reachable_hls",
@@ -20467,7 +20467,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:02+00:00",
+            "checked_at": "2026-11-29T17:09:45+00:00",
             "http_status": 206,
             "final_url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
             "result": "reachable_hls",
@@ -20568,7 +20568,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:02+00:00",
+            "checked_at": "2026-11-29T17:09:45+00:00",
             "http_status": 503,
             "final_url": "https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8",
             "result": "server_error",
@@ -20677,7 +20677,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:19:02+00:00",
+            "checked_at": "2026-11-29T17:09:45+00:00",
             "http_status": 403,
             "final_url": "https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -20766,14 +20766,14 @@
           "source_file": "streams/br.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:02+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
-            "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "checked_at": "2026-11-29T17:09:45+00:00",
+            "http_status": 206,
+            "final_url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
@@ -20867,7 +20867,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:02+00:00",
+            "checked_at": "2026-11-29T17:09:45+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -20896,7 +20896,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:03+00:00",
+            "checked_at": "2026-11-29T17:09:45+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -20925,7 +20925,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:03+00:00",
+            "checked_at": "2026-11-29T17:09:45+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -21025,7 +21025,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:03+00:00",
+            "checked_at": "2026-11-29T17:09:45+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/TV_BRASIL/index.m3u8",
             "result": "http_error",
@@ -21054,7 +21054,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:04+00:00",
+            "checked_at": "2026-11-29T17:09:46+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -21083,7 +21083,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:05+00:00",
+            "checked_at": "2026-11-29T17:09:46+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/TV_BRASIL/index.m3u8",
             "result": "http_error",
@@ -21112,7 +21112,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:05+00:00",
+            "checked_at": "2026-11-29T17:09:46+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -21141,7 +21141,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:19:06+00:00",
+            "checked_at": "2026-11-29T17:09:46+00:00",
             "http_status": 404,
             "final_url": "http://170.84.165.204/TVBRASIL/index.m3u8",
             "result": "not_found",
@@ -21161,7 +21161,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:06+00:00",
+            "checked_at": "2026-11-29T17:09:46+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/tv_brasil/index.m3u8",
             "result": "reachable_hls",
@@ -21181,7 +21181,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:06+00:00",
+            "checked_at": "2026-11-29T17:09:47+00:00",
             "http_status": 200,
             "final_url": "https://tvbrasil-stream.ebc.com.br/index.m3u8",
             "result": "reachable_hls",
@@ -21270,7 +21270,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:19:07+00:00",
+            "checked_at": "2026-11-29T17:09:48+00:00",
             "http_status": 403,
             "final_url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -21361,7 +21361,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:08+00:00",
+            "checked_at": "2026-11-29T17:09:49+00:00",
             "http_status": 206,
             "final_url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8",
             "result": "reachable_hls",
@@ -21452,7 +21452,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:08+00:00",
+            "checked_at": "2026-11-29T17:09:49+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/TV_CAMARA/index.m3u8",
             "result": "http_error",
@@ -21481,7 +21481,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:08+00:00",
+            "checked_at": "2026-11-29T17:09:49+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/TV_CAMARA/index.m3u8",
             "result": "http_error",
@@ -21510,7 +21510,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:09+00:00",
+            "checked_at": "2026-11-29T17:09:49+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -21539,7 +21539,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:09+00:00",
+            "checked_at": "2026-11-29T17:09:50+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/tv_camara/index.m3u8",
             "result": "reachable_hls",
@@ -21559,7 +21559,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:09+00:00",
+            "checked_at": "2026-11-29T17:09:50+00:00",
             "http_status": 200,
             "final_url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
             "result": "reachable_hls",
@@ -21655,7 +21655,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:19:09+00:00",
+            "checked_at": "2026-11-29T17:09:50+00:00",
             "http_status": 404,
             "final_url": "https://stream3.camara.gov.br/tv2/manifest.m3u8",
             "result": "not_found",
@@ -21749,7 +21749,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:09+00:00",
+            "checked_at": "2026-11-29T17:09:50+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -21850,7 +21850,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:10+00:00",
+            "checked_at": "2026-11-29T17:09:51+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/CANCAO_NOVA/index.m3u8",
             "result": "http_error",
@@ -21879,7 +21879,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:10+00:00",
+            "checked_at": "2026-11-29T17:09:51+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/CANCAO_NOVA/index.m3u8",
             "result": "http_error",
@@ -21908,7 +21908,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:10+00:00",
+            "checked_at": "2026-11-29T17:09:52+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/CANCAO_NOVA/index.m3u8",
             "result": "reachable_hls",
@@ -21937,7 +21937,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:10+00:00",
+            "checked_at": "2026-11-29T17:09:52+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/cancao_nova/index.m3u8",
             "result": "reachable_hls",
@@ -22026,7 +22026,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:10+00:00",
+            "checked_at": "2026-11-29T17:09:52+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -22136,7 +22136,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:10+00:00",
+            "checked_at": "2026-11-29T17:09:52+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -22238,7 +22238,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:11+00:00",
+            "checked_at": "2026-11-29T17:09:52+00:00",
             "http_status": 206,
             "final_url": "https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8",
             "result": "reachable_hls",
@@ -22330,7 +22330,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:11+00:00",
+            "checked_at": "2026-11-29T17:09:52+00:00",
             "http_status": 206,
             "final_url": "https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8",
             "result": "reachable_hls",
@@ -22419,7 +22419,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:11+00:00",
+            "checked_at": "2026-11-29T17:09:52+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/TV_CULTURA/index.m3u8",
             "result": "http_error",
@@ -22448,7 +22448,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:11+00:00",
+            "checked_at": "2026-11-29T17:09:52+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -22477,7 +22477,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:11+00:00",
+            "checked_at": "2026-11-29T17:09:52+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/TV_CULTURA/index.m3u8",
             "result": "http_error",
@@ -22506,7 +22506,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:11+00:00",
+            "checked_at": "2026-11-29T17:09:53+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/CULTURA/index.m3u8",
             "result": "reachable_hls",
@@ -22535,7 +22535,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:19:11+00:00",
+            "checked_at": "2026-11-29T17:09:53+00:00",
             "http_status": 403,
             "final_url": "http://170.84.165.204/CULTURA_HD/index.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -22555,7 +22555,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:11+00:00",
+            "checked_at": "2026-11-29T17:09:53+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/cultura/index.m3u8",
             "result": "reachable_hls",
@@ -22575,7 +22575,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:11+00:00",
+            "checked_at": "2026-11-29T17:09:53+00:00",
             "http_status": 200,
             "final_url": "https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8",
             "result": "reachable_hls",
@@ -22595,7 +22595,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:19:11+00:00",
+            "checked_at": "2026-11-29T17:09:53+00:00",
             "http_status": 403,
             "final_url": "https://cdn-5.nxplay.com.br/TV_CULTURA/index.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -22615,7 +22615,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:11+00:00",
+            "checked_at": "2026-11-29T17:09:53+00:00",
             "http_status": 206,
             "final_url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
             "result": "reachable_hls",
@@ -22707,7 +22707,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:11+00:00",
+            "checked_at": "2026-11-29T17:09:53+00:00",
             "http_status": 206,
             "final_url": "https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8",
             "result": "reachable_hls",
@@ -22799,7 +22799,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:12+00:00",
+            "checked_at": "2026-11-29T17:09:53+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -22899,7 +22899,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:12+00:00",
+            "checked_at": "2026-11-29T17:09:53+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -22928,7 +22928,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:12+00:00",
+            "checked_at": "2026-11-29T17:09:53+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -22957,7 +22957,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:12+00:00",
+            "checked_at": "2026-11-29T17:09:53+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -23059,7 +23059,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:19:12+00:00",
+            "checked_at": "2026-11-29T17:09:54+00:00",
             "http_status": 403,
             "final_url": "https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -23151,7 +23151,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:13+00:00",
+            "checked_at": "2026-11-29T17:09:54+00:00",
             "http_status": 206,
             "final_url": "https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8",
             "result": "reachable_hls",
@@ -23242,7 +23242,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:19:13+00:00",
+            "checked_at": "2026-11-29T17:09:55+00:00",
             "http_status": 404,
             "final_url": "https://stream.amsolution.net.br:8443/live/60d0a8ea6b884/index.m3u8",
             "result": "not_found",
@@ -23334,7 +23334,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:14+00:00",
+            "checked_at": "2026-11-29T17:09:55+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -23435,7 +23435,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:14+00:00",
+            "checked_at": "2026-11-29T17:09:55+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -23536,7 +23536,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:19:17+00:00",
+            "checked_at": "2026-11-29T17:09:58+00:00",
             "http_status": 403,
             "final_url": "https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/playlist.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -23628,7 +23628,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:18+00:00",
+            "checked_at": "2026-11-29T17:09:59+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/EVANGELIZAR/index.m3u8",
             "result": "http_error",
@@ -23657,7 +23657,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:18+00:00",
+            "checked_at": "2026-11-29T17:09:59+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/EVANGELIZAR/index.m3u8",
             "result": "http_error",
@@ -23686,7 +23686,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:19+00:00",
+            "checked_at": "2026-11-29T17:09:59+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/TV_EVANGELIZAR/index.m3u8",
             "result": "reachable_hls",
@@ -23715,7 +23715,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:19+00:00",
+            "checked_at": "2026-11-29T17:10:00+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -23744,7 +23744,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:19+00:00",
+            "checked_at": "2026-11-29T17:10:00+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/tv_evangelizar/index.m3u8",
             "result": "reachable_hls",
@@ -23764,7 +23764,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:19+00:00",
+            "checked_at": "2026-11-29T17:10:00+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -23791,14 +23791,14 @@
           "source_file": "streams/br.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "connection_error",
+          "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:19+00:00",
+            "checked_at": "2026-11-29T17:10:00+00:00",
             "http_status": null,
             "final_url": null,
-            "result": "connection_error",
+            "result": "timeout",
             "hls_status": "not_confirmed",
-            "detail": "[Errno 111] Connection refused",
+            "detail": "connection_timeout",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
@@ -23893,7 +23893,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:19:19+00:00",
+            "checked_at": "2026-11-29T17:10:00+00:00",
             "http_status": 404,
             "final_url": "https://tvfronteira.brasilstream.com.br/hls/tvfronteira/index.m3u8",
             "result": "not_found",
@@ -23983,7 +23983,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:19:19+00:00",
+            "checked_at": "2026-11-29T17:10:01+00:00",
             "http_status": 404,
             "final_url": "https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8",
             "result": "not_found",
@@ -24074,7 +24074,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:20+00:00",
+            "checked_at": "2026-11-29T17:10:01+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/TV_GAZETA/index.m3u8",
             "result": "http_error",
@@ -24103,7 +24103,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:20+00:00",
+            "checked_at": "2026-11-29T17:10:01+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/gazeta/index.m3u8",
             "result": "reachable_hls",
@@ -24123,7 +24123,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:20+00:00",
+            "checked_at": "2026-11-29T17:10:02+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -24221,7 +24221,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:20+00:00",
+            "checked_at": "2026-11-29T17:10:02+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -24323,7 +24323,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:20+00:00",
+            "checked_at": "2026-11-29T17:10:02+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -24423,7 +24423,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:20+00:00",
+            "checked_at": "2026-11-29T17:10:02+00:00",
             "http_status": 200,
             "final_url": "http://79.127.238.228:14173",
             "result": "reachable_non_hls",
@@ -24513,7 +24513,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:19:20+00:00",
+            "checked_at": "2026-11-29T17:10:02+00:00",
             "http_status": 403,
             "final_url": "http://170.84.165.204/Globo_HD/index.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -24533,7 +24533,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:19:20+00:00",
+            "checked_at": "2026-11-29T17:10:02+00:00",
             "http_status": 403,
             "final_url": "https://cdn-5.nxplay.com.br/GLOBO_SP_TK/index.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -24623,7 +24623,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:20+00:00",
+            "checked_at": "2026-11-29T17:10:02+00:00",
             "http_status": 206,
             "final_url": "http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8",
             "result": "reachable_hls",
@@ -24715,7 +24715,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:20+00:00",
+            "checked_at": "2026-11-29T17:10:02+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -24826,7 +24826,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:20+00:00",
+            "checked_at": "2026-11-29T17:10:02+00:00",
             "http_status": 200,
             "final_url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8",
             "result": "reachable_hls",
@@ -24916,7 +24916,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:20+00:00",
+            "checked_at": "2026-11-29T17:10:02+00:00",
             "http_status": 206,
             "final_url": "https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8",
             "result": "reachable_hls",
@@ -25007,7 +25007,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:20+00:00",
+            "checked_at": "2026-11-29T17:10:02+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -25105,7 +25105,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:20+00:00",
+            "checked_at": "2026-11-29T17:10:02+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/TV_JUSTICA/index.m3u8",
             "result": "http_error",
@@ -25134,7 +25134,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:21+00:00",
+            "checked_at": "2026-11-29T17:10:02+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/TV_JUSTICA/index.m3u8",
             "result": "http_error",
@@ -25163,7 +25163,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:21+00:00",
+            "checked_at": "2026-11-29T17:10:03+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/TV_JUSTICA/index.m3u8",
             "result": "reachable_hls",
@@ -25192,7 +25192,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:21+00:00",
+            "checked_at": "2026-11-29T17:10:03+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -25221,7 +25221,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:21+00:00",
+            "checked_at": "2026-11-29T17:10:03+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/tv_justica/index.m3u8",
             "result": "reachable_hls",
@@ -25312,7 +25312,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:21+00:00",
+            "checked_at": "2026-11-29T17:10:03+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -25410,7 +25410,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:21+00:00",
+            "checked_at": "2026-11-29T17:10:03+00:00",
             "http_status": 206,
             "final_url": "https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8",
             "result": "reachable_hls",
@@ -25501,7 +25501,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:21+00:00",
+            "checked_at": "2026-11-29T17:10:03+00:00",
             "http_status": 206,
             "final_url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8",
             "result": "reachable_hls",
@@ -25592,7 +25592,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:21+00:00",
+            "checked_at": "2026-11-29T17:10:03+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -25692,7 +25692,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:21+00:00",
+            "checked_at": "2026-11-29T17:10:03+00:00",
             "http_status": 206,
             "final_url": "https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8",
             "result": "reachable_hls",
@@ -25784,7 +25784,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:22+00:00",
+            "checked_at": "2026-11-29T17:10:03+00:00",
             "http_status": 206,
             "final_url": "https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8",
             "result": "reachable_hls",
@@ -25875,7 +25875,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:22+00:00",
+            "checked_at": "2026-11-29T17:10:03+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -25977,7 +25977,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:22+00:00",
+            "checked_at": "2026-11-29T17:10:03+00:00",
             "http_status": 206,
             "final_url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8",
             "result": "reachable_hls",
@@ -26068,7 +26068,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:22+00:00",
+            "checked_at": "2026-11-29T17:10:03+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -26166,7 +26166,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:22+00:00",
+            "checked_at": "2026-11-29T17:10:03+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -26278,7 +26278,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:22+00:00",
+            "checked_at": "2026-11-29T17:10:03+00:00",
             "http_status": 200,
             "final_url": "https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8",
             "result": "reachable_hls",
@@ -26369,7 +26369,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:22+00:00",
+            "checked_at": "2026-11-29T17:10:04+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/TV_PAI_ETERNO/index.m3u8",
             "result": "http_error",
@@ -26398,7 +26398,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:22+00:00",
+            "checked_at": "2026-11-29T17:10:04+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/TV_PAI_ETERNO/index.m3u8",
             "result": "http_error",
@@ -26427,7 +26427,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:23+00:00",
+            "checked_at": "2026-11-29T17:10:04+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/pai_eterno/index.m3u8",
             "result": "reachable_hls",
@@ -26447,7 +26447,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:23+00:00",
+            "checked_at": "2026-11-29T17:10:04+00:00",
             "http_status": 200,
             "final_url": "https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8",
             "result": "reachable_hls",
@@ -26540,7 +26540,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:19:23+00:00",
+            "checked_at": "2026-11-29T17:10:04+00:00",
             "http_status": 404,
             "final_url": "https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8",
             "result": "not_found",
@@ -26629,7 +26629,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:19:23+00:00",
+            "checked_at": "2026-11-29T17:10:04+00:00",
             "http_status": 404,
             "final_url": "https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u",
             "result": "not_found",
@@ -26736,7 +26736,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:19:23+00:00",
+            "checked_at": "2026-11-29T17:10:04+00:00",
             "http_status": 403,
             "final_url": "http://200.189.113.201/hls/tve.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -26828,7 +26828,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:23+00:00",
+            "checked_at": "2026-11-29T17:10:04+00:00",
             "http_status": 206,
             "final_url": "https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8",
             "result": "reachable_hls",
@@ -26919,7 +26919,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:23+00:00",
+            "checked_at": "2026-11-29T17:10:05+00:00",
             "http_status": 200,
             "final_url": "https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8",
             "result": "reachable_hls",
@@ -27010,7 +27010,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-29T16:19:23+00:00",
+            "checked_at": "2026-11-29T17:10:05+00:00",
             "http_status": 403,
             "final_url": "https://stmv.webtvninjas.com.br/tvprofissao/tvprofissao/playlist.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -27108,7 +27108,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:23+00:00",
+            "checked_at": "2026-11-29T17:10:05+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -27137,7 +27137,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:24+00:00",
+            "checked_at": "2026-11-29T17:10:05+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/RA_TIM_BUM/index.m3u8",
             "result": "http_error",
@@ -27166,7 +27166,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:24+00:00",
+            "checked_at": "2026-11-29T17:10:05+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -27195,7 +27195,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:24+00:00",
+            "checked_at": "2026-11-29T17:10:05+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/ratimbum/index.m3u8",
             "result": "reachable_hls",
@@ -27215,7 +27215,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:24+00:00",
+            "checked_at": "2026-11-29T17:10:05+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/RA_TIM_BUM/index.m3u8",
             "result": "http_error",
@@ -27313,7 +27313,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:24+00:00",
+            "checked_at": "2026-11-29T17:10:05+00:00",
             "http_status": 206,
             "final_url": "https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8",
             "result": "reachable_hls",
@@ -27405,7 +27405,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:24+00:00",
+            "checked_at": "2026-11-29T17:10:06+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/TV_SENADO/index.m3u8",
             "result": "http_error",
@@ -27434,7 +27434,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:24+00:00",
+            "checked_at": "2026-11-29T17:10:06+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/TV_SENADO/index.m3u8",
             "result": "http_error",
@@ -27463,7 +27463,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:24+00:00",
+            "checked_at": "2026-11-29T17:10:06+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/TV_SENADO/index.m3u8",
             "result": "reachable_hls",
@@ -27492,7 +27492,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:25+00:00",
+            "checked_at": "2026-11-29T17:10:06+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -27521,7 +27521,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:25+00:00",
+            "checked_at": "2026-11-29T17:10:06+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/tv_senado/index.m3u8",
             "result": "reachable_hls",
@@ -27610,7 +27610,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:25+00:00",
+            "checked_at": "2026-11-29T17:10:06+00:00",
             "http_status": 206,
             "final_url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8",
             "result": "reachable_hls",
@@ -27705,7 +27705,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:25+00:00",
+            "checked_at": "2026-11-29T17:10:06+00:00",
             "http_status": 206,
             "final_url": "https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8",
             "result": "reachable_hls",
@@ -27813,7 +27813,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:25+00:00",
+            "checked_at": "2026-11-29T17:10:06+00:00",
             "http_status": 206,
             "final_url": "https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8",
             "result": "reachable_hls",
@@ -27905,7 +27905,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:25+00:00",
+            "checked_at": "2026-11-29T17:10:07+00:00",
             "http_status": 206,
             "final_url": "https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8",
             "result": "reachable_hls",
@@ -28000,7 +28000,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:19:25+00:00",
+            "checked_at": "2026-11-29T17:10:07+00:00",
             "http_status": 404,
             "final_url": "http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8",
             "result": "not_found",
@@ -28089,7 +28089,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:19:26+00:00",
+            "checked_at": "2026-11-29T17:10:07+00:00",
             "http_status": 404,
             "final_url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
             "result": "not_found",
@@ -28178,7 +28178,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:19:26+00:00",
+            "checked_at": "2026-11-29T17:10:07+00:00",
             "http_status": 404,
             "final_url": "https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8",
             "result": "not_found",
@@ -28277,7 +28277,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:26+00:00",
+            "checked_at": "2026-11-29T17:10:07+00:00",
             "http_status": 200,
             "final_url": "https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8",
             "result": "reachable_hls",
@@ -28379,7 +28379,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:26+00:00",
+            "checked_at": "2026-11-29T17:10:07+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -28481,7 +28481,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:19:26+00:00",
+            "checked_at": "2026-11-29T17:10:08+00:00",
             "http_status": 404,
             "final_url": "http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8",
             "result": "not_found",
@@ -28572,7 +28572,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:26+00:00",
+            "checked_at": "2026-11-29T17:10:08+00:00",
             "http_status": 206,
             "final_url": "https://app.tvufop.com.br/hls/tvufop.m3u8",
             "result": "reachable_hls",
@@ -28665,7 +28665,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:26+00:00",
+            "checked_at": "2026-11-29T17:10:08+00:00",
             "http_status": 200,
             "final_url": "https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8",
             "result": "reachable_hls",
@@ -28756,7 +28756,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:19:26+00:00",
+            "checked_at": "2026-11-29T17:10:08+00:00",
             "http_status": 404,
             "final_url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
             "result": "not_found",
@@ -28848,7 +28848,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:26+00:00",
+            "checked_at": "2026-11-29T17:10:08+00:00",
             "http_status": 200,
             "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8",
             "result": "reachable_hls",
@@ -28937,7 +28937,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:26+00:00",
+            "checked_at": "2026-11-29T17:10:09+00:00",
             "http_status": 200,
             "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8",
             "result": "reachable_hls",
@@ -29034,7 +29034,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:27+00:00",
+            "checked_at": "2026-11-29T17:10:09+00:00",
             "http_status": 206,
             "final_url": "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8",
             "result": "reachable_hls",
@@ -29125,7 +29125,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T16:19:27+00:00",
+            "checked_at": "2026-11-29T17:10:09+00:00",
             "http_status": 404,
             "final_url": "https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8",
             "result": "not_found",
@@ -29225,7 +29225,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:27+00:00",
+            "checked_at": "2026-11-29T17:10:09+00:00",
             "http_status": 206,
             "final_url": "https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=",
             "result": "reachable_hls",
@@ -29326,7 +29326,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:27+00:00",
+            "checked_at": "2026-11-29T17:10:09+00:00",
             "http_status": 206,
             "final_url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8",
             "result": "reachable_hls",
@@ -29418,7 +29418,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:27+00:00",
+            "checked_at": "2026-11-29T17:10:09+00:00",
             "http_status": 206,
             "final_url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
             "result": "reachable_hls",
@@ -29449,7 +29449,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:28+00:00",
+            "checked_at": "2026-11-29T17:10:10+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -29548,7 +29548,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:28+00:00",
+            "checked_at": "2026-11-29T17:10:10+00:00",
             "http_status": 206,
             "final_url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
             "result": "reachable_hls",
@@ -29651,7 +29651,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:28+00:00",
+            "checked_at": "2026-11-29T17:10:10+00:00",
             "http_status": 200,
             "final_url": "https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8",
             "result": "reachable_hls",
@@ -29743,7 +29743,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:28+00:00",
+            "checked_at": "2026-11-29T17:10:10+00:00",
             "http_status": 206,
             "final_url": "https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8",
             "result": "reachable_hls",
@@ -29844,7 +29844,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:28+00:00",
+            "checked_at": "2026-11-29T17:10:10+00:00",
             "http_status": 200,
             "final_url": "https://www.latinasat.com.br/hls/live/stream/index.m3u8",
             "result": "reachable_hls",
@@ -29935,7 +29935,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:28+00:00",
+            "checked_at": "2026-11-29T17:10:10+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -30038,7 +30038,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:28+00:00",
+            "checked_at": "2026-11-29T17:10:10+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -30136,7 +30136,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:28+00:00",
+            "checked_at": "2026-11-29T17:10:11+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -30234,7 +30234,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:29+00:00",
+            "checked_at": "2026-11-29T17:10:11+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -30334,7 +30334,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:29+00:00",
+            "checked_at": "2026-11-29T17:10:11+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -30432,7 +30432,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:29+00:00",
+            "checked_at": "2026-11-29T17:10:11+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -30530,7 +30530,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:30+00:00",
+            "checked_at": "2026-11-29T17:10:11+00:00",
             "http_status": 200,
             "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8",
             "result": "reachable_hls",
@@ -30621,7 +30621,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:31+00:00",
+            "checked_at": "2026-11-29T17:10:12+00:00",
             "http_status": 206,
             "final_url": "https://umatv.nuvemplay.live/hls/stream.m3u8",
             "result": "reachable_hls",
@@ -30712,7 +30712,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:31+00:00",
+            "checked_at": "2026-11-29T17:10:12+00:00",
             "http_status": 206,
             "final_url": "https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=",
             "result": "reachable_hls",
@@ -30805,7 +30805,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:31+00:00",
+            "checked_at": "2026-11-29T17:10:13+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -30905,7 +30905,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:32+00:00",
+            "checked_at": "2026-11-29T17:10:13+00:00",
             "http_status": 206,
             "final_url": "https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8",
             "result": "reachable_hls",
@@ -30925,7 +30925,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:32+00:00",
+            "checked_at": "2026-11-29T17:10:13+00:00",
             "http_status": 206,
             "final_url": "https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja.m3u8",
             "result": "reachable_hls",
@@ -31016,7 +31016,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T16:19:32+00:00",
+            "checked_at": "2026-11-29T17:10:13+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -31116,7 +31116,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:40+00:00",
+            "checked_at": "2026-11-29T17:10:21+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/WOOHOO/index.m3u8",
             "result": "http_error",
@@ -31145,7 +31145,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-11-29T16:19:40+00:00",
+            "checked_at": "2026-11-29T17:10:21+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/WOOHOO/index.m3u8",
             "result": "http_error",
@@ -31174,7 +31174,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:40+00:00",
+            "checked_at": "2026-11-29T17:10:22+00:00",
             "http_status": 206,
             "final_url": "http://170.83.16.50/WOOHOO/index.m3u8",
             "result": "reachable_hls",
@@ -31203,7 +31203,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:41+00:00",
+            "checked_at": "2026-11-29T17:10:22+00:00",
             "http_status": 206,
             "final_url": "http://186.219.52.187/woohoo/index.m3u8",
             "result": "reachable_hls",
@@ -31292,7 +31292,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:41+00:00",
+            "checked_at": "2026-11-29T17:10:22+00:00",
             "http_status": 206,
             "final_url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8",
             "result": "reachable_hls",
@@ -31388,7 +31388,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T16:19:41+00:00",
+            "checked_at": "2026-11-29T17:10:22+00:00",
             "http_status": 200,
             "final_url": "https://amg01131-tracetv-tracebrazuca-samsungbr-rfenz.amagi.tv/playlist/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8",
             "result": "reachable_hls",
@@ -31446,7 +31446,7 @@
     }
   ],
   "validation": {
-    "checked_at": "2026-11-29T16:18:19+00:00",
+    "checked_at": "2026-11-29T17:09:02+00:00",
     "method": "single_http_range_request",
     "workers": 8,
     "timeout_seconds": 8,
