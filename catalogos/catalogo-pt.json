@@ -28,11 +28,11 @@
     "validation_checked_at": "2026-11-29T17:09:02+00:00",
     "recovery": {
       "checked": 1,
-      "result_not_found": 1,
-      "skipped_retry_window": 27,
-      "skipped_stable_hls": 34
+      "result_timeout": 1,
+      "skipped_retry_window": 28,
+      "skipped_stable_hls": 33
     },
-    "recovery_checked_at": "2026-11-29T07:17:41+00:00",
+    "recovery_checked_at": "2026-11-29T20:26:52+00:00",
     "classification": {
       "documentarios": 1,
       "educacao_cultura": 1,
@@ -197,13 +197,22 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-29T17:10:27+00:00",
+            "checked_at": "2026-11-29T20:26:52+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
             "hls_status": "not_confirmed",
             "detail": "connection_timeout",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-11-29T20:26:52+00:00",
+            "next_retry_at": "2026-11-29T21:26:52+00:00",
+            "last_result": "timeout",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -5836,7 +5845,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-11-29T07:17:41+00:00",
+    "checked_at": "2026-11-29T20:26:52+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,

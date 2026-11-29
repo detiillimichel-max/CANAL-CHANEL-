@@ -30,15 +30,14 @@
     },
     "validation_checked_at": "2026-11-29T17:09:02+00:00",
     "recovery": {
-      "checked": 11,
+      "checked": 6,
       "result_connection_error": 1,
-      "result_http_error": 4,
-      "result_reachable_hls": 3,
-      "result_timeout": 3,
-      "skipped_retry_window": 358,
-      "skipped_stable_hls": 1140
+      "result_not_found": 1,
+      "result_reachable_hls": 4,
+      "skipped_retry_window": 364,
+      "skipped_stable_hls": 1139
     },
-    "recovery_checked_at": "2026-11-29T17:13:34+00:00",
+    "recovery_checked_at": "2026-11-29T20:26:52+00:00",
     "classification": {
       "desenhos": 29,
       "documentarios": 34,
@@ -24539,7 +24538,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-29T17:11:23+00:00",
+            "checked_at": "2026-11-29T20:27:00+00:00",
             "http_status": 404,
             "final_url": "http://45.134.141.161:2200/ARG/Discovery_Science_HD/index.m3u8",
             "result": "not_found",
@@ -24549,9 +24548,9 @@
           },
           "recovery": {
             "state": "slow_recheck",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-22T19:31:53+00:00",
-            "next_retry_at": "2026-11-29T19:31:53+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-11-29T20:27:00+00:00",
+            "next_retry_at": "2026-12-06T20:27:00+00:00",
             "last_result": "not_found",
             "previous_result": "not_found",
             "reason": "retry_window"
@@ -36913,7 +36912,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T17:11:50+00:00",
+            "checked_at": "2026-11-29T20:27:00+00:00",
             "http_status": 206,
             "final_url": "http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8",
             "result": "reachable_hls",
@@ -36923,9 +36922,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-22T19:31:54+00:00",
-            "next_retry_at": "2026-11-29T19:31:54+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-11-29T20:27:00+00:00",
+            "next_retry_at": "2026-12-06T20:27:00+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -39802,7 +39801,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T17:11:55+00:00",
+            "checked_at": "2026-11-29T20:27:00+00:00",
             "http_status": 206,
             "final_url": "http://45.134.141.161:2200/ARG/HTV/index.m3u8",
             "result": "reachable_hls",
@@ -39812,9 +39811,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-22T19:31:54+00:00",
-            "next_retry_at": "2026-11-29T19:31:54+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-11-29T20:27:00+00:00",
+            "next_retry_at": "2026-12-06T20:27:00+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -64859,13 +64858,22 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-29T17:12:33+00:00",
+            "checked_at": "2026-11-29T20:27:00+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
             "hls_status": "not_confirmed",
             "detail": "[Errno 111] Connection refused",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-11-29T20:27:00+00:00",
+            "next_retry_at": "2026-11-29T21:27:00+00:00",
+            "last_result": "connection_error",
+            "previous_result": "connection_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -73652,7 +73660,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T17:12:45+00:00",
+            "checked_at": "2026-11-29T20:27:00+00:00",
             "http_status": 206,
             "final_url": "http://45.134.141.161:2200/ARG/TNT/index.m3u8",
             "result": "reachable_hls",
@@ -73662,9 +73670,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-22T19:32:01+00:00",
-            "next_retry_at": "2026-11-29T19:32:01+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-11-29T20:27:00+00:00",
+            "next_retry_at": "2026-12-06T20:27:00+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -75360,7 +75368,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-29T17:12:47+00:00",
+            "checked_at": "2026-11-29T20:27:00+00:00",
             "http_status": 206,
             "final_url": "http://45.134.141.161:2200/ARG/Tooncast/index.m3u8",
             "result": "reachable_hls",
@@ -75369,11 +75377,11 @@
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "slow_recheck",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-22T19:32:01+00:00",
-            "next_retry_at": "2026-11-29T19:32:01+00:00",
-            "last_result": "not_found",
+            "state": "stable_hls",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-11-29T20:27:00+00:00",
+            "next_retry_at": "2026-12-06T20:27:00+00:00",
+            "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
           }
@@ -120035,7 +120043,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-11-29T17:13:34+00:00",
+    "checked_at": "2026-11-29T20:26:52+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
