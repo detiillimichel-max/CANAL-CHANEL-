@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T20:21:30+00:00",
+  "generated_at": "2026-11-30T22:43:29+00:00",
   "title": "TV Global",
   "countries": [
     {
@@ -4971,7 +4971,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:17:26+00:00",
+            "checked_at": "2026-11-30T20:21:42+00:00",
             "http_status": 200,
             "final_url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8",
             "result": "reachable_hls",
@@ -4981,9 +4981,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-23T19:20:43+00:00",
-            "next_retry_at": "2026-11-30T19:20:43+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-11-30T20:21:42+00:00",
+            "next_retry_at": "2026-12-07T20:21:42+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -14403,7 +14403,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:17:53+00:00",
+            "checked_at": "2026-11-30T20:21:42+00:00",
             "http_status": 206,
             "final_url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
             "result": "reachable_hls",
@@ -14412,11 +14412,11 @@
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "retry_scheduled",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-11-23T19:20:43+00:00",
-            "next_retry_at": "2026-11-30T19:20:43+00:00",
-            "last_result": "timeout",
+            "state": "stable_hls",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-11-30T20:21:42+00:00",
+            "next_retry_at": "2026-12-07T20:21:42+00:00",
+            "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
           }
@@ -15842,7 +15842,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:18:16+00:00",
+            "checked_at": "2026-11-30T20:21:42+00:00",
             "http_status": 206,
             "final_url": "https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=",
             "result": "reachable_hls",
@@ -15851,13 +15851,13 @@
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "retry_scheduled",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-11-23T19:20:43+00:00",
-            "next_retry_at": "2026-11-30T19:20:43+00:00",
-            "last_result": "timeout",
-            "previous_result": "forbidden_or_geo_restricted",
-            "reason": "retry_window"
+            "state": "stable_hls",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-11-30T20:21:42+00:00",
+            "next_retry_at": "2026-12-07T20:21:42+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ]
@@ -22774,21 +22774,16 @@
       "logo": "https://i.imgur.com/y00t9hr.png",
       "logo_source": "iptv-org/api/logos.json",
       "categories": [
-        "educacao_cultura",
         "politica"
       ],
       "category_labels": [
-        "Educação e cultura",
         "Política"
       ],
       "classification": {
-        "primary": "educacao_cultura",
-        "confidence": "media",
-        "score": 80,
-        "matched_terms": [
-          "\\bparlamento\\b"
-        ],
-        "also_matches": [],
+        "primary": "outros",
+        "confidence": "baixa",
+        "score": 0,
+        "matched_terms": [],
         "method": "metadata_rules_v1"
       },
       "playback": {
@@ -22802,7 +22797,6 @@
         "terms": [
           "artv",
           "artvptsd",
-          "educacaoecultura",
           "politica"
         ]
       },
@@ -22820,7 +22814,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:18:36+00:00",
+            "checked_at": "2026-11-30T20:21:43+00:00",
             "http_status": 206,
             "final_url": "https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8",
             "result": "reachable_hls",
@@ -22829,13 +22823,13 @@
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "retry_scheduled",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-30T08:08:23+00:00",
-            "next_retry_at": "2026-11-30T14:08:23+00:00",
-            "last_result": "timeout",
-            "previous_result": "timeout",
-            "reason": "retry_window"
+            "state": "stable_hls",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-11-30T20:21:43+00:00",
+            "next_retry_at": "2026-12-07T20:21:43+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ]
@@ -38292,7 +38286,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:14+00:00",
+            "checked_at": "2026-11-30T20:21:43+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8",
             "result": "reachable_hls",
@@ -38302,9 +38296,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:43+00:00",
+            "next_retry_at": "2026-12-07T20:21:43+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -38698,7 +38692,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:15+00:00",
+            "checked_at": "2026-11-30T20:21:43+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8",
             "result": "reachable_hls",
@@ -38708,9 +38702,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:43+00:00",
+            "next_retry_at": "2026-12-07T20:21:43+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -38912,7 +38906,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:16+00:00",
+            "checked_at": "2026-11-30T20:21:43+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_BOUNCE/index.m3u8",
             "result": "reachable_hls",
@@ -38922,9 +38916,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:43+00:00",
+            "next_retry_at": "2026-12-07T20:21:43+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -39622,7 +39616,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:17+00:00",
+            "checked_at": "2026-11-30T20:21:43+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_BUZZR/index.m3u8",
             "result": "reachable_hls",
@@ -39632,9 +39626,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:43+00:00",
+            "next_retry_at": "2026-12-07T20:21:43+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -44431,7 +44425,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:21+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8",
             "result": "reachable_hls",
@@ -44441,9 +44435,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -44499,7 +44493,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:21+00:00",
+            "checked_at": "2026-11-30T20:21:43+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_5STARMAX/index.m3u8",
             "result": "reachable_hls",
@@ -44509,9 +44503,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:43+00:00",
+            "next_retry_at": "2026-12-07T20:21:43+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -44567,7 +44561,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:21+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_MOREMAX/index.m3u8",
             "result": "reachable_hls",
@@ -44577,9 +44571,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -46248,7 +46242,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:23+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8",
             "result": "reachable_hls",
@@ -46258,9 +46252,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -47941,7 +47935,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:23+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_DESTINATION_AMERICA/index.m3u8",
             "result": "reachable_hls",
@@ -47951,9 +47945,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -51425,7 +51419,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:28+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_E/index.m3u8",
             "result": "reachable_hls",
@@ -51435,9 +51429,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -55227,10 +55221,13 @@
         "Filmes"
       ],
       "classification": {
-        "primary": "outros",
-        "confidence": "baixa",
-        "score": 0,
-        "matched_terms": [],
+        "primary": "filmes",
+        "confidence": "alta",
+        "score": 90,
+        "matched_terms": [
+          "\\bwestern\\b"
+        ],
+        "also_matches": [],
         "method": "metadata_rules_v1"
       },
       "playback": {
@@ -55498,7 +55495,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:37+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8",
             "result": "reachable_hls",
@@ -55508,9 +55505,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -56672,7 +56669,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-30T20:19:37+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 404,
             "final_url": "http://23.237.104.106:8080/USA_FOX_DEPORTES/index.m3u8",
             "result": "not_found",
@@ -56682,9 +56679,9 @@
           },
           "recovery": {
             "state": "slow_recheck",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "not_found",
             "previous_result": "not_found",
             "reason": "retry_window"
@@ -57501,7 +57498,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:39+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_FUSE/index.m3u8",
             "result": "reachable_hls",
@@ -57511,9 +57508,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -57874,7 +57871,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-30T20:19:42+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -57884,9 +57881,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-29T16:23:02+00:00",
-            "next_retry_at": "2026-11-30T16:23:02+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-03T20:21:44+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -61173,7 +61170,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:54+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_HLN/index.m3u8",
             "result": "reachable_hls",
@@ -61183,9 +61180,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -64331,7 +64328,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:56+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_ION/index.m3u8",
             "result": "reachable_hls",
@@ -64341,9 +64338,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -68884,7 +68881,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-30T20:20:01+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 404,
             "final_url": "http://23.237.104.106:8080/USA_LMN/index.m3u8",
             "result": "not_found",
@@ -68894,9 +68891,9 @@
           },
           "recovery": {
             "state": "slow_recheck",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "not_found",
             "previous_result": "not_found",
             "reason": "retry_window"
@@ -70903,7 +70900,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-30T20:20:07+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 404,
             "final_url": "http://23.237.104.106:8080/USA_MSG/index.m3u8",
             "result": "not_found",
@@ -70913,9 +70910,9 @@
           },
           "recovery": {
             "state": "slow_recheck",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "not_found",
             "previous_result": "not_found",
             "reason": "retry_window"
@@ -74764,7 +74761,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:09+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_NBA/index.m3u8",
             "result": "reachable_hls",
@@ -74774,9 +74771,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -75100,21 +75097,16 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9f/KSNV_logo.svg",
       "logo_source": "iptv-org/api/logos.json",
       "categories": [
-        "geral",
-        "jornalismo"
+        "geral"
       ],
       "category_labels": [
-        "Geral",
-        "Jornalismo"
+        "Geral"
       ],
       "classification": {
-        "primary": "jornalismo",
-        "confidence": "alta",
-        "score": 90,
-        "matched_terms": [
-          "\\bnews\\b"
-        ],
-        "also_matches": [],
+        "primary": "outros",
+        "confidence": "baixa",
+        "score": 0,
+        "matched_terms": [],
         "method": "metadata_rules_v1"
       },
       "playback": {
@@ -75127,7 +75119,6 @@
         "normalized_name": "nbc",
         "terms": [
           "geral",
-          "jornalismo",
           "nbc",
           "nbcuswmaqtv"
         ]
@@ -76138,10 +76129,13 @@
         "Filmes"
       ],
       "classification": {
-        "primary": "outros",
-        "confidence": "baixa",
-        "score": 0,
-        "matched_terms": [],
+        "primary": "filmes",
+        "confidence": "alta",
+        "score": 90,
+        "matched_terms": [
+          "\\bmovies?\\b"
+        ],
+        "also_matches": [],
         "method": "metadata_rules_v1"
       },
       "playback": {
@@ -80418,7 +80412,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:31+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_OWN/index.m3u8",
             "result": "reachable_hls",
@@ -80428,9 +80422,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -80549,7 +80543,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:30+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_OAN/index.m3u8",
             "result": "reachable_hls",
@@ -80559,9 +80553,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -82262,7 +82256,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:31+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8",
             "result": "reachable_hls",
@@ -82272,9 +82266,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -84246,13 +84240,10 @@
         "Música"
       ],
       "classification": {
-        "primary": "musica",
-        "confidence": "alta",
-        "score": 90,
-        "matched_terms": [
-          "\\bradio\\b"
-        ],
-        "also_matches": [],
+        "primary": "outros",
+        "confidence": "baixa",
+        "score": 0,
+        "matched_terms": [],
         "method": "metadata_rules_v1"
       },
       "playback": {
@@ -85706,7 +85697,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-30T20:20:34+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 404,
             "final_url": "http://23.237.104.106:8080/USA_REELZ/index.m3u8",
             "result": "not_found",
@@ -85716,9 +85707,9 @@
           },
           "recovery": {
             "state": "slow_recheck",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "not_found",
             "previous_result": "not_found",
             "reason": "retry_window"
@@ -85975,7 +85966,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:34+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_REVOLT/index.m3u8",
             "result": "reachable_hls",
@@ -85985,9 +85976,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -86845,7 +86836,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:35+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8",
             "result": "reachable_hls",
@@ -86855,9 +86846,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -87451,13 +87442,10 @@
         "Documentários"
       ],
       "classification": {
-        "primary": "documentarios",
-        "confidence": "alta",
-        "score": 90,
-        "matched_terms": [
-          "\\bwild\\b"
-        ],
-        "also_matches": [],
+        "primary": "outros",
+        "confidence": "baixa",
+        "score": 0,
+        "matched_terms": [],
         "method": "metadata_rules_v1"
       },
       "playback": {
@@ -87935,7 +87923,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-30T20:20:35+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -87945,9 +87933,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-30T08:08:32+00:00",
-            "next_retry_at": "2026-11-30T14:08:32+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-01T20:21:44+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -89004,7 +88992,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:36+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8",
             "result": "reachable_hls",
@@ -89014,9 +89002,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -89216,10 +89204,13 @@
         "Lifestyle"
       ],
       "classification": {
-        "primary": "outros",
-        "confidence": "baixa",
-        "score": 0,
-        "matched_terms": [],
+        "primary": "lifestyle",
+        "confidence": "media",
+        "score": 70,
+        "matched_terms": [
+          "\\blifestyle\\b"
+        ],
+        "also_matches": [],
         "method": "metadata_rules_v1"
       },
       "playback": {
@@ -90362,7 +90353,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:39+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8",
             "result": "reachable_hls",
@@ -90372,9 +90363,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -90434,7 +90425,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-30T20:20:39+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 404,
             "final_url": "http://23.237.104.106:8080/USA_STARZ_CINEMA/index.m3u8",
             "result": "not_found",
@@ -90444,9 +90435,9 @@
           },
           "recovery": {
             "state": "slow_recheck",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "not_found",
             "previous_result": "not_found",
             "reason": "retry_window"
@@ -90506,7 +90497,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:39+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8",
             "result": "reachable_hls",
@@ -90516,9 +90507,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -90647,7 +90638,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:39+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8",
             "result": "reachable_hls",
@@ -90657,9 +90648,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -93253,7 +93244,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-30T20:20:48+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 403,
             "final_url": "http://158.172.155.130:8000/play/a0at/index.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -93262,12 +93253,12 @@
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "retry_scheduled",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-27T08:23:41+00:00",
-            "next_retry_at": "2026-11-30T08:23:41+00:00",
-            "last_result": "timeout",
-            "previous_result": "timeout",
+            "state": "restricted_review",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-30T20:21:44+00:00",
+            "last_result": "forbidden_or_geo_restricted",
+            "previous_result": "forbidden_or_geo_restricted",
             "reason": "retry_window"
           }
         },
@@ -98046,7 +98037,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:45+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_TENNIS/index.m3u8",
             "result": "reachable_hls",
@@ -98056,9 +98047,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -103247,7 +103238,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-30T20:20:53+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -103257,9 +103248,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-29T16:23:02+00:00",
-            "next_retry_at": "2026-11-30T16:23:02+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-03T20:21:44+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -103445,7 +103436,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:21:00+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_VICETV/index.m3u8",
             "result": "reachable_hls",
@@ -103455,9 +103446,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -105129,13 +105120,10 @@
         "Jornalismo"
       ],
       "classification": {
-        "primary": "jornalismo",
-        "confidence": "alta",
-        "score": 90,
-        "matched_terms": [
-          "\\bnews\\b"
-        ],
-        "also_matches": [],
+        "primary": "outros",
+        "confidence": "baixa",
+        "score": 0,
+        "matched_terms": [],
         "method": "metadata_rules_v1"
       },
       "playback": {
@@ -105283,7 +105271,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:21:01+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_WGN/index.m3u8",
             "result": "reachable_hls",
@@ -105293,9 +105281,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -105682,15 +105670,10 @@
         "Música"
       ],
       "classification": {
-        "primary": "musica",
-        "confidence": "alta",
-        "score": 90,
-        "matched_terms": [
-          "\\bradio\\b"
-        ],
-        "also_matches": [
-          "educacao_cultura"
-        ],
+        "primary": "outros",
+        "confidence": "baixa",
+        "score": 0,
+        "matched_terms": [],
         "method": "metadata_rules_v1"
       },
       "playback": {
@@ -106450,7 +106433,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:21:01+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_WE_TV/index.m3u8",
             "result": "reachable_hls",
@@ -106460,9 +106443,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -109875,10 +109858,13 @@
         "Jornalismo"
       ],
       "classification": {
-        "primary": "outros",
-        "confidence": "baixa",
-        "score": 0,
-        "matched_terms": [],
+        "primary": "jornalismo",
+        "confidence": "alta",
+        "score": 90,
+        "matched_terms": [
+          "\\bnews\\b"
+        ],
+        "also_matches": [],
         "method": "metadata_rules_v1"
       },
       "playback": {
@@ -110543,7 +110529,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-30T20:20:49+00:00",
+            "checked_at": "2026-11-30T20:21:44+00:00",
             "http_status": 404,
             "final_url": "http://23.237.104.106:8080/USA_TRUTV/index.m3u8",
             "result": "not_found",
@@ -110552,13 +110538,13 @@
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-23T19:20:52+00:00",
-            "next_retry_at": "2026-11-30T19:20:52+00:00",
-            "last_result": "reachable_hls",
-            "previous_result": "reachable_hls",
-            "reason": "scheduled_health_check"
+            "state": "slow_recheck",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-11-30T20:21:44+00:00",
+            "next_retry_at": "2026-12-07T20:21:44+00:00",
+            "last_result": "not_found",
+            "previous_result": "not_found",
+            "reason": "retry_window"
           }
         },
         {
