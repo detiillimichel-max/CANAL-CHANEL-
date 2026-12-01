@@ -30,15 +30,12 @@
     },
     "validation_checked_at": "2026-11-30T20:17:13+00:00",
     "recovery": {
-      "checked": 38,
-      "result_connection_error": 3,
-      "result_forbidden_or_geo_restricted": 1,
-      "result_not_found": 6,
-      "result_reachable_hls": 28,
-      "skipped_retry_window": 335,
-      "skipped_stable_hls": 1136
+      "checked": 4,
+      "result_reachable_hls": 4,
+      "skipped_retry_window": 345,
+      "skipped_stable_hls": 1160
     },
-    "recovery_checked_at": "2026-11-30T20:21:42+00:00",
+    "recovery_checked_at": "2026-12-01T01:53:43+00:00",
     "classification": {
       "desenhos": 29,
       "documentarios": 33,
@@ -35376,7 +35373,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:46+00:00",
+            "checked_at": "2026-12-01T01:53:43+00:00",
             "http_status": 206,
             "final_url": "https://tv.gunaz.tv/hls/live.m3u8",
             "result": "reachable_hls",
@@ -35386,9 +35383,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-23T23:48:48+00:00",
-            "next_retry_at": "2026-11-30T23:48:48+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-01T01:53:43+00:00",
+            "next_retry_at": "2026-12-08T01:53:43+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -39371,7 +39368,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:55+00:00",
+            "checked_at": "2026-12-01T01:53:43+00:00",
             "http_status": 200,
             "final_url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1us/master.m3u8",
             "result": "reachable_hls",
@@ -39381,12 +39378,12 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-11-23T23:48:48+00:00",
-            "next_retry_at": "2026-11-30T23:48:48+00:00",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-01T01:53:43+00:00",
+            "next_retry_at": "2026-12-08T01:53:43+00:00",
             "last_result": "reachable_hls",
-            "previous_result": "connection_error",
-            "reason": "retry_window"
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ],
@@ -39471,7 +39468,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:55+00:00",
+            "checked_at": "2026-12-01T01:53:43+00:00",
             "http_status": 200,
             "final_url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn2us/master.m3u8",
             "result": "reachable_hls",
@@ -39481,12 +39478,12 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-11-23T23:48:48+00:00",
-            "next_retry_at": "2026-11-30T23:48:48+00:00",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-01T01:53:43+00:00",
+            "next_retry_at": "2026-12-08T01:53:43+00:00",
             "last_result": "reachable_hls",
-            "previous_result": "connection_error",
-            "reason": "retry_window"
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ],
@@ -39571,7 +39568,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:55+00:00",
+            "checked_at": "2026-12-01T01:53:43+00:00",
             "http_status": 200,
             "final_url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1uswest/master.m3u8",
             "result": "reachable_hls",
@@ -39581,12 +39578,12 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-11-23T23:48:48+00:00",
-            "next_retry_at": "2026-11-30T23:48:48+00:00",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-01T01:53:43+00:00",
+            "next_retry_at": "2026-12-08T01:53:43+00:00",
             "last_result": "reachable_hls",
-            "previous_result": "connection_error",
-            "reason": "retry_window"
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ],
@@ -120015,7 +120012,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-11-30T20:21:42+00:00",
+    "checked_at": "2026-12-01T01:53:43+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
