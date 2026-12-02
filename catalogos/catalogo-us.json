@@ -20,22 +20,27 @@
     "validation": {
       "connection_error": 35,
       "dns_error": 10,
-      "forbidden_or_geo_restricted": 99,
+      "forbidden_or_geo_restricted": 100,
       "http_error": 20,
-      "not_found": 44,
-      "reachable_hls": 1164,
+      "not_found": 45,
+      "reachable_hls": 1157,
       "reachable_non_hls": 36,
       "server_error": 19,
-      "timeout": 82
+      "timeout": 87
     },
     "validation_checked_at": "2026-11-30T20:17:13+00:00",
     "recovery": {
-      "checked": 4,
-      "result_reachable_hls": 4,
-      "skipped_retry_window": 345,
-      "skipped_stable_hls": 1160
+      "checked": 85,
+      "result_connection_error": 1,
+      "result_forbidden_or_geo_restricted": 1,
+      "result_not_found": 2,
+      "result_reachable_hls": 61,
+      "result_reachable_non_hls": 1,
+      "result_timeout": 19,
+      "skipped_retry_window": 328,
+      "skipped_stable_hls": 1096
     },
-    "recovery_checked_at": "2026-12-01T01:53:43+00:00",
+    "recovery_checked_at": "2026-12-02T02:11:00+00:00",
     "classification": {
       "desenhos": 29,
       "documentarios": 33,
@@ -9075,7 +9080,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-30T20:19:10+00:00",
+            "checked_at": "2026-12-02T02:11:03+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -9085,9 +9090,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 6,
-            "last_attempt_at": "2026-11-24T22:21:36+00:00",
-            "next_retry_at": "2026-12-01T22:21:36+00:00",
+            "attempt_count": 7,
+            "last_attempt_at": "2026-12-02T02:11:03+00:00",
+            "next_retry_at": "2026-12-09T02:11:03+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -10935,7 +10940,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:13+00:00",
+            "checked_at": "2026-12-02T02:11:03+00:00",
             "http_status": 200,
             "final_url": "https://tgn.bozztv.com/betterlife/betterhealth/betterhealth/index.m3u8",
             "result": "reachable_hls",
@@ -10945,9 +10950,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:03+00:00",
+            "next_retry_at": "2026-12-09T02:11:03+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -11035,7 +11040,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:13+00:00",
+            "checked_at": "2026-12-02T02:11:03+00:00",
             "http_status": 200,
             "final_url": "https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8",
             "result": "reachable_hls",
@@ -11045,9 +11050,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:03+00:00",
+            "next_retry_at": "2026-12-09T02:11:03+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -11138,7 +11143,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:13+00:00",
+            "checked_at": "2026-12-02T02:11:03+00:00",
             "http_status": 200,
             "final_url": "https://tgn.bozztv.com/betterlife/betterlife/betterlife/index.m3u8",
             "result": "reachable_hls",
@@ -11148,9 +11153,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:03+00:00",
+            "next_retry_at": "2026-12-09T02:11:03+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -14238,7 +14243,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:17+00:00",
+            "checked_at": "2026-12-02T02:11:03+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-camerasmile/index.m3u8",
             "result": "reachable_hls",
@@ -14248,9 +14253,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:03+00:00",
+            "next_retry_at": "2026-12-09T02:11:03+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -16475,7 +16480,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:19+00:00",
+            "checked_at": "2026-12-02T02:11:03+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-celebrityscene/index.m3u8",
             "result": "reachable_hls",
@@ -16485,9 +16490,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:03+00:00",
+            "next_retry_at": "2026-12-09T02:11:03+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -16966,7 +16971,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:20+00:00",
+            "checked_at": "2026-12-02T02:11:03+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-chefchampion/index.m3u8",
             "result": "reachable_hls",
@@ -16976,9 +16981,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:03+00:00",
+            "next_retry_at": "2026-12-09T02:11:03+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -17068,7 +17073,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:20+00:00",
+            "checked_at": "2026-12-02T02:11:03+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-chefrock/index.m3u8",
             "result": "reachable_hls",
@@ -17078,9 +17083,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:03+00:00",
+            "next_retry_at": "2026-12-09T02:11:03+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -18299,22 +18304,22 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "reachable_hls",
+          "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-30T20:19:21+00:00",
-            "http_status": 200,
-            "final_url": "http://38.65.175.84:8000/play/a093/index.m3u8",
-            "result": "reachable_hls",
-            "hls_status": "accessible",
-            "detail": "hls_accessible",
+            "checked_at": "2026-12-02T02:11:03+00:00",
+            "http_status": null,
+            "final_url": null,
+            "result": "timeout",
+            "hls_status": "not_confirmed",
+            "detail": "connection_timeout",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T22:21:36+00:00",
-            "next_retry_at": "2026-12-01T22:21:36+00:00",
-            "last_result": "reachable_hls",
+            "state": "retry_scheduled",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:03+00:00",
+            "next_retry_at": "2026-12-05T02:11:03+00:00",
+            "last_result": "timeout",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
           }
@@ -18784,7 +18789,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:21+00:00",
+            "checked_at": "2026-12-02T02:11:03+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8",
             "result": "reachable_hls",
@@ -18794,9 +18799,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:03+00:00",
+            "next_retry_at": "2026-12-09T02:11:03+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -24314,22 +24319,22 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "reachable_hls",
+          "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-30T20:19:25+00:00",
-            "http_status": 200,
-            "final_url": "http://38.65.175.84:8000/play/a0an/index.m3u8",
-            "result": "reachable_hls",
-            "hls_status": "accessible",
-            "detail": "hls_accessible",
+            "checked_at": "2026-12-02T02:11:03+00:00",
+            "http_status": null,
+            "final_url": null,
+            "result": "timeout",
+            "hls_status": "not_confirmed",
+            "detail": "connection_timeout",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T22:21:36+00:00",
-            "next_retry_at": "2026-12-01T22:21:36+00:00",
-            "last_result": "reachable_hls",
+            "state": "retry_scheduled",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:03+00:00",
+            "next_retry_at": "2026-12-05T02:11:03+00:00",
+            "last_result": "timeout",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
           }
@@ -25414,7 +25419,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-30T20:19:25+00:00",
+            "checked_at": "2026-12-02T02:11:03+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -25424,9 +25429,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-11-24T22:21:36+00:00",
-            "next_retry_at": "2026-12-01T22:21:36+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-02T02:11:03+00:00",
+            "next_retry_at": "2026-12-09T02:11:03+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -25443,7 +25448,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-30T20:19:25+00:00",
+            "checked_at": "2026-12-02T02:11:04+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -25453,9 +25458,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-11-24T22:21:36+00:00",
-            "next_retry_at": "2026-12-01T22:21:36+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-02T02:11:04+00:00",
+            "next_retry_at": "2026-12-09T02:11:04+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -25472,7 +25477,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-30T20:19:25+00:00",
+            "checked_at": "2026-12-02T02:11:11+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -25482,9 +25487,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-11-24T22:21:36+00:00",
-            "next_retry_at": "2026-12-01T22:21:36+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-02T02:11:11+00:00",
+            "next_retry_at": "2026-12-09T02:11:11+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -27679,7 +27684,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-30T20:19:32+00:00",
+            "checked_at": "2026-12-02T02:11:11+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -27689,9 +27694,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-11-24T22:21:44+00:00",
-            "next_retry_at": "2026-12-01T22:21:44+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-02T02:11:11+00:00",
+            "next_retry_at": "2026-12-09T02:11:11+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -34695,7 +34700,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:45+00:00",
+            "checked_at": "2026-12-02T02:11:11+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8",
             "result": "reachable_hls",
@@ -34705,9 +34710,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:11+00:00",
+            "next_retry_at": "2026-12-09T02:11:11+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -35159,7 +35164,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:46+00:00",
+            "checked_at": "2026-12-02T02:11:11+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/dvrfl04/itv04019/index.m3u8",
             "result": "reachable_hls",
@@ -35169,9 +35174,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:11+00:00",
+            "next_retry_at": "2026-12-09T02:11:11+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -35794,7 +35799,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:47+00:00",
+            "checked_at": "2026-12-02T02:11:12+00:00",
             "http_status": 200,
             "final_url": "https://tgn.bozztv.com/watc57/watc57-harmony/watc57-harmony/index.m3u8",
             "result": "reachable_hls",
@@ -35804,9 +35809,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:12+00:00",
+            "next_retry_at": "2026-12-09T02:11:12+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -35994,7 +35999,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-30T20:19:47+00:00",
+            "checked_at": "2026-12-02T02:11:12+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -36004,9 +36009,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-11-24T22:21:44+00:00",
-            "next_retry_at": "2026-12-01T22:21:44+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-02T02:11:12+00:00",
+            "next_retry_at": "2026-12-09T02:11:12+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -36364,7 +36369,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-30T20:19:48+00:00",
+            "checked_at": "2026-12-02T02:11:12+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -36374,9 +36379,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-11-24T22:21:44+00:00",
-            "next_retry_at": "2026-12-01T22:21:44+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-02T02:11:12+00:00",
+            "next_retry_at": "2026-12-09T02:11:12+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -37422,7 +37427,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-30T20:19:50+00:00",
+            "checked_at": "2026-12-02T02:11:12+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -37432,9 +37437,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-11-24T22:21:44+00:00",
-            "next_retry_at": "2026-12-01T22:21:44+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-02T02:11:12+00:00",
+            "next_retry_at": "2026-12-09T02:11:12+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -38866,7 +38871,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:54+00:00",
+            "checked_at": "2026-12-02T02:11:19+00:00",
             "http_status": 200,
             "final_url": "https://bozztv.com/hwotta/playlist/playlist.m3u8",
             "result": "reachable_hls",
@@ -38876,9 +38881,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:19+00:00",
+            "next_retry_at": "2026-12-09T02:11:19+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -40516,22 +40521,22 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "reachable_hls",
+          "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-30T20:19:55+00:00",
-            "http_status": 200,
-            "final_url": "http://38.65.175.84:8000/play/a0ch/index.m3u8",
-            "result": "reachable_hls",
-            "hls_status": "accessible",
-            "detail": "hls_accessible",
+            "checked_at": "2026-12-02T02:11:19+00:00",
+            "http_status": null,
+            "final_url": null,
+            "result": "timeout",
+            "hls_status": "not_confirmed",
+            "detail": "connection_timeout",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T22:21:44+00:00",
-            "next_retry_at": "2026-12-01T22:21:44+00:00",
-            "last_result": "reachable_hls",
+            "state": "retry_scheduled",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:19+00:00",
+            "next_retry_at": "2026-12-05T02:11:19+00:00",
+            "last_result": "timeout",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
           }
@@ -41145,7 +41150,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:19:56+00:00",
+            "checked_at": "2026-12-02T02:11:19+00:00",
             "http_status": 200,
             "final_url": "https://rpn3.bozztv.com/jbstv-srt/srt-push/jbstv/playlist.m3u8",
             "result": "reachable_hls",
@@ -41155,9 +41160,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:19+00:00",
+            "next_retry_at": "2026-12-09T02:11:19+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -44924,7 +44929,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-30T20:20:00+00:00",
+            "checked_at": "2026-12-02T02:11:19+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -44934,9 +44939,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-11-24T22:21:44+00:00",
-            "next_retry_at": "2026-12-01T22:21:44+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-02T02:11:19+00:00",
+            "next_retry_at": "2026-12-09T02:11:19+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -45754,7 +45759,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:01+00:00",
+            "checked_at": "2026-12-02T02:11:20+00:00",
             "http_status": 200,
             "final_url": "https://tgn.bozztv.com/lifevision/lifevision/index.m3u8",
             "result": "reachable_hls",
@@ -45764,9 +45769,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:20+00:00",
+            "next_retry_at": "2026-12-09T02:11:20+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -47622,7 +47627,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:04+00:00",
+            "checked_at": "2026-12-02T02:11:20+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-mwg/index.m3u8",
             "result": "reachable_hls",
@@ -47632,9 +47637,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:20+00:00",
+            "next_retry_at": "2026-12-09T02:11:20+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -49992,7 +49997,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-30T20:20:05+00:00",
+            "checked_at": "2026-12-02T02:11:20+00:00",
             "http_status": 404,
             "final_url": "http://23.237.104.106:8080/USA_MLB_STRIKE_ZONE/index.m3u8",
             "result": "not_found",
@@ -50002,11 +50007,11 @@
           },
           "recovery": {
             "state": "slow_recheck",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:20+00:00",
+            "next_retry_at": "2026-12-09T02:11:20+00:00",
             "last_result": "not_found",
-            "previous_result": "timeout",
+            "previous_result": "not_found",
             "reason": "retry_window"
           }
         }
@@ -55821,7 +55826,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-30T20:20:24+00:00",
+            "checked_at": "2026-12-02T02:11:20+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -55831,9 +55836,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-11-24T22:21:52+00:00",
-            "next_retry_at": "2026-12-01T22:21:52+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-02T02:11:20+00:00",
+            "next_retry_at": "2026-12-09T02:11:20+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -57100,7 +57105,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:29+00:00",
+            "checked_at": "2026-12-02T02:11:20+00:00",
             "http_status": 200,
             "final_url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=15811",
             "result": "reachable_hls",
@@ -57110,9 +57115,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:20+00:00",
+            "next_retry_at": "2026-12-09T02:11:20+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -59533,22 +59538,22 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "reachable_hls",
+          "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-30T20:20:32+00:00",
-            "http_status": 200,
-            "final_url": "https://tgn.bozztv.com/cus01/ucur1/Payvand/index.m3u8",
-            "result": "reachable_hls",
-            "hls_status": "accessible",
-            "detail": "hls_accessible",
+            "checked_at": "2026-12-02T02:11:20+00:00",
+            "http_status": null,
+            "final_url": null,
+            "result": "timeout",
+            "hls_status": "not_confirmed",
+            "detail": "connection_timeout",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
-            "last_result": "reachable_hls",
+            "state": "retry_scheduled",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:20+00:00",
+            "next_retry_at": "2026-12-05T02:11:20+00:00",
+            "last_result": "timeout",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
           }
@@ -59564,22 +59569,22 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "reachable_hls",
+          "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-30T20:20:32+00:00",
-            "http_status": 200,
-            "final_url": "https://bozztv.com/cus01/ucur1/Payvand/index.m3u8",
-            "result": "reachable_hls",
-            "hls_status": "accessible",
-            "detail": "hls_accessible",
+            "checked_at": "2026-12-02T02:11:21+00:00",
+            "http_status": null,
+            "final_url": null,
+            "result": "timeout",
+            "hls_status": "not_confirmed",
+            "detail": "connection_timeout",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
-            "last_result": "reachable_hls",
+            "state": "retry_scheduled",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:21+00:00",
+            "next_retry_at": "2026-12-05T02:11:21+00:00",
+            "last_result": "timeout",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
           }
@@ -60582,24 +60587,24 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "reachable_hls",
+          "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-11-30T20:20:33+00:00",
-            "http_status": 206,
+            "checked_at": "2026-12-02T02:11:27+00:00",
+            "http_status": 403,
             "final_url": "http://trn03.bozztv.com/gin-positiv/index.m3u8",
-            "result": "reachable_hls",
-            "hls_status": "accessible",
-            "detail": "hls_accessible",
+            "result": "forbidden_or_geo_restricted",
+            "hls_status": "not_confirmed",
+            "detail": "http_403",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
-            "last_result": "reachable_hls",
-            "previous_result": "forbidden_or_geo_restricted",
-            "reason": "retry_window"
+            "state": "restricted_review",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:27+00:00",
+            "next_retry_at": "2027-01-01T02:11:27+00:00",
+            "last_result": "forbidden_or_geo_restricted",
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ],
@@ -61494,7 +61499,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:34+00:00",
+            "checked_at": "2026-12-02T02:11:27+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/radiant/radiant/radiant/index.m3u8",
             "result": "reachable_hls",
@@ -61504,9 +61509,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:38+00:00",
-            "next_retry_at": "2026-12-01T09:48:38+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:27+00:00",
+            "next_retry_at": "2026-12-09T02:11:27+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -64829,7 +64834,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-11-30T20:21:44+00:00",
+            "checked_at": "2026-12-02T02:11:27+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -64839,9 +64844,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-30T20:21:44+00:00",
-            "next_retry_at": "2026-12-01T20:21:44+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:27+00:00",
+            "next_retry_at": "2026-12-05T02:11:27+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -68205,7 +68210,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:40+00:00",
+            "checked_at": "2026-12-02T02:11:28+00:00",
             "http_status": 200,
             "final_url": "https://bozztv.com/uni10rtmp/ssstv1-cdn/smil:ssstv1web.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -68215,9 +68220,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:28+00:00",
+            "next_retry_at": "2026-12-09T02:11:28+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -68234,7 +68239,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:40+00:00",
+            "checked_at": "2026-12-02T02:11:28+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/ssstv/ssstv1-cdn/smil:ssstv1web.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -68244,9 +68249,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:28+00:00",
+            "next_retry_at": "2026-12-09T02:11:28+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -68334,7 +68339,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:41+00:00",
+            "checked_at": "2026-12-02T02:11:28+00:00",
             "http_status": 200,
             "final_url": "https://bozztv.com/uni10rtmp/ssstv2-cdn/smil:ssstv2web.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -68344,9 +68349,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:28+00:00",
+            "next_retry_at": "2026-12-09T02:11:28+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -68363,7 +68368,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:41+00:00",
+            "checked_at": "2026-12-02T02:11:28+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/ssstv/ssstv2-cdn/smil:ssstv2web.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -68373,9 +68378,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:28+00:00",
+            "next_retry_at": "2026-12-09T02:11:28+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -68492,7 +68497,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-30T20:20:41+00:00",
+            "checked_at": "2026-12-02T02:11:28+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -68502,9 +68507,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-11-24T22:21:52+00:00",
-            "next_retry_at": "2026-12-01T22:21:52+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-02T02:11:28+00:00",
+            "next_retry_at": "2026-12-09T02:11:28+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -69738,7 +69743,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-30T20:20:44+00:00",
+            "checked_at": "2026-12-02T02:11:28+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -69748,9 +69753,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-11-24T22:21:52+00:00",
-            "next_retry_at": "2026-12-01T22:21:52+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-02T02:11:28+00:00",
+            "next_retry_at": "2026-12-09T02:11:28+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -71823,7 +71828,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:46+00:00",
+            "checked_at": "2026-12-02T02:11:28+00:00",
             "http_status": 200,
             "final_url": "https://tgn.bozztv.com/watc57/watc57-theloop/watc57-theloop/index.m3u8",
             "result": "reachable_hls",
@@ -71833,9 +71838,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:28+00:00",
+            "next_retry_at": "2026-12-09T02:11:28+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -72114,7 +72119,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:46+00:00",
+            "checked_at": "2026-12-02T02:11:29+00:00",
             "http_status": 200,
             "final_url": "https://tgn.bozztv.com/watc57/watc57-2/watc57-2/index.m3u8",
             "result": "reachable_hls",
@@ -72124,9 +72129,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:29+00:00",
+            "next_retry_at": "2026-12-09T02:11:29+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -72646,7 +72651,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:47+00:00",
+            "checked_at": "2026-12-02T02:11:29+00:00",
             "http_status": 200,
             "final_url": "https://thedovetv.bozztv.com/thedovetv/thedovetv/index.m3u8",
             "result": "reachable_hls",
@@ -72656,9 +72661,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:29+00:00",
+            "next_retry_at": "2026-12-09T02:11:29+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -72860,7 +72865,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:47+00:00",
+            "checked_at": "2026-12-02T02:11:29+00:00",
             "http_status": 200,
             "final_url": "https://bozztv.com/1gbw5/tintv/tintv/playlist.m3u8",
             "result": "reachable_hls",
@@ -72870,9 +72875,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:29+00:00",
+            "next_retry_at": "2026-12-09T02:11:29+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -76189,7 +76194,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:50+00:00",
+            "checked_at": "2026-12-02T02:11:29+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvsbowling/index.m3u8",
             "result": "reachable_hls",
@@ -76199,9 +76204,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:29+00:00",
+            "next_retry_at": "2026-12-09T02:11:29+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -76289,7 +76294,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:50+00:00",
+            "checked_at": "2026-12-02T02:11:29+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8",
             "result": "reachable_hls",
@@ -76299,9 +76304,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:29+00:00",
+            "next_retry_at": "2026-12-09T02:11:29+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -76389,7 +76394,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:50+00:00",
+            "checked_at": "2026-12-02T02:11:29+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvsmystery/index.m3u8",
             "result": "reachable_hls",
@@ -76399,9 +76404,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:29+00:00",
+            "next_retry_at": "2026-12-09T02:11:29+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -76489,7 +76494,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:50+00:00",
+            "checked_at": "2026-12-02T02:11:29+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvsclassicmovies/index.m3u8",
             "result": "reachable_hls",
@@ -76499,9 +76504,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:29+00:00",
+            "next_retry_at": "2026-12-09T02:11:29+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -76593,7 +76598,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:50+00:00",
+            "checked_at": "2026-12-02T02:11:29+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvs/index.m3u8",
             "result": "reachable_hls",
@@ -76603,9 +76608,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:29+00:00",
+            "next_retry_at": "2026-12-09T02:11:29+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -76696,7 +76701,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:50+00:00",
+            "checked_at": "2026-12-02T02:11:30+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvscomedy/index.m3u8",
             "result": "reachable_hls",
@@ -76706,9 +76711,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:30+00:00",
+            "next_retry_at": "2026-12-09T02:11:30+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -76799,7 +76804,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:50+00:00",
+            "checked_at": "2026-12-02T02:11:30+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8",
             "result": "reachable_hls",
@@ -76809,9 +76814,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:30+00:00",
+            "next_retry_at": "2026-12-09T02:11:30+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -76902,7 +76907,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:50+00:00",
+            "checked_at": "2026-12-02T02:11:30+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-TVSFamilyChannel/index.m3u8",
             "result": "reachable_hls",
@@ -76912,9 +76917,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:30+00:00",
+            "next_retry_at": "2026-12-09T02:11:30+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -77002,7 +77007,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:50+00:00",
+            "checked_at": "2026-12-02T02:11:30+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8",
             "result": "reachable_non_hls",
@@ -77012,9 +77017,9 @@
           },
           "recovery": {
             "state": "non_hls_review",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:30+00:00",
+            "next_retry_at": "2026-12-09T02:11:30+00:00",
             "last_result": "reachable_non_hls",
             "previous_result": "reachable_non_hls",
             "reason": "retry_window"
@@ -77105,7 +77110,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:50+00:00",
+            "checked_at": "2026-12-02T02:11:30+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-TVSFlashback/index.m3u8",
             "result": "reachable_hls",
@@ -77115,9 +77120,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:30+00:00",
+            "next_retry_at": "2026-12-09T02:11:30+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -77205,7 +77210,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:50+00:00",
+            "checked_at": "2026-12-02T02:11:30+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvsfrontier/index.m3u8",
             "result": "reachable_hls",
@@ -77215,9 +77220,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:30+00:00",
+            "next_retry_at": "2026-12-09T02:11:30+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -77285,7 +77290,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:50+00:00",
+            "checked_at": "2026-12-02T02:11:30+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-hitops/index.m3u8",
             "result": "reachable_hls",
@@ -77295,9 +77300,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:30+00:00",
+            "next_retry_at": "2026-12-09T02:11:30+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -77385,7 +77390,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:50+00:00",
+            "checked_at": "2026-12-02T02:11:30+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8",
             "result": "reachable_hls",
@@ -77395,9 +77400,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:39+00:00",
-            "next_retry_at": "2026-12-01T09:48:39+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:30+00:00",
+            "next_retry_at": "2026-12-09T02:11:30+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -77485,22 +77490,22 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "reachable_hls",
+          "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-11-30T20:20:50+00:00",
-            "http_status": 200,
+            "checked_at": "2026-12-02T02:11:30+00:00",
+            "http_status": 404,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvsmainst/index.m3u8",
-            "result": "reachable_hls",
-            "hls_status": "accessible",
-            "detail": "hls_accessible",
+            "result": "not_found",
+            "hls_status": "not_confirmed",
+            "detail": "http_404",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
-            "last_result": "reachable_hls",
+            "state": "slow_recheck",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:30+00:00",
+            "next_retry_at": "2026-12-09T02:11:30+00:00",
+            "last_result": "not_found",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
           }
@@ -77587,7 +77592,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:50+00:00",
+            "checked_at": "2026-12-02T02:11:31+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvsmusic/index.m3u8",
             "result": "reachable_hls",
@@ -77597,9 +77602,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:31+00:00",
+            "next_retry_at": "2026-12-09T02:11:31+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -77682,7 +77687,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:50+00:00",
+            "checked_at": "2026-12-02T02:11:31+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-nostalgia/index.m3u8",
             "result": "reachable_hls",
@@ -77692,9 +77697,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:31+00:00",
+            "next_retry_at": "2026-12-09T02:11:31+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -77782,7 +77787,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:51+00:00",
+            "checked_at": "2026-12-02T02:11:31+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvsNostalgiaMovies/index.m3u8",
             "result": "reachable_hls",
@@ -77792,9 +77797,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:31+00:00",
+            "next_retry_at": "2026-12-09T02:11:31+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -77885,7 +77890,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:51+00:00",
+            "checked_at": "2026-12-02T02:11:31+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-petparadenetwork/index.m3u8",
             "result": "reachable_hls",
@@ -77895,9 +77900,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:31+00:00",
+            "next_retry_at": "2026-12-09T02:11:31+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -77985,7 +77990,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:51+00:00",
+            "checked_at": "2026-12-02T02:11:31+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-TVSCartoonNetwork/index.m3u8",
             "result": "reachable_hls",
@@ -77995,9 +78000,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:31+00:00",
+            "next_retry_at": "2026-12-09T02:11:31+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -78085,7 +78090,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:51+00:00",
+            "checked_at": "2026-12-02T02:11:31+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvsgameshow/index.m3u8",
             "result": "reachable_hls",
@@ -78095,9 +78100,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:31+00:00",
+            "next_retry_at": "2026-12-09T02:11:31+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -78188,7 +78193,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:51+00:00",
+            "checked_at": "2026-12-02T02:11:31+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvsselect/index.m3u8",
             "result": "reachable_hls",
@@ -78198,9 +78203,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:31+00:00",
+            "next_retry_at": "2026-12-09T02:11:31+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -78282,7 +78287,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:51+00:00",
+            "checked_at": "2026-12-02T02:11:31+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvssports/index.m3u8",
             "result": "reachable_hls",
@@ -78292,9 +78297,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:31+00:00",
+            "next_retry_at": "2026-12-09T02:11:31+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -78385,7 +78390,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:51+00:00",
+            "checked_at": "2026-12-02T02:11:31+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvssportsbureau/index.m3u8",
             "result": "reachable_hls",
@@ -78395,9 +78400,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:31+00:00",
+            "next_retry_at": "2026-12-09T02:11:31+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -78480,7 +78485,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:51+00:00",
+            "checked_at": "2026-12-02T02:11:32+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-TVStalk/index.m3u8",
             "result": "reachable_hls",
@@ -78490,9 +78495,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:32+00:00",
+            "next_retry_at": "2026-12-09T02:11:32+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -78580,7 +78585,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:51+00:00",
+            "checked_at": "2026-12-02T02:11:32+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvstallyho/index.m3u8",
             "result": "reachable_hls",
@@ -78590,9 +78595,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:32+00:00",
+            "next_retry_at": "2026-12-09T02:11:32+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -78680,7 +78685,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:51+00:00",
+            "checked_at": "2026-12-02T02:11:32+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tavern/index.m3u8",
             "result": "reachable_hls",
@@ -78690,9 +78695,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:32+00:00",
+            "next_retry_at": "2026-12-09T02:11:32+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -78780,7 +78785,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:51+00:00",
+            "checked_at": "2026-12-02T02:11:32+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvstn/index.m3u8",
             "result": "reachable_hls",
@@ -78790,9 +78795,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:32+00:00",
+            "next_retry_at": "2026-12-09T02:11:32+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -78874,7 +78879,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:51+00:00",
+            "checked_at": "2026-12-02T02:11:32+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvstravel/index.m3u8",
             "result": "reachable_hls",
@@ -78884,9 +78889,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:32+00:00",
+            "next_retry_at": "2026-12-09T02:11:32+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -78977,7 +78982,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:51+00:00",
+            "checked_at": "2026-12-02T02:11:32+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvsturbo/index.m3u8",
             "result": "reachable_hls",
@@ -78987,9 +78992,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:32+00:00",
+            "next_retry_at": "2026-12-09T02:11:32+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -79077,7 +79082,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:51+00:00",
+            "checked_at": "2026-12-02T02:11:32+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvsvintage/index.m3u8",
             "result": "reachable_hls",
@@ -79087,9 +79092,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:32+00:00",
+            "next_retry_at": "2026-12-09T02:11:32+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -79177,7 +79182,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:51+00:00",
+            "checked_at": "2026-12-02T02:11:32+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8",
             "result": "reachable_hls",
@@ -79187,9 +79192,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:32+00:00",
+            "next_retry_at": "2026-12-09T02:11:32+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -79281,7 +79286,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:51+00:00",
+            "checked_at": "2026-12-02T02:11:32+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8",
             "result": "reachable_hls",
@@ -79291,9 +79296,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:32+00:00",
+            "next_retry_at": "2026-12-09T02:11:32+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -79566,7 +79571,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:51+00:00",
+            "checked_at": "2026-12-02T02:11:33+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/gusa/gusa-ConsumerDirect/index.m3u8",
             "result": "reachable_hls",
@@ -79576,9 +79581,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:33+00:00",
+            "next_retry_at": "2026-12-09T02:11:33+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -81504,7 +81509,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:20:58+00:00",
+            "checked_at": "2026-12-02T02:11:33+00:00",
             "http_status": 200,
             "final_url": "https://tgn.bozztv.com/vbstvcdn/vbstv/ngrp:vbstv_all/playlist.m3u8",
             "result": "reachable_hls",
@@ -81514,9 +81519,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:33+00:00",
+            "next_retry_at": "2026-12-09T02:11:33+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -81932,7 +81937,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:21:00+00:00",
+            "checked_at": "2026-12-02T02:11:33+00:00",
             "http_status": 200,
             "final_url": "https://tgn.bozztv.com/betterlife/bettervida/bettervida/index.m3u8",
             "result": "reachable_hls",
@@ -81942,9 +81947,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:33+00:00",
+            "next_retry_at": "2026-12-09T02:11:33+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -83049,7 +83054,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:21:01+00:00",
+            "checked_at": "2026-12-02T02:11:33+00:00",
             "http_status": 200,
             "final_url": "https://tgn2.bozztv.com/watc57/watc57-1/watc57-1/index.m3u8",
             "result": "reachable_hls",
@@ -83059,9 +83064,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:33+00:00",
+            "next_retry_at": "2026-12-09T02:11:33+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -85156,7 +85161,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-30T20:21:02+00:00",
+            "checked_at": "2026-12-02T02:11:33+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -85166,9 +85171,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-11-24T22:21:52+00:00",
-            "next_retry_at": "2026-12-01T22:21:52+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-02T02:11:33+00:00",
+            "next_retry_at": "2026-12-09T02:11:33+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -85185,7 +85190,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-11-30T20:21:02+00:00",
+            "checked_at": "2026-12-02T02:11:33+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -85195,9 +85200,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-11-24T22:22:00+00:00",
-            "next_retry_at": "2026-12-01T22:22:00+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-02T02:11:33+00:00",
+            "next_retry_at": "2026-12-09T02:11:33+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -86027,7 +86032,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:21:02+00:00",
+            "checked_at": "2026-12-02T02:11:33+00:00",
             "http_status": 200,
             "final_url": "https://rpn.bozztv.com/wlmb/wlmb/wlmb/index.m3u8",
             "result": "reachable_hls",
@@ -86037,9 +86042,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:33+00:00",
+            "next_retry_at": "2026-12-09T02:11:33+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -117640,7 +117645,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-11-30T20:21:18+00:00",
+            "checked_at": "2026-12-02T02:11:33+00:00",
             "http_status": 206,
             "final_url": "https://d16xlk626t29pt.cloudfront.net/ABR.m3u8",
             "result": "reachable_hls",
@@ -117650,9 +117655,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-24T09:48:40+00:00",
-            "next_retry_at": "2026-12-01T09:48:40+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-02T02:11:33+00:00",
+            "next_retry_at": "2026-12-09T02:11:33+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -120012,7 +120017,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-01T01:53:43+00:00",
+    "checked_at": "2026-12-02T02:11:00+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
