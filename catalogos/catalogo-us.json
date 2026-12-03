@@ -31,14 +31,13 @@
     },
     "validation_checked_at": "2026-12-03T09:05:49+00:00",
     "recovery": {
-      "checked": 19,
-      "result_not_found": 3,
-      "result_reachable_hls": 9,
-      "result_timeout": 7,
-      "skipped_retry_window": 357,
-      "skipped_stable_hls": 1133
+      "checked": 4,
+      "result_reachable_hls": 3,
+      "result_timeout": 1,
+      "skipped_retry_window": 375,
+      "skipped_stable_hls": 1130
     },
-    "recovery_checked_at": "2026-12-03T07:04:16+00:00",
+    "recovery_checked_at": "2026-12-03T09:10:33+00:00",
     "classification": {
       "desenhos": 29,
       "documentarios": 34,
@@ -10962,7 +10961,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-03T09:08:06+00:00",
+            "checked_at": "2026-12-03T09:10:33+00:00",
             "http_status": 206,
             "final_url": "https://tvsen5.aynaott.com/discoveryfamily/index.m3u8",
             "result": "reachable_hls",
@@ -10971,11 +10970,11 @@
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "slow_recheck",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-26T08:08:56+00:00",
-            "next_retry_at": "2026-12-03T08:08:56+00:00",
-            "last_result": "not_found",
+            "state": "stable_hls",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-03T09:10:33+00:00",
+            "next_retry_at": "2026-12-10T09:10:33+00:00",
+            "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
           }
@@ -17666,7 +17665,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-03T09:08:33+00:00",
+            "checked_at": "2026-12-03T09:10:33+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -17676,9 +17675,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-12-03T07:04:18+00:00",
-            "next_retry_at": "2026-12-03T08:04:18+00:00",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-03T09:10:33+00:00",
+            "next_retry_at": "2026-12-03T15:10:33+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -35136,7 +35135,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-03T09:09:41+00:00",
+            "checked_at": "2026-12-03T09:10:33+00:00",
             "http_status": 200,
             "final_url": "http://api.toonamiaftermath.com:3000/movies/playlist.m3u8",
             "result": "reachable_hls",
@@ -35146,9 +35145,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-26T08:08:56+00:00",
-            "next_retry_at": "2026-12-03T08:08:56+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-03T09:10:33+00:00",
+            "next_retry_at": "2026-12-10T09:10:33+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -39941,7 +39940,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-03T09:09:54+00:00",
+            "checked_at": "2026-12-03T09:10:33+00:00",
             "http_status": 206,
             "final_url": "https://tvsen5.aynaott.com/willowhd/index.m3u8",
             "result": "reachable_hls",
@@ -39950,11 +39949,11 @@
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "slow_recheck",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-11-26T08:08:56+00:00",
-            "next_retry_at": "2026-12-03T08:08:56+00:00",
-            "last_result": "not_found",
+            "state": "stable_hls",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-03T09:10:33+00:00",
+            "next_retry_at": "2026-12-10T09:10:33+00:00",
+            "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
           }
@@ -56385,7 +56384,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-03T07:04:16+00:00",
+    "checked_at": "2026-12-03T09:10:33+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
