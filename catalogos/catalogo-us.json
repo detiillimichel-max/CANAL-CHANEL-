@@ -31,13 +31,16 @@
     },
     "validation_checked_at": "2026-12-03T09:05:49+00:00",
     "recovery": {
-      "checked": 4,
-      "result_reachable_hls": 3,
-      "result_timeout": 1,
-      "skipped_retry_window": 375,
-      "skipped_stable_hls": 1130
+      "checked": 26,
+      "result_connection_error": 16,
+      "result_dns_error": 1,
+      "result_reachable_hls": 5,
+      "result_server_error": 1,
+      "result_timeout": 3,
+      "skipped_retry_window": 355,
+      "skipped_stable_hls": 1128
     },
-    "recovery_checked_at": "2026-12-03T09:10:33+00:00",
+    "recovery_checked_at": "2026-12-04T07:51:21+00:00",
     "classification": {
       "desenhos": 29,
       "documentarios": 34,
@@ -5724,7 +5727,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-03T09:07:46+00:00",
+            "checked_at": "2026-12-04T07:51:30+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8",
             "result": "reachable_hls",
@@ -5734,9 +5737,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-26T21:26:44+00:00",
-            "next_retry_at": "2026-12-03T21:26:44+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-04T07:51:30+00:00",
+            "next_retry_at": "2026-12-11T07:51:30+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -20726,7 +20729,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-03T09:08:04+00:00",
+            "checked_at": "2026-12-04T07:51:30+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_COOKING/index.m3u8",
             "result": "reachable_hls",
@@ -20736,9 +20739,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-26T21:26:44+00:00",
-            "next_retry_at": "2026-12-03T21:26:44+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-04T07:51:30+00:00",
+            "next_retry_at": "2026-12-11T07:51:30+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -33105,7 +33108,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-03T09:08:25+00:00",
+            "checked_at": "2026-12-04T07:51:30+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -33115,9 +33118,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-30T20:21:44+00:00",
-            "next_retry_at": "2026-12-03T20:21:44+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-12-04T07:51:30+00:00",
+            "next_retry_at": "2026-12-11T07:51:30+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -37615,7 +37618,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-03T09:10:33+00:00",
+            "checked_at": "2026-12-04T07:51:30+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -37625,9 +37628,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-12-03T09:10:33+00:00",
-            "next_retry_at": "2026-12-03T15:10:33+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-04T07:51:30+00:00",
+            "next_retry_at": "2026-12-05T07:51:30+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -39892,7 +39895,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-03T09:08:40+00:00",
+            "checked_at": "2026-12-04T07:51:30+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_IFC/index.m3u8",
             "result": "reachable_hls",
@@ -39902,9 +39905,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-26T21:26:44+00:00",
-            "next_retry_at": "2026-12-03T21:26:44+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-04T07:51:30+00:00",
+            "next_retry_at": "2026-12-11T07:51:30+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -49887,13 +49890,22 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-03T09:08:51+00:00",
+            "checked_at": "2026-12-04T07:51:30+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
             "hls_status": "not_confirmed",
             "detail": "connection_timeout",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-04T07:51:30+00:00",
+            "next_retry_at": "2026-12-04T08:51:30+00:00",
+            "last_result": "timeout",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         },
         {
@@ -49909,13 +49921,22 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-03T09:08:51+00:00",
+            "checked_at": "2026-12-04T07:51:30+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
             "hls_status": "not_confirmed",
             "detail": "connection_timeout",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-04T07:51:30+00:00",
+            "next_retry_at": "2026-12-04T08:51:30+00:00",
+            "last_result": "timeout",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -51526,7 +51547,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-03T09:08:54+00:00",
+            "checked_at": "2026-12-04T07:51:30+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8",
             "result": "reachable_hls",
@@ -51536,9 +51557,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-26T21:26:44+00:00",
-            "next_retry_at": "2026-12-03T21:26:44+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-04T07:51:30+00:00",
+            "next_retry_at": "2026-12-11T07:51:30+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -56607,7 +56628,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-03T09:09:14+00:00",
+            "checked_at": "2026-12-04T07:51:30+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -56617,9 +56638,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 6,
-            "last_attempt_at": "2026-11-26T21:26:45+00:00",
-            "next_retry_at": "2026-12-03T21:26:45+00:00",
+            "attempt_count": 7,
+            "last_attempt_at": "2026-12-04T07:51:30+00:00",
+            "next_retry_at": "2026-12-11T07:51:30+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -67824,13 +67845,22 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-12-03T09:09:29+00:00",
+            "checked_at": "2026-12-04T07:51:30+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
             "hls_status": "not_confirmed",
             "detail": "dns_resolution_failed",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-04T07:51:30+00:00",
+            "next_retry_at": "2026-12-04T08:51:30+00:00",
+            "last_result": "dns_error",
+            "previous_result": "dns_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -80981,7 +81011,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-03T09:09:49+00:00",
+            "checked_at": "2026-12-04T07:51:30+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -80991,9 +81021,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-30T20:21:44+00:00",
-            "next_retry_at": "2026-12-03T20:21:44+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-12-04T07:51:30+00:00",
+            "next_retry_at": "2026-12-11T07:51:30+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -88430,13 +88460,22 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-03T09:09:56+00:00",
+            "checked_at": "2026-12-04T07:51:30+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
             "hls_status": "not_confirmed",
             "detail": "[Errno -5] No address associated with hostname",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-04T07:51:30+00:00",
+            "next_retry_at": "2026-12-04T08:51:30+00:00",
+            "last_result": "connection_error",
+            "previous_result": "connection_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -88522,13 +88561,22 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-03T09:09:56+00:00",
+            "checked_at": "2026-12-04T07:51:30+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
             "hls_status": "not_confirmed",
             "detail": "[Errno -5] No address associated with hostname",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-04T07:51:30+00:00",
+            "next_retry_at": "2026-12-04T08:51:30+00:00",
+            "last_result": "connection_error",
+            "previous_result": "connection_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -88614,13 +88662,22 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-03T09:09:56+00:00",
+            "checked_at": "2026-12-04T07:51:30+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
             "hls_status": "not_confirmed",
             "detail": "[Errno -5] No address associated with hostname",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-04T07:51:30+00:00",
+            "next_retry_at": "2026-12-04T08:51:30+00:00",
+            "last_result": "connection_error",
+            "previous_result": "connection_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -89426,7 +89483,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-03T09:09:57+00:00",
+            "checked_at": "2026-12-04T07:51:30+00:00",
             "http_status": 200,
             "final_url": "http://181.78.14.26:4000/play/a04d/index.m3u8",
             "result": "reachable_hls",
@@ -89436,9 +89493,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-11-26T17:49:25+00:00",
-            "next_retry_at": "2026-12-03T17:49:25+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-04T07:51:30+00:00",
+            "next_retry_at": "2026-12-11T07:51:30+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -108306,13 +108363,22 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-03T09:10:09+00:00",
+            "checked_at": "2026-12-04T07:51:30+00:00",
             "http_status": 502,
             "final_url": "https://d1a8aq6t30gkqj.cloudfront.net/v1/amc_overtime_1/samsungheadend_us/latest/main/hls/playlist_hd.m3u8",
             "result": "server_error",
             "hls_status": "not_confirmed",
             "detail": "http_502",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-04T07:51:30+00:00",
+            "next_retry_at": "2026-12-04T08:51:30+00:00",
+            "last_result": "server_error",
+            "previous_result": "server_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -118627,13 +118693,22 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-03T09:10:14+00:00",
+            "checked_at": "2026-12-04T07:51:30+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
             "hls_status": "not_confirmed",
             "detail": "[Errno -5] No address associated with hostname",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-04T07:51:30+00:00",
+            "next_retry_at": "2026-12-04T08:51:30+00:00",
+            "last_result": "connection_error",
+            "previous_result": "connection_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -118698,13 +118773,22 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-03T09:10:14+00:00",
+            "checked_at": "2026-12-04T07:51:30+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
             "hls_status": "not_confirmed",
             "detail": "[Errno -5] No address associated with hostname",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-04T07:51:30+00:00",
+            "next_retry_at": "2026-12-04T08:51:30+00:00",
+            "last_result": "connection_error",
+            "previous_result": "connection_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -118790,13 +118874,22 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-03T09:10:14+00:00",
+            "checked_at": "2026-12-04T07:51:30+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
             "hls_status": "not_confirmed",
             "detail": "[Errno -5] No address associated with hostname",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-04T07:51:30+00:00",
+            "next_retry_at": "2026-12-04T08:51:30+00:00",
+            "last_result": "connection_error",
+            "previous_result": "connection_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -118881,13 +118974,22 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-03T09:10:14+00:00",
+            "checked_at": "2026-12-04T07:51:30+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
             "hls_status": "not_confirmed",
             "detail": "[Errno -5] No address associated with hostname",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-04T07:51:30+00:00",
+            "next_retry_at": "2026-12-04T08:51:30+00:00",
+            "last_result": "connection_error",
+            "previous_result": "connection_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -119099,13 +119201,22 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-03T09:10:14+00:00",
+            "checked_at": "2026-12-04T07:51:31+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
             "hls_status": "not_confirmed",
             "detail": "[Errno -5] No address associated with hostname",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-04T07:51:31+00:00",
+            "next_retry_at": "2026-12-04T08:51:31+00:00",
+            "last_result": "connection_error",
+            "previous_result": "connection_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -119171,13 +119282,22 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-03T09:10:14+00:00",
+            "checked_at": "2026-12-04T07:51:31+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
             "hls_status": "not_confirmed",
             "detail": "[Errno -5] No address associated with hostname",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-04T07:51:31+00:00",
+            "next_retry_at": "2026-12-04T08:51:31+00:00",
+            "last_result": "connection_error",
+            "previous_result": "connection_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -119243,13 +119363,22 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-03T09:10:14+00:00",
+            "checked_at": "2026-12-04T07:51:31+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
             "hls_status": "not_confirmed",
             "detail": "[Errno -5] No address associated with hostname",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-04T07:51:31+00:00",
+            "next_retry_at": "2026-12-04T08:51:31+00:00",
+            "last_result": "connection_error",
+            "previous_result": "connection_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -119407,13 +119536,22 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-03T09:10:14+00:00",
+            "checked_at": "2026-12-04T07:51:31+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
             "hls_status": "not_confirmed",
             "detail": "[Errno -5] No address associated with hostname",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-04T07:51:31+00:00",
+            "next_retry_at": "2026-12-04T08:51:31+00:00",
+            "last_result": "connection_error",
+            "previous_result": "connection_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -119479,13 +119617,22 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-03T09:10:14+00:00",
+            "checked_at": "2026-12-04T07:51:31+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
             "hls_status": "not_confirmed",
             "detail": "[Errno -5] No address associated with hostname",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-04T07:51:31+00:00",
+            "next_retry_at": "2026-12-04T08:51:31+00:00",
+            "last_result": "connection_error",
+            "previous_result": "connection_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -119551,13 +119698,22 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-03T09:10:14+00:00",
+            "checked_at": "2026-12-04T07:51:31+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
             "hls_status": "not_confirmed",
             "detail": "[Errno -5] No address associated with hostname",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-04T07:51:31+00:00",
+            "next_retry_at": "2026-12-04T08:51:31+00:00",
+            "last_result": "connection_error",
+            "previous_result": "connection_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -120033,7 +120189,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-03T09:10:33+00:00",
+    "checked_at": "2026-12-04T07:51:21+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
