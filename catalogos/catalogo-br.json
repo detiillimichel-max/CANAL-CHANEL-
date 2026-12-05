@@ -30,13 +30,12 @@
     },
     "validation_checked_at": "2026-12-05T16:24:43+00:00",
     "recovery": {
-      "checked": 2,
-      "result_reachable_hls": 1,
-      "result_reachable_non_hls": 1,
-      "skipped_retry_window": 274,
+      "checked": 3,
+      "result_reachable_hls": 3,
+      "skipped_retry_window": 273,
       "skipped_stable_hls": 179
     },
-    "recovery_checked_at": "2026-12-05T07:37:22+00:00",
+    "recovery_checked_at": "2026-12-05T16:29:40+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -20776,7 +20775,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-05T16:25:29+00:00",
+            "checked_at": "2026-12-05T16:29:40+00:00",
             "http_status": 206,
             "final_url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
             "result": "reachable_hls",
@@ -20786,9 +20785,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-11-28T07:40:31+00:00",
-            "next_retry_at": "2026-12-05T07:40:31+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-12-05T16:29:40+00:00",
+            "next_retry_at": "2026-12-12T16:29:40+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -29426,7 +29425,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-05T16:25:54+00:00",
+            "checked_at": "2026-12-05T16:29:40+00:00",
             "http_status": 206,
             "final_url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
             "result": "reachable_hls",
@@ -29436,12 +29435,12 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-28T07:40:31+00:00",
-            "next_retry_at": "2026-12-05T07:40:31+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-05T16:29:40+00:00",
+            "next_retry_at": "2026-12-12T16:29:40+00:00",
             "last_result": "reachable_hls",
-            "previous_result": "timeout",
-            "reason": "retry_window"
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         },
         {
@@ -29556,7 +29555,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-05T16:25:54+00:00",
+            "checked_at": "2026-12-05T16:29:40+00:00",
             "http_status": 206,
             "final_url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
             "result": "reachable_hls",
@@ -29566,12 +29565,12 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-28T07:40:32+00:00",
-            "next_retry_at": "2026-12-05T07:40:32+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-05T16:29:40+00:00",
+            "next_retry_at": "2026-12-12T16:29:40+00:00",
             "last_result": "reachable_hls",
-            "previous_result": "timeout",
-            "reason": "retry_window"
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ],
@@ -31462,7 +31461,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-05T07:37:22+00:00",
+    "checked_at": "2026-12-05T16:29:40+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
