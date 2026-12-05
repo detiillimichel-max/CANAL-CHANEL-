@@ -20,22 +20,23 @@
     "validation": {
       "connection_error": 38,
       "dns_error": 27,
-      "forbidden_or_geo_restricted": 41,
+      "forbidden_or_geo_restricted": 42,
       "http_error": 70,
       "not_found": 29,
-      "reachable_hls": 182,
+      "reachable_hls": 183,
       "reachable_non_hls": 9,
       "server_error": 4,
-      "timeout": 55
+      "timeout": 53
     },
     "validation_checked_at": "2026-12-05T16:24:43+00:00",
     "recovery": {
       "checked": 3,
-      "result_reachable_hls": 3,
-      "skipped_retry_window": 273,
-      "skipped_stable_hls": 179
+      "result_forbidden_or_geo_restricted": 1,
+      "result_reachable_hls": 2,
+      "skipped_retry_window": 271,
+      "skipped_stable_hls": 181
     },
-    "recovery_checked_at": "2026-12-05T16:29:40+00:00",
+    "recovery_checked_at": "2026-12-05T20:24:02+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -9826,15 +9827,24 @@
           "source_file": "streams/br.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-05T16:25:09+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
-            "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "checked_at": "2026-12-05T20:24:02+00:00",
+            "http_status": 206,
+            "final_url": "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-05T20:24:02+00:00",
+            "next_retry_at": "2026-12-12T20:24:02+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -16214,7 +16224,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-05T16:25:19+00:00",
+            "checked_at": "2026-12-05T20:24:02+00:00",
             "http_status": 206,
             "final_url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8",
             "result": "reachable_hls",
@@ -16224,12 +16234,12 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-11-28T19:56:43+00:00",
-            "next_retry_at": "2026-12-05T19:56:43+00:00",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-05T20:24:02+00:00",
+            "next_retry_at": "2026-12-12T20:24:02+00:00",
             "last_result": "reachable_hls",
-            "previous_result": "connection_error",
-            "reason": "retry_window"
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ],
@@ -20682,15 +20692,24 @@
           "source_file": "streams/br.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-12-05T16:25:29+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
+            "checked_at": "2026-12-05T20:24:02+00:00",
+            "http_status": 403,
+            "final_url": "https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8",
+            "result": "forbidden_or_geo_restricted",
             "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "detail": "http_403",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "restricted_review",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-05T20:24:02+00:00",
+            "next_retry_at": "2027-01-04T20:24:02+00:00",
+            "last_result": "forbidden_or_geo_restricted",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -31461,7 +31480,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-05T16:29:40+00:00",
+    "checked_at": "2026-12-05T20:24:02+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
