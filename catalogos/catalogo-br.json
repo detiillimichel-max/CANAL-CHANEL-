@@ -30,14 +30,12 @@
     },
     "validation_checked_at": "2026-12-06T17:26:49+00:00",
     "recovery": {
-      "checked": 6,
-      "result_connection_error": 2,
-      "result_not_found": 3,
-      "result_timeout": 1,
-      "skipped_retry_window": 266,
-      "skipped_stable_hls": 183
+      "checked": 31,
+      "result_http_error": 31,
+      "skipped_retry_window": 245,
+      "skipped_stable_hls": 179
     },
-    "recovery_checked_at": "2026-12-06T07:24:14+00:00",
+    "recovery_checked_at": "2026-12-06T17:31:21+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -554,7 +552,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:26:49+00:00",
+            "checked_at": "2026-12-06T17:31:21+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/AGRO_CANAL/index.m3u8",
             "result": "http_error",
@@ -564,9 +562,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:34+00:00",
-            "next_retry_at": "2026-12-06T17:13:34+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:21+00:00",
+            "next_retry_at": "2026-12-13T17:31:21+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -758,7 +756,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:26:50+00:00",
+            "checked_at": "2026-12-06T17:31:21+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/AGROMAIS/index.m3u8",
             "result": "http_error",
@@ -768,9 +766,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:34+00:00",
-            "next_retry_at": "2026-12-06T17:13:34+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:21+00:00",
+            "next_retry_at": "2026-12-13T17:31:21+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -1349,7 +1347,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:26:52+00:00",
+            "checked_at": "2026-12-06T17:31:21+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/ARTE1/index.m3u8",
             "result": "http_error",
@@ -1359,9 +1357,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:34+00:00",
-            "next_retry_at": "2026-12-06T17:13:34+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:21+00:00",
+            "next_retry_at": "2026-12-13T17:31:21+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -2002,7 +2000,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:26:55+00:00",
+            "checked_at": "2026-12-06T17:31:21+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/BAND_SPORTS/index.m3u8",
             "result": "http_error",
@@ -2012,9 +2010,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:34+00:00",
-            "next_retry_at": "2026-12-06T17:13:34+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:21+00:00",
+            "next_retry_at": "2026-12-13T17:31:21+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -2183,7 +2181,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:26:57+00:00",
+            "checked_at": "2026-12-06T17:31:21+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/BAND_NEWS/index.m3u8",
             "result": "http_error",
@@ -2193,9 +2191,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:34+00:00",
-            "next_retry_at": "2026-12-06T17:13:34+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:21+00:00",
+            "next_retry_at": "2026-12-13T17:31:21+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -3301,7 +3299,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:26:59+00:00",
+            "checked_at": "2026-12-06T17:31:21+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/CANAL_DO_BOI/index.m3u8",
             "result": "http_error",
@@ -3311,9 +3309,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:34+00:00",
-            "next_retry_at": "2026-12-06T17:13:34+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:21+00:00",
+            "next_retry_at": "2026-12-13T17:31:21+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -3708,7 +3706,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:00+00:00",
+            "checked_at": "2026-12-06T17:31:21+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/CANAL_EDUCACAO/index.m3u8",
             "result": "http_error",
@@ -3718,9 +3716,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:34+00:00",
-            "next_retry_at": "2026-12-06T17:13:34+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:21+00:00",
+            "next_retry_at": "2026-12-13T17:31:21+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -3990,7 +3988,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:00+00:00",
+            "checked_at": "2026-12-06T17:31:21+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/FUTURA/index.m3u8",
             "result": "http_error",
@@ -4000,9 +3998,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:34+00:00",
-            "next_retry_at": "2026-12-06T17:13:34+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:21+00:00",
+            "next_retry_at": "2026-12-13T17:31:21+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -7178,7 +7176,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:06+00:00",
+            "checked_at": "2026-12-06T17:31:21+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/ZOOMOO_KIDS/index.m3u8",
             "result": "http_error",
@@ -7188,9 +7186,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:34+00:00",
-            "next_retry_at": "2026-12-06T17:13:34+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:21+00:00",
+            "next_retry_at": "2026-12-13T17:31:21+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -8118,7 +8116,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:09+00:00",
+            "checked_at": "2026-12-06T17:31:21+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/FISH_TV/index.m3u8",
             "result": "http_error",
@@ -8128,9 +8126,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:34+00:00",
-            "next_retry_at": "2026-12-06T17:13:34+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:21+00:00",
+            "next_retry_at": "2026-12-13T17:31:21+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -11628,7 +11626,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:18+00:00",
+            "checked_at": "2026-12-06T17:31:22+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/NOVO_TEMPO/index.m3u8",
             "result": "http_error",
@@ -11638,9 +11636,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:34+00:00",
-            "next_retry_at": "2026-12-06T17:13:34+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:22+00:00",
+            "next_retry_at": "2026-12-13T17:31:22+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -12143,7 +12141,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:18+00:00",
+            "checked_at": "2026-12-06T17:31:22+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/PLAY_TV/index.m3u8",
             "result": "http_error",
@@ -12153,9 +12151,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:34+00:00",
-            "next_retry_at": "2026-12-06T17:13:34+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:22+00:00",
+            "next_retry_at": "2026-12-13T17:31:22+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -12919,7 +12917,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:20+00:00",
+            "checked_at": "2026-12-06T17:31:22+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/RECORD_NEWS/index.m3u8",
             "result": "http_error",
@@ -12929,9 +12927,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:34+00:00",
-            "next_retry_at": "2026-12-06T17:13:34+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:22+00:00",
+            "next_retry_at": "2026-12-13T17:31:22+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -14155,7 +14153,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:22+00:00",
+            "checked_at": "2026-12-06T17:31:22+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/CNT/index.m3u8",
             "result": "http_error",
@@ -14165,9 +14163,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:34+00:00",
-            "next_retry_at": "2026-12-06T17:13:34+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:22+00:00",
+            "next_retry_at": "2026-12-13T17:31:22+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -15510,7 +15508,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:24+00:00",
+            "checked_at": "2026-12-06T17:31:22+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/REDE_SECULO_21/index.m3u8",
             "result": "http_error",
@@ -15520,9 +15518,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:34+00:00",
-            "next_retry_at": "2026-12-06T17:13:34+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:22+00:00",
+            "next_retry_at": "2026-12-13T17:31:22+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -15713,7 +15711,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:24+00:00",
+            "checked_at": "2026-12-06T17:31:22+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/REDE_TV/index.m3u8",
             "result": "http_error",
@@ -15723,9 +15721,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:35+00:00",
-            "next_retry_at": "2026-12-06T17:13:35+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:22+00:00",
+            "next_retry_at": "2026-12-13T17:31:22+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -17691,7 +17689,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:28+00:00",
+            "checked_at": "2026-12-06T17:31:22+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/SESC_TV/index.m3u8",
             "result": "http_error",
@@ -17701,9 +17699,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:35+00:00",
-            "next_retry_at": "2026-12-06T17:13:35+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:22+00:00",
+            "next_retry_at": "2026-12-13T17:31:22+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -18232,7 +18230,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:29+00:00",
+            "checked_at": "2026-12-06T17:31:22+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/SONY_MOVIES/index.m3u8",
             "result": "http_error",
@@ -18242,9 +18240,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:35+00:00",
-            "next_retry_at": "2026-12-06T17:13:35+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:22+00:00",
+            "next_retry_at": "2026-12-13T17:31:22+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -19012,7 +19010,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:31+00:00",
+            "checked_at": "2026-12-06T17:31:22+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/TERRAVIVA/index.m3u8",
             "result": "http_error",
@@ -19022,9 +19020,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:35+00:00",
-            "next_retry_at": "2026-12-06T17:13:35+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:22+00:00",
+            "next_retry_at": "2026-12-13T17:31:22+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -20247,7 +20245,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:33+00:00",
+            "checked_at": "2026-12-06T17:31:22+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/TV_APARECIDA/index.m3u8",
             "result": "http_error",
@@ -20257,9 +20255,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:35+00:00",
-            "next_retry_at": "2026-12-06T17:13:35+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:22+00:00",
+            "next_retry_at": "2026-12-13T17:31:22+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -21052,7 +21050,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:34+00:00",
+            "checked_at": "2026-12-06T17:31:22+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/TV_BRASIL/index.m3u8",
             "result": "http_error",
@@ -21062,9 +21060,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:35+00:00",
-            "next_retry_at": "2026-12-06T17:13:35+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:22+00:00",
+            "next_retry_at": "2026-12-13T17:31:22+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -21479,7 +21477,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:38+00:00",
+            "checked_at": "2026-12-06T17:31:22+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/TV_CAMARA/index.m3u8",
             "result": "http_error",
@@ -21489,9 +21487,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:35+00:00",
-            "next_retry_at": "2026-12-06T17:13:35+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:22+00:00",
+            "next_retry_at": "2026-12-13T17:31:22+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -21877,7 +21875,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:39+00:00",
+            "checked_at": "2026-12-06T17:31:22+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/CANCAO_NOVA/index.m3u8",
             "result": "http_error",
@@ -21887,9 +21885,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:35+00:00",
-            "next_retry_at": "2026-12-06T17:13:35+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:22+00:00",
+            "next_retry_at": "2026-12-13T17:31:22+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -22446,7 +22444,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:40+00:00",
+            "checked_at": "2026-12-06T17:31:22+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/TV_CULTURA/index.m3u8",
             "result": "http_error",
@@ -22456,9 +22454,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:35+00:00",
-            "next_retry_at": "2026-12-06T17:13:35+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:22+00:00",
+            "next_retry_at": "2026-12-13T17:31:22+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -23655,7 +23653,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:44+00:00",
+            "checked_at": "2026-12-06T17:31:22+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/EVANGELIZAR/index.m3u8",
             "result": "http_error",
@@ -23665,9 +23663,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:35+00:00",
-            "next_retry_at": "2026-12-06T17:13:35+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:22+00:00",
+            "next_retry_at": "2026-12-13T17:31:22+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -24101,7 +24099,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:46+00:00",
+            "checked_at": "2026-12-06T17:31:23+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/TV_GAZETA/index.m3u8",
             "result": "http_error",
@@ -24111,9 +24109,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:36+00:00",
-            "next_retry_at": "2026-12-06T17:13:36+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:23+00:00",
+            "next_retry_at": "2026-12-13T17:31:23+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -25132,7 +25130,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:49+00:00",
+            "checked_at": "2026-12-06T17:31:23+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/TV_JUSTICA/index.m3u8",
             "result": "http_error",
@@ -25142,9 +25140,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:36+00:00",
-            "next_retry_at": "2026-12-06T17:13:36+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:23+00:00",
+            "next_retry_at": "2026-12-13T17:31:23+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -26396,7 +26394,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:51+00:00",
+            "checked_at": "2026-12-06T17:31:23+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/TV_PAI_ETERNO/index.m3u8",
             "result": "http_error",
@@ -26406,9 +26404,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:36+00:00",
-            "next_retry_at": "2026-12-06T17:13:36+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:23+00:00",
+            "next_retry_at": "2026-12-13T17:31:23+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -27242,7 +27240,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:52+00:00",
+            "checked_at": "2026-12-06T17:31:23+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/RA_TIM_BUM/index.m3u8",
             "result": "http_error",
@@ -27252,9 +27250,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:36+00:00",
-            "next_retry_at": "2026-12-06T17:13:36+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:23+00:00",
+            "next_retry_at": "2026-12-13T17:31:23+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -27432,7 +27430,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:27:52+00:00",
+            "checked_at": "2026-12-06T17:31:23+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/TV_SENADO/index.m3u8",
             "result": "http_error",
@@ -27442,9 +27440,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:36+00:00",
-            "next_retry_at": "2026-12-06T17:13:36+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:23+00:00",
+            "next_retry_at": "2026-12-13T17:31:23+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -31143,7 +31141,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-06T17:28:08+00:00",
+            "checked_at": "2026-12-06T17:31:23+00:00",
             "http_status": 400,
             "final_url": "http://45.162.64.114/WOOHOO/index.m3u8",
             "result": "http_error",
@@ -31153,9 +31151,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-29T17:13:36+00:00",
-            "next_retry_at": "2026-12-06T17:13:36+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-06T17:31:23+00:00",
+            "next_retry_at": "2026-12-13T17:31:23+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -31481,7 +31479,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-06T07:24:14+00:00",
+    "checked_at": "2026-12-06T17:31:21+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
