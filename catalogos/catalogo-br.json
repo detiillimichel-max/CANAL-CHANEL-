@@ -18,7 +18,7 @@
     "authorization": "not_verified",
     "playback": "not_tested",
     "validation": {
-      "connection_error": 38,
+      "connection_error": 36,
       "dns_error": 27,
       "forbidden_or_geo_restricted": 43,
       "http_error": 70,
@@ -26,16 +26,16 @@
       "reachable_hls": 179,
       "reachable_non_hls": 9,
       "server_error": 4,
-      "timeout": 56
+      "timeout": 58
     },
     "validation_checked_at": "2026-12-06T17:26:49+00:00",
     "recovery": {
-      "checked": 31,
-      "result_http_error": 31,
-      "skipped_retry_window": 245,
+      "checked": 2,
+      "result_timeout": 2,
+      "skipped_retry_window": 274,
       "skipped_stable_hls": 179
     },
-    "recovery_checked_at": "2026-12-06T17:31:21+00:00",
+    "recovery_checked_at": "2026-12-07T07:58:31+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -14755,22 +14755,22 @@
           "source_file": "streams/br.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "connection_error",
+          "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-06T17:27:23+00:00",
+            "checked_at": "2026-12-07T07:58:31+00:00",
             "http_status": null,
             "final_url": null,
-            "result": "connection_error",
+            "result": "timeout",
             "hls_status": "not_confirmed",
-            "detail": "[Errno 111] Connection refused",
+            "detail": "connection_timeout",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-12-04T07:51:21+00:00",
-            "next_retry_at": "2026-12-07T07:51:21+00:00",
-            "last_result": "connection_error",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-12-07T07:58:31+00:00",
+            "next_retry_at": "2026-12-14T07:58:31+00:00",
+            "last_result": "timeout",
             "previous_result": "connection_error",
             "reason": "retry_window"
           }
@@ -15796,22 +15796,22 @@
           "source_file": "streams/br.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "connection_error",
+          "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-06T17:27:25+00:00",
+            "checked_at": "2026-12-07T07:58:31+00:00",
             "http_status": null,
             "final_url": null,
-            "result": "connection_error",
+            "result": "timeout",
             "hls_status": "not_confirmed",
-            "detail": "[Errno 111] Connection refused",
+            "detail": "connection_timeout",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-12-04T07:51:21+00:00",
-            "next_retry_at": "2026-12-07T07:51:21+00:00",
-            "last_result": "connection_error",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-12-07T07:58:31+00:00",
+            "next_retry_at": "2026-12-14T07:58:31+00:00",
+            "last_result": "timeout",
             "previous_result": "connection_error",
             "reason": "retry_window"
           }
@@ -31479,7 +31479,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-06T17:31:21+00:00",
+    "checked_at": "2026-12-07T07:58:31+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
