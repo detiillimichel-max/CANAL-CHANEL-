@@ -57,7 +57,7 @@
       "baixa": 224,
       "media": 16
     },
-    "classification_checked_at": "2026-12-07T20:53:21+00:00",
+    "classification_checked_at": "2026-12-07T23:00:17+00:00",
     "enrichment": {
       "official_metadata_matches": 274,
       "logo_matches": 268,
@@ -31489,7 +31489,7 @@
   },
   "classification": {
     "method": "metadata_rules_v1",
-    "checked_at": "2026-12-07T20:53:21+00:00",
+    "checked_at": "2026-12-07T23:00:17+00:00",
     "media_analyzed": false,
     "manual_review_recommended_for": [
       "baixa"
