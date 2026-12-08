@@ -21,23 +21,23 @@
       "authentication_required": 1,
       "connection_error": 52,
       "dns_error": 10,
-      "forbidden_or_geo_restricted": 90,
+      "forbidden_or_geo_restricted": 89,
       "http_error": 20,
       "not_found": 47,
-      "reachable_hls": 1140,
+      "reachable_hls": 1141,
       "reachable_non_hls": 34,
       "server_error": 21,
       "timeout": 94
     },
     "validation_checked_at": "2026-12-07T20:48:39+00:00",
     "recovery": {
-      "checked": 4,
-      "result_not_found": 1,
-      "result_reachable_hls": 3,
-      "skipped_retry_window": 368,
-      "skipped_stable_hls": 1137
+      "checked": 2,
+      "result_reachable_hls": 1,
+      "result_timeout": 1,
+      "skipped_retry_window": 367,
+      "skipped_stable_hls": 1140
     },
-    "recovery_checked_at": "2026-12-08T01:54:52+00:00",
+    "recovery_checked_at": "2026-12-08T18:12:01+00:00",
     "classification": {
       "desenhos": 29,
       "documentarios": 33,
@@ -37705,7 +37705,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-07T20:51:49+00:00",
+            "checked_at": "2026-12-08T18:12:01+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -37715,9 +37715,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-12-05T16:29:50+00:00",
-            "next_retry_at": "2026-12-08T16:29:50+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-12-08T18:12:01+00:00",
+            "next_retry_at": "2026-12-15T18:12:01+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -73564,23 +73564,23 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "forbidden_or_geo_restricted",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-07T20:52:43+00:00",
-            "http_status": 403,
+            "checked_at": "2026-12-08T18:12:01+00:00",
+            "http_status": 206,
             "final_url": "http://212.5.144.156/tnt/index.m3u8",
-            "result": "forbidden_or_geo_restricted",
-            "hls_status": "not_confirmed",
-            "detail": "http_403",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "restricted_review",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-11-08T06:00:19+00:00",
-            "next_retry_at": "2026-12-08T06:00:19+00:00",
-            "last_result": "forbidden_or_geo_restricted",
-            "previous_result": "timeout",
+            "state": "stable_hls",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-08T18:12:01+00:00",
+            "next_retry_at": "2026-12-15T18:12:01+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "forbidden_or_geo_restricted",
             "reason": "retry_window"
           }
         },
@@ -120293,7 +120293,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-08T01:54:52+00:00",
+    "checked_at": "2026-12-08T18:12:01+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
