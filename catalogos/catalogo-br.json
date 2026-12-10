@@ -31,11 +31,11 @@
     "validation_checked_at": "2026-12-09T22:30:00+00:00",
     "recovery": {
       "checked": 1,
-      "result_forbidden_or_geo_restricted": 1,
-      "skipped_retry_window": 269,
-      "skipped_stable_hls": 185
+      "result_reachable_hls": 1,
+      "skipped_retry_window": 270,
+      "skipped_stable_hls": 184
     },
-    "recovery_checked_at": "2026-12-09T22:34:58+00:00",
+    "recovery_checked_at": "2026-12-10T22:30:43+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -14860,7 +14860,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-09T22:30:31+00:00",
+            "checked_at": "2026-12-10T22:30:43+00:00",
             "http_status": 206,
             "final_url": "https://maystreaming.cloudecast.com/redemeio/index.m3u8",
             "result": "reachable_hls",
@@ -14870,9 +14870,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-12-03T07:04:16+00:00",
-            "next_retry_at": "2026-12-10T07:04:16+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-10T22:30:43+00:00",
+            "next_retry_at": "2026-12-17T22:30:43+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -31479,7 +31479,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-09T22:34:58+00:00",
+    "checked_at": "2026-12-10T22:30:43+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
