@@ -23,23 +23,20 @@
       "forbidden_or_geo_restricted": 102,
       "http_error": 20,
       "not_found": 66,
-      "reachable_hls": 1115,
+      "reachable_hls": 1117,
       "reachable_non_hls": 36,
       "server_error": 18,
-      "timeout": 93
+      "timeout": 91
     },
     "validation_checked_at": "2026-12-09T22:30:00+00:00",
     "recovery": {
-      "checked": 20,
-      "result_connection_error": 15,
-      "result_dns_error": 1,
-      "result_forbidden_or_geo_restricted": 1,
-      "result_server_error": 1,
-      "result_timeout": 2,
-      "skipped_retry_window": 374,
+      "checked": 3,
+      "result_connection_error": 1,
+      "result_reachable_hls": 2,
+      "skipped_retry_window": 391,
       "skipped_stable_hls": 1115
     },
-    "recovery_checked_at": "2026-12-09T22:34:58+00:00",
+    "recovery_checked_at": "2026-12-10T02:56:22+00:00",
     "classification": {
       "desenhos": 29,
       "documentarios": 34,
@@ -25686,13 +25683,22 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-09T22:32:21+00:00",
+            "checked_at": "2026-12-10T02:56:22+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
             "hls_status": "not_confirmed",
             "detail": "[Errno 111] Connection refused",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-10T02:56:22+00:00",
+            "next_retry_at": "2026-12-10T03:56:22+00:00",
+            "last_result": "connection_error",
+            "previous_result": "connection_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -45164,15 +45170,24 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-09T22:33:00+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
-            "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "checked_at": "2026-12-10T02:56:22+00:00",
+            "http_status": 200,
+            "final_url": "https://livefta.malimarcdn.com/ftaedge00/laothaius.sdp/playlist.m3u8",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-10T02:56:22+00:00",
+            "next_retry_at": "2026-12-17T02:56:22+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -79547,15 +79562,24 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-09T22:33:56+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
-            "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "checked_at": "2026-12-10T02:56:22+00:00",
+            "http_status": 200,
+            "final_url": "https://edge-f.swagit.com/live/sanantoniotx/live-1-a/playlist.m3u8",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-10T02:56:22+00:00",
+            "next_retry_at": "2026-12-17T02:56:22+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -120305,7 +120329,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-09T22:34:58+00:00",
+    "checked_at": "2026-12-10T02:56:22+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
