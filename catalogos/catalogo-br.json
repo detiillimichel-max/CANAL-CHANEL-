@@ -30,12 +30,16 @@
     },
     "validation_checked_at": "2026-12-11T00:14:32+00:00",
     "recovery": {
-      "checked": 1,
-      "result_reachable_hls": 1,
-      "skipped_retry_window": 270,
-      "skipped_stable_hls": 184
+      "checked": 8,
+      "result_connection_error": 1,
+      "result_not_found": 1,
+      "result_reachable_hls": 2,
+      "result_reachable_non_hls": 3,
+      "result_timeout": 1,
+      "skipped_retry_window": 266,
+      "skipped_stable_hls": 181
     },
-    "recovery_checked_at": "2026-12-10T22:30:43+00:00",
+    "recovery_checked_at": "2026-12-11T14:57:35+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -6003,13 +6007,22 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-11T00:14:47+00:00",
+            "checked_at": "2026-12-11T14:57:35+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
             "hls_status": "not_confirmed",
             "detail": "connection_timeout",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-11T14:57:35+00:00",
+            "next_retry_at": "2026-12-11T15:57:35+00:00",
+            "last_result": "timeout",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -8891,7 +8904,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:14:55+00:00",
+            "checked_at": "2026-12-11T14:57:35+00:00",
             "http_status": 200,
             "final_url": "http://79.127.238.228:14093",
             "result": "reachable_non_hls",
@@ -8901,9 +8914,9 @@
           },
           "recovery": {
             "state": "non_hls_review",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-12-04T07:51:21+00:00",
-            "next_retry_at": "2026-12-11T07:51:21+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-11T14:57:35+00:00",
+            "next_retry_at": "2026-12-18T14:57:35+00:00",
             "last_result": "reachable_non_hls",
             "previous_result": "reachable_non_hls",
             "reason": "retry_window"
@@ -8991,7 +9004,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:14:55+00:00",
+            "checked_at": "2026-12-11T14:57:35+00:00",
             "http_status": 200,
             "final_url": "http://79.127.238.228:14455",
             "result": "reachable_non_hls",
@@ -9001,11 +9014,11 @@
           },
           "recovery": {
             "state": "non_hls_review",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-12-04T07:51:21+00:00",
-            "next_retry_at": "2026-12-11T07:51:21+00:00",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-11T14:57:35+00:00",
+            "next_retry_at": "2026-12-18T14:57:35+00:00",
             "last_result": "reachable_non_hls",
-            "previous_result": "connection_error",
+            "previous_result": "reachable_non_hls",
             "reason": "retry_window"
           }
         },
@@ -10905,7 +10918,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:15:00+00:00",
+            "checked_at": "2026-12-11T14:57:35+00:00",
             "http_status": 200,
             "final_url": "https://play.mbcbrasil.tv.br/playlist.m3u8",
             "result": "reachable_non_hls",
@@ -10915,9 +10928,9 @@
           },
           "recovery": {
             "state": "non_hls_review",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-12-04T07:51:21+00:00",
-            "next_retry_at": "2026-12-11T07:51:21+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-11T14:57:35+00:00",
+            "next_retry_at": "2026-12-18T14:57:35+00:00",
             "last_result": "reachable_non_hls",
             "previous_result": "reachable_non_hls",
             "reason": "retry_window"
@@ -14004,7 +14017,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:15:05+00:00",
+            "checked_at": "2026-12-11T14:57:35+00:00",
             "http_status": 206,
             "final_url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
             "result": "reachable_hls",
@@ -14014,9 +14027,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-12-04T07:51:21+00:00",
-            "next_retry_at": "2026-12-11T07:51:21+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-11T14:57:35+00:00",
+            "next_retry_at": "2026-12-18T14:57:35+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -14590,7 +14603,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-11T00:15:05+00:00",
+            "checked_at": "2026-12-11T14:57:35+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -14600,10 +14613,10 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-12-04T07:51:21+00:00",
-            "next_retry_at": "2026-12-11T07:51:21+00:00",
-            "last_result": "timeout",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-11T14:57:35+00:00",
+            "next_retry_at": "2026-12-18T14:57:35+00:00",
+            "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
           }
@@ -16324,7 +16337,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-12-11T00:15:09+00:00",
+            "checked_at": "2026-12-11T14:57:35+00:00",
             "http_status": 404,
             "final_url": "https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8",
             "result": "not_found",
@@ -16334,12 +16347,12 @@
           },
           "recovery": {
             "state": "slow_recheck",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-12-04T07:51:22+00:00",
-            "next_retry_at": "2026-12-11T07:51:22+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-11T14:57:35+00:00",
+            "next_retry_at": "2026-12-18T14:57:35+00:00",
             "last_result": "not_found",
-            "previous_result": "reachable_hls",
-            "reason": "scheduled_health_check"
+            "previous_result": "not_found",
+            "reason": "retry_window"
           }
         }
       ],
@@ -28302,7 +28315,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:15:43+00:00",
+            "checked_at": "2026-12-11T14:57:36+00:00",
             "http_status": 200,
             "final_url": "https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8",
             "result": "reachable_hls",
@@ -28312,9 +28325,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-12-04T07:51:22+00:00",
-            "next_retry_at": "2026-12-11T07:51:22+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-11T14:57:36+00:00",
+            "next_retry_at": "2026-12-18T14:57:36+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -31479,7 +31492,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-10T22:30:43+00:00",
+    "checked_at": "2026-12-11T14:57:35+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
