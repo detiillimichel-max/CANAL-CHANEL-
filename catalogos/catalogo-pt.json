@@ -19,13 +19,14 @@
     "playback": "not_tested",
     "validation": {
       "forbidden_or_geo_restricted": 3,
-      "http_error": 1,
+      "http_error": 2,
       "not_found": 5,
-      "reachable_hls": 34,
+      "reachable_hls": 31,
+      "reachable_non_hls": 2,
       "server_error": 1,
       "timeout": 18
     },
-    "validation_checked_at": "2026-12-11T00:14:32+00:00",
+    "validation_checked_at": "2026-12-12T00:33:28+00:00",
     "recovery": {
       "checked": 1,
       "result_http_error": 1,
@@ -54,7 +55,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:03+00:00",
+            "checked_at": "2026-12-12T00:34:54+00:00",
             "http_status": 200,
             "final_url": "https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8",
             "result": "reachable_hls",
@@ -95,7 +96,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:03+00:00",
+            "checked_at": "2026-12-12T00:34:54+00:00",
             "http_status": 206,
             "final_url": "https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8",
             "result": "reachable_hls",
@@ -134,7 +135,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-11T00:16:03+00:00",
+            "checked_at": "2026-12-12T00:34:54+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -163,7 +164,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-11T00:16:03+00:00",
+            "checked_at": "2026-12-12T00:34:54+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -202,7 +203,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:03+00:00",
+            "checked_at": "2026-12-12T00:34:54+00:00",
             "http_status": 206,
             "final_url": "http://50.7.120.34:8080/AXN_BLACK/index.m3u8",
             "result": "reachable_hls",
@@ -232,7 +233,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:03+00:00",
+            "checked_at": "2026-12-12T00:34:54+00:00",
             "http_status": 206,
             "final_url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/cnnpt.m3u8",
             "result": "reachable_hls",
@@ -262,7 +263,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-11T00:16:03+00:00",
+            "checked_at": "2026-12-12T00:34:54+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -291,7 +292,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-11T00:16:03+00:00",
+            "checked_at": "2026-12-12T00:34:54+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -332,7 +333,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-11T00:16:03+00:00",
+            "checked_at": "2026-12-12T00:34:54+00:00",
             "http_status": 500,
             "final_url": "https://tv2.fastcast4u.com:3310/live/famatvlive.m3u8",
             "result": "server_error",
@@ -371,7 +372,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:03+00:00",
+            "checked_at": "2026-12-12T00:34:54+00:00",
             "http_status": 206,
             "final_url": "http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -401,7 +402,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:03+00:00",
+            "checked_at": "2026-12-12T00:34:54+00:00",
             "http_status": 206,
             "final_url": "https://w1.manasat.com/ktv/smil:ktv.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -433,7 +434,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:03+00:00",
+            "checked_at": "2026-12-12T00:34:55+00:00",
             "http_status": 206,
             "final_url": "https://w2.manasat.com/church-online/smil:church-online.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -465,7 +466,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:04+00:00",
+            "checked_at": "2026-12-12T00:34:55+00:00",
             "http_status": 206,
             "final_url": "https://w2.manasat.com/cirkev-online/smil:cirkev-online.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -497,7 +498,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:04+00:00",
+            "checked_at": "2026-12-12T00:34:55+00:00",
             "http_status": 206,
             "final_url": "https://w2.manasat.com/eglise-online/smil:eglise-online.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -529,7 +530,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:04+00:00",
+            "checked_at": "2026-12-12T00:34:55+00:00",
             "http_status": 206,
             "final_url": "https://w2.manasat.com/iglesia-online/smil:iglesia-online.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -561,7 +562,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:04+00:00",
+            "checked_at": "2026-12-12T00:34:55+00:00",
             "http_status": 206,
             "final_url": "https://w1.manasat.com/igrejaonline/smil:igrejaonline.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -593,7 +594,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:04+00:00",
+            "checked_at": "2026-12-12T00:34:55+00:00",
             "http_status": 206,
             "final_url": "https://w2.manasat.com/tserkov-online/smil:tserkov-online.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -623,7 +624,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-12-11T00:16:05+00:00",
+            "checked_at": "2026-12-12T00:34:56+00:00",
             "http_status": 403,
             "final_url": "https://stmv5.samcast.com.br/nasciparacantartv/nasciparacantartv/playlist.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -653,7 +654,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:05+00:00",
+            "checked_at": "2026-12-12T00:34:56+00:00",
             "http_status": 206,
             "final_url": "https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8",
             "result": "reachable_hls",
@@ -683,7 +684,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:05+00:00",
+            "checked_at": "2026-12-12T00:34:56+00:00",
             "http_status": 206,
             "final_url": "https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -715,7 +716,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:05+00:00",
+            "checked_at": "2026-12-12T00:34:56+00:00",
             "http_status": 200,
             "final_url": "https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -745,7 +746,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:05+00:00",
+            "checked_at": "2026-12-12T00:34:56+00:00",
             "http_status": 200,
             "final_url": "https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8",
             "result": "reachable_hls",
@@ -775,14 +776,14 @@
           "source_file": "streams/pt.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "reachable_hls",
+          "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-11T00:16:06+00:00",
-            "http_status": 206,
+            "checked_at": "2026-12-12T00:34:56+00:00",
+            "http_status": 204,
             "final_url": "https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8",
-            "result": "reachable_hls",
-            "hls_status": "accessible",
-            "detail": "hls_accessible",
+            "result": "http_error",
+            "hls_status": "not_confirmed",
+            "detail": "http_204",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
@@ -818,7 +819,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-12-11T00:16:06+00:00",
+            "checked_at": "2026-12-12T00:34:56+00:00",
             "http_status": 404,
             "final_url": "https://streaming-live.rtp.pt/liverepeater/rtp2HD.smil/playlist.m3u8",
             "result": "not_found",
@@ -859,7 +860,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:06+00:00",
+            "checked_at": "2026-12-12T00:34:56+00:00",
             "http_status": 206,
             "final_url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -891,7 +892,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:06+00:00",
+            "checked_at": "2026-12-12T00:34:57+00:00",
             "http_status": 206,
             "final_url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpacores.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -921,14 +922,14 @@
           "source_file": "streams/pt.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "reachable_hls",
+          "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:06+00:00",
+            "checked_at": "2026-12-12T00:34:57+00:00",
             "http_status": 206,
             "final_url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8",
-            "result": "reachable_hls",
-            "hls_status": "accessible",
-            "detail": "hls_accessible",
+            "result": "reachable_non_hls",
+            "hls_status": "not_confirmed",
+            "detail": "http_ok_not_hls",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
@@ -964,7 +965,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:06+00:00",
+            "checked_at": "2026-12-12T00:34:57+00:00",
             "http_status": 206,
             "final_url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -996,7 +997,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-11T00:16:06+00:00",
+            "checked_at": "2026-12-12T00:34:57+00:00",
             "http_status": 204,
             "final_url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8",
             "result": "http_error",
@@ -1037,7 +1038,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:06+00:00",
+            "checked_at": "2026-12-12T00:34:57+00:00",
             "http_status": 206,
             "final_url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpi.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -1078,7 +1079,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:06+00:00",
+            "checked_at": "2026-12-12T00:34:57+00:00",
             "http_status": 206,
             "final_url": "https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -1108,14 +1109,14 @@
           "source_file": "streams/pt.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "reachable_hls",
+          "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:06+00:00",
+            "checked_at": "2026-12-12T00:34:57+00:00",
             "http_status": 206,
             "final_url": "https://streaming-live.rtp.pt/livetvhlsDVR/rtpndvr.smil/playlist.m3u8",
-            "result": "reachable_hls",
-            "hls_status": "accessible",
-            "detail": "hls_accessible",
+            "result": "reachable_non_hls",
+            "hls_status": "not_confirmed",
+            "detail": "http_ok_not_hls",
             "check_method": "GET_range_0_4095"
           }
         }
@@ -1142,7 +1143,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-12-11T00:16:06+00:00",
+            "checked_at": "2026-12-12T00:34:57+00:00",
             "http_status": 403,
             "final_url": "https://sic.live.impresa.pt/sic.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -1172,9 +1173,9 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-12-11T00:16:06+00:00",
+            "checked_at": "2026-12-12T00:34:57+00:00",
             "http_status": 404,
-            "final_url": "https://production-fast-sic.content.okast.tv/channels/d9070446-8448-455e-8075-773b1ba12562/fc831b20-f252-4e7d-8cc5-2d05f4d43c1c/media_.m3u8?bpkio_sessionid=10a1c200b81-de286b71-282a-45aa-86d9-6b87693006e3&bpkio_serviceid=fa2e8c4385712f9aa54bbe52b1bd9b6b&category=all",
+            "final_url": "https://production-fast-sic.content.okast.tv/channels/d9070446-8448-455e-8075-773b1ba12562/fc831b20-f252-4e7d-8cc5-2d05f4d43c1c/media_.m3u8?bpkio_sessionid=10f1e176e193-b4be3b62-2fe5-447e-ae97-2abd49bdec17&bpkio_serviceid=fa2e8c4385712f9aa54bbe52b1bd9b6b&category=all",
             "result": "not_found",
             "hls_status": "not_confirmed",
             "detail": "http_404",
@@ -1202,7 +1203,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-11T00:16:06+00:00",
+            "checked_at": "2026-12-12T00:34:57+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -1243,7 +1244,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-12-11T00:16:07+00:00",
+            "checked_at": "2026-12-12T00:34:57+00:00",
             "http_status": 403,
             "final_url": "https://sicnot.live.impresa.pt/sicnot.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -1273,7 +1274,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-11T00:16:07+00:00",
+            "checked_at": "2026-12-12T00:34:57+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -1312,9 +1313,9 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-12-11T00:16:07+00:00",
+            "checked_at": "2026-12-12T00:34:57+00:00",
             "http_status": 404,
-            "final_url": "https://production-fast-sic.content.okast.tv/channels/d9070446-8448-455e-8075-773b1ba12562/d47eae0f-ad77-414a-9a1d-2a6628ba18c3/media_.m3u8?bpkio_sessionid=10a1b185d113-e6a9a4fb-737d-41bf-9e75-8898ff05a0e4&bpkio_serviceid=fa2e8c4385712f9a7dce4ff2dcebac2e&category=all",
+            "final_url": "https://production-fast-sic.content.okast.tv/channels/d9070446-8448-455e-8075-773b1ba12562/d47eae0f-ad77-414a-9a1d-2a6628ba18c3/media_.m3u8?bpkio_sessionid=10f1e145e128-55b5350e-a3a6-4086-999c-5c70d960cf92&bpkio_serviceid=fa2e8c4385712f9a7dce4ff2dcebac2e&category=all",
             "result": "not_found",
             "hls_status": "not_confirmed",
             "detail": "http_404",
@@ -1342,7 +1343,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-11T00:16:07+00:00",
+            "checked_at": "2026-12-12T00:34:58+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -1381,7 +1382,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-11T00:16:07+00:00",
+            "checked_at": "2026-12-12T00:34:58+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -1420,7 +1421,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-11T00:16:11+00:00",
+            "checked_at": "2026-12-12T00:35:02+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -1459,7 +1460,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-11T00:16:11+00:00",
+            "checked_at": "2026-12-12T00:35:02+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -1498,7 +1499,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-11T00:16:11+00:00",
+            "checked_at": "2026-12-12T00:35:02+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -1537,7 +1538,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-11T00:16:11+00:00",
+            "checked_at": "2026-12-12T00:35:02+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -1576,7 +1577,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-11T00:16:15+00:00",
+            "checked_at": "2026-12-12T00:35:05+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -1615,7 +1616,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-11T00:16:15+00:00",
+            "checked_at": "2026-12-12T00:35:05+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -1654,7 +1655,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-11T00:16:15+00:00",
+            "checked_at": "2026-12-12T00:35:06+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -1693,7 +1694,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-11T00:16:15+00:00",
+            "checked_at": "2026-12-12T00:35:06+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -1732,7 +1733,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-11T00:16:19+00:00",
+            "checked_at": "2026-12-12T00:35:10+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -1771,7 +1772,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:19+00:00",
+            "checked_at": "2026-12-12T00:35:10+00:00",
             "http_status": 206,
             "final_url": "https://w1.manasat.com/tvmana-1/smil:tvmana-1.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -1801,7 +1802,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:19+00:00",
+            "checked_at": "2026-12-12T00:35:10+00:00",
             "http_status": 206,
             "final_url": "https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -1831,7 +1832,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:19+00:00",
+            "checked_at": "2026-12-12T00:35:10+00:00",
             "http_status": 206,
             "final_url": "https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -1861,7 +1862,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:20+00:00",
+            "checked_at": "2026-12-12T00:35:11+00:00",
             "http_status": 206,
             "final_url": "https://w1.manasat.com/tvmana-english/smil:tvmana-english.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -1891,7 +1892,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:20+00:00",
+            "checked_at": "2026-12-12T00:35:11+00:00",
             "http_status": 206,
             "final_url": "https://w1.manasat.com/tvmana-espanol/smil:tvmana-espanol.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -1921,7 +1922,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:20+00:00",
+            "checked_at": "2026-12-12T00:35:11+00:00",
             "http_status": 206,
             "final_url": "https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -1951,7 +1952,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:21+00:00",
+            "checked_at": "2026-12-12T00:35:11+00:00",
             "http_status": 206,
             "final_url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8",
             "result": "reachable_hls",
@@ -1971,7 +1972,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-11T00:16:21+00:00",
+            "checked_at": "2026-12-12T00:35:11+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -2010,7 +2011,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:21+00:00",
+            "checked_at": "2026-12-12T00:35:12+00:00",
             "http_status": 206,
             "final_url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
             "result": "reachable_hls",
@@ -2042,7 +2043,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:21+00:00",
+            "checked_at": "2026-12-12T00:35:12+00:00",
             "http_status": 206,
             "final_url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8",
             "result": "reachable_hls",
@@ -2072,7 +2073,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-11T00:16:21+00:00",
+            "checked_at": "2026-12-12T00:35:12+00:00",
             "http_status": 206,
             "final_url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8",
             "result": "reachable_hls",
@@ -2102,7 +2103,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-12-11T00:16:21+00:00",
+            "checked_at": "2026-12-12T00:35:12+00:00",
             "http_status": 404,
             "final_url": "https://ead2625dd95b42dabfd015fadcf144e3.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6222/master.m3u8",
             "result": "not_found",
@@ -2132,7 +2133,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-12-11T00:16:21+00:00",
+            "checked_at": "2026-12-12T00:35:12+00:00",
             "http_status": 404,
             "final_url": "https://48faa1daf24549fab34594bc5bdd99f2.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6213/master.m3u8",
             "result": "not_found",
@@ -2145,7 +2146,7 @@
     }
   ],
   "validation": {
-    "checked_at": "2026-12-11T00:14:32+00:00",
+    "checked_at": "2026-12-12T00:33:28+00:00",
     "method": "single_http_range_request",
     "workers": 8,
     "timeout_seconds": 8,
