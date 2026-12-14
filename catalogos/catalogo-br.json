@@ -23,22 +23,20 @@
       "forbidden_or_geo_restricted": 42,
       "http_error": 69,
       "not_found": 30,
-      "reachable_hls": 178,
+      "reachable_hls": 179,
       "reachable_non_hls": 9,
       "server_error": 4,
-      "timeout": 58
+      "timeout": 57
     },
     "validation_checked_at": "2026-12-14T00:06:52+00:00",
     "recovery": {
-      "checked": 38,
+      "checked": 3,
       "result_connection_error": 2,
-      "result_http_error": 31,
-      "result_not_found": 3,
-      "result_timeout": 2,
-      "skipped_retry_window": 235,
-      "skipped_stable_hls": 182
+      "result_reachable_hls": 1,
+      "skipped_retry_window": 274,
+      "skipped_stable_hls": 178
     },
-    "recovery_checked_at": "2026-12-13T21:24:09+00:00",
+    "recovery_checked_at": "2026-12-14T13:56:46+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -14787,7 +14785,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-14T00:07:22+00:00",
+            "checked_at": "2026-12-14T13:56:46+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -14797,10 +14795,10 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-12-07T07:58:31+00:00",
-            "next_retry_at": "2026-12-14T07:58:31+00:00",
-            "last_result": "timeout",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-14T13:56:46+00:00",
+            "next_retry_at": "2026-12-21T13:56:46+00:00",
+            "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
           }
@@ -15828,7 +15826,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-14T00:07:23+00:00",
+            "checked_at": "2026-12-14T13:56:46+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -15838,10 +15836,10 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-12-07T07:58:31+00:00",
-            "next_retry_at": "2026-12-14T07:58:31+00:00",
-            "last_result": "timeout",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-14T13:56:46+00:00",
+            "next_retry_at": "2026-12-21T13:56:46+00:00",
+            "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
           }
@@ -26039,15 +26037,24 @@
           "source_file": "streams/br.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-14T00:07:52+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
-            "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "checked_at": "2026-12-14T13:56:46+00:00",
+            "http_status": 206,
+            "final_url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-14T13:56:46+00:00",
+            "next_retry_at": "2026-12-21T13:56:46+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -31518,7 +31525,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-13T21:24:09+00:00",
+    "checked_at": "2026-12-14T13:56:46+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
