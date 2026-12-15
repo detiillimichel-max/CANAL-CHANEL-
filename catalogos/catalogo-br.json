@@ -23,21 +23,20 @@
       "forbidden_or_geo_restricted": 43,
       "http_error": 69,
       "not_found": 28,
-      "reachable_hls": 177,
+      "reachable_hls": 178,
       "reachable_non_hls": 9,
-      "server_error": 5,
+      "server_error": 4,
       "timeout": 57
     },
     "validation_checked_at": "2026-12-15T03:41:34+00:00",
     "recovery": {
-      "checked": 26,
-      "result_connection_error": 1,
-      "result_reachable_hls": 24,
-      "result_reachable_non_hls": 1,
+      "checked": 2,
+      "result_dns_error": 1,
+      "result_reachable_hls": 1,
       "skipped_retry_window": 276,
-      "skipped_stable_hls": 153
+      "skipped_stable_hls": 177
     },
-    "recovery_checked_at": "2026-12-15T03:46:46+00:00",
+    "recovery_checked_at": "2026-12-15T13:51:49+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -219,15 +218,24 @@
           "source_file": "streams/br.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "server_error",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-15T03:41:34+00:00",
-            "http_status": 500,
+            "checked_at": "2026-12-15T13:51:49+00:00",
+            "http_status": 206,
             "final_url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8",
-            "result": "server_error",
-            "hls_status": "not_confirmed",
-            "detail": "http_500",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-15T13:51:49+00:00",
+            "next_retry_at": "2026-12-22T13:51:49+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "server_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -23956,13 +23964,22 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-12-15T03:42:38+00:00",
+            "checked_at": "2026-12-15T13:51:49+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
             "hls_status": "not_confirmed",
             "detail": "dns_resolution_failed",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-15T13:51:49+00:00",
+            "next_retry_at": "2026-12-15T14:51:49+00:00",
+            "last_result": "dns_error",
+            "previous_result": "dns_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -31526,7 +31543,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-15T03:46:46+00:00",
+    "checked_at": "2026-12-15T13:51:49+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
