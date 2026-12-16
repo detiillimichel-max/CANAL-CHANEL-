@@ -23,21 +23,21 @@
       "forbidden_or_geo_restricted": 102,
       "http_error": 20,
       "not_found": 68,
-      "reachable_hls": 1106,
+      "reachable_hls": 1107,
       "reachable_non_hls": 34,
       "server_error": 21,
-      "timeout": 102
+      "timeout": 101
     },
     "validation_checked_at": "2026-12-16T02:57:40+00:00",
     "recovery": {
-      "checked": 3,
-      "result_connection_error": 1,
+      "checked": 9,
+      "result_forbidden_or_geo_restricted": 7,
       "result_reachable_hls": 1,
       "result_timeout": 1,
-      "skipped_retry_window": 401,
-      "skipped_stable_hls": 1105
+      "skipped_retry_window": 394,
+      "skipped_stable_hls": 1106
     },
-    "recovery_checked_at": "2026-12-16T03:02:42+00:00",
+    "recovery_checked_at": "2026-12-16T08:29:41+00:00",
     "classification": {
       "desenhos": 29,
       "documentarios": 34,
@@ -7878,13 +7878,22 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-16T02:59:42+00:00",
+            "checked_at": "2026-12-16T08:29:42+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
             "hls_status": "not_confirmed",
             "detail": "connection_timeout",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-16T08:29:42+00:00",
+            "next_retry_at": "2026-12-16T09:29:42+00:00",
+            "last_result": "timeout",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -20321,7 +20330,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-12-16T03:00:03+00:00",
+            "checked_at": "2026-12-16T08:29:42+00:00",
             "http_status": 403,
             "final_url": "https://barinaslive1.boldmss.com/COMEDY/COMEDY.isml/COMEDY.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -20331,9 +20340,9 @@
           },
           "recovery": {
             "state": "restricted_review",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-16T06:20:27+00:00",
-            "next_retry_at": "2026-12-16T06:20:27+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-16T08:29:42+00:00",
+            "next_retry_at": "2027-01-15T08:29:42+00:00",
             "last_result": "forbidden_or_geo_restricted",
             "previous_result": "forbidden_or_geo_restricted",
             "reason": "retry_window"
@@ -27991,7 +28000,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-12-16T03:00:16+00:00",
+            "checked_at": "2026-12-16T08:29:42+00:00",
             "http_status": 403,
             "final_url": "https://barinaslive1.boldmss.com/ESPN_2/ESPN_2.isml/ESPN_2.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -28001,9 +28010,9 @@
           },
           "recovery": {
             "state": "restricted_review",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-16T06:20:35+00:00",
-            "next_retry_at": "2026-12-16T06:20:35+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-16T08:29:42+00:00",
+            "next_retry_at": "2027-01-15T08:29:42+00:00",
             "last_result": "forbidden_or_geo_restricted",
             "previous_result": "forbidden_or_geo_restricted",
             "reason": "retry_window"
@@ -28284,7 +28293,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-12-16T03:00:16+00:00",
+            "checked_at": "2026-12-16T08:29:42+00:00",
             "http_status": 403,
             "final_url": "https://barinaslive1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -28294,9 +28303,9 @@
           },
           "recovery": {
             "state": "restricted_review",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-16T06:20:36+00:00",
-            "next_retry_at": "2026-12-16T06:20:36+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-16T08:29:42+00:00",
+            "next_retry_at": "2027-01-15T08:29:42+00:00",
             "last_result": "forbidden_or_geo_restricted",
             "previous_result": "forbidden_or_geo_restricted",
             "reason": "retry_window"
@@ -28482,7 +28491,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-12-16T03:00:17+00:00",
+            "checked_at": "2026-12-16T08:29:42+00:00",
             "http_status": 403,
             "final_url": "https://barinaslive1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -28492,9 +28501,9 @@
           },
           "recovery": {
             "state": "restricted_review",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-16T06:20:36+00:00",
-            "next_retry_at": "2026-12-16T06:20:36+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-16T08:29:42+00:00",
+            "next_retry_at": "2027-01-15T08:29:42+00:00",
             "last_result": "forbidden_or_geo_restricted",
             "previous_result": "forbidden_or_geo_restricted",
             "reason": "retry_window"
@@ -28585,7 +28594,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-12-16T03:00:17+00:00",
+            "checked_at": "2026-12-16T08:29:43+00:00",
             "http_status": 403,
             "final_url": "https://barinaslive1.boldmss.com/ESPN_5/ESPN_5.isml/ESPN_5.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -28595,9 +28604,9 @@
           },
           "recovery": {
             "state": "restricted_review",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-16T06:20:36+00:00",
-            "next_retry_at": "2026-12-16T06:20:36+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-16T08:29:43+00:00",
+            "next_retry_at": "2027-01-15T08:29:43+00:00",
             "last_result": "forbidden_or_geo_restricted",
             "previous_result": "forbidden_or_geo_restricted",
             "reason": "retry_window"
@@ -32816,7 +32825,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-12-16T03:00:30+00:00",
+            "checked_at": "2026-12-16T08:29:43+00:00",
             "http_status": 403,
             "final_url": "https://barinaslive1.boldmss.com/FX/FX.isml/FX.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -32826,9 +32835,9 @@
           },
           "recovery": {
             "state": "restricted_review",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-16T06:20:36+00:00",
-            "next_retry_at": "2026-12-16T06:20:36+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-16T08:29:43+00:00",
+            "next_retry_at": "2027-01-15T08:29:43+00:00",
             "last_result": "forbidden_or_geo_restricted",
             "previous_result": "forbidden_or_geo_restricted",
             "reason": "retry_window"
@@ -52592,7 +52601,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-12-16T03:01:05+00:00",
+            "checked_at": "2026-12-16T08:29:43+00:00",
             "http_status": 403,
             "final_url": "https://barinaslive1.boldmss.com/NATGEO/NATGEO.isml/NATGEO.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -52602,9 +52611,9 @@
           },
           "recovery": {
             "state": "restricted_review",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-11-16T06:20:45+00:00",
-            "next_retry_at": "2026-12-16T06:20:45+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-16T08:29:43+00:00",
+            "next_retry_at": "2027-01-15T08:29:43+00:00",
             "last_result": "forbidden_or_geo_restricted",
             "previous_result": "forbidden_or_geo_restricted",
             "reason": "retry_window"
@@ -79882,15 +79891,24 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-16T03:01:49+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
-            "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "checked_at": "2026-12-16T08:29:43+00:00",
+            "http_status": 200,
+            "final_url": "https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-16T08:29:43+00:00",
+            "next_retry_at": "2026-12-23T08:29:43+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -120402,7 +120420,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-16T03:02:42+00:00",
+    "checked_at": "2026-12-16T08:29:41+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,

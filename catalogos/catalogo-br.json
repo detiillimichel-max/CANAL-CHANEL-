@@ -22,20 +22,21 @@
       "dns_error": 28,
       "forbidden_or_geo_restricted": 42,
       "http_error": 69,
-      "not_found": 25,
-      "reachable_hls": 181,
+      "not_found": 26,
+      "reachable_hls": 182,
       "reachable_non_hls": 9,
       "server_error": 4,
-      "timeout": 57
+      "timeout": 55
     },
     "validation_checked_at": "2026-12-16T02:57:40+00:00",
     "recovery": {
-      "checked": 1,
-      "result_dns_error": 1,
-      "skipped_retry_window": 273,
+      "checked": 2,
+      "result_not_found": 1,
+      "result_reachable_hls": 1,
+      "skipped_retry_window": 272,
       "skipped_stable_hls": 181
     },
-    "recovery_checked_at": "2026-12-16T03:02:42+00:00",
+    "recovery_checked_at": "2026-12-16T08:29:41+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -335,15 +336,24 @@
           "source_file": "streams/br.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-16T02:57:40+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
-            "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "checked_at": "2026-12-16T08:29:41+00:00",
+            "http_status": 200,
+            "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-16T08:29:41+00:00",
+            "next_retry_at": "2026-12-23T08:29:41+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -16873,15 +16883,24 @@
           "source_file": "streams/br.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-12-16T02:58:17+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
+            "checked_at": "2026-12-16T08:29:41+00:00",
+            "http_status": 404,
+            "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
+            "result": "not_found",
             "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "detail": "http_404",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "slow_recheck",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-16T08:29:41+00:00",
+            "next_retry_at": "2026-12-23T08:29:41+00:00",
+            "last_result": "not_found",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -31542,7 +31561,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-16T03:02:42+00:00",
+    "checked_at": "2026-12-16T08:29:41+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
