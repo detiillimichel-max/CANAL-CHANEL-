@@ -30,17 +30,12 @@
     },
     "validation_checked_at": "2026-12-16T17:59:22+00:00",
     "recovery": {
-      "checked": 31,
-      "result_connection_error": 21,
-      "result_dns_error": 1,
-      "result_forbidden_or_geo_restricted": 1,
-      "result_http_error": 1,
-      "result_reachable_hls": 6,
+      "checked": 1,
       "result_timeout": 1,
-      "skipped_retry_window": 247,
-      "skipped_stable_hls": 177
+      "skipped_retry_window": 271,
+      "skipped_stable_hls": 183
     },
-    "recovery_checked_at": "2026-12-16T18:04:53+00:00",
+    "recovery_checked_at": "2026-12-17T05:44:16+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -6026,7 +6021,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-16T17:59:35+00:00",
+            "checked_at": "2026-12-17T05:44:16+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -6036,9 +6031,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-12-13T21:24:10+00:00",
-            "next_retry_at": "2026-12-16T21:24:10+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-12-17T05:44:16+00:00",
+            "next_retry_at": "2026-12-24T05:44:16+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -31565,7 +31560,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-16T18:04:53+00:00",
+    "checked_at": "2026-12-17T05:44:16+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
