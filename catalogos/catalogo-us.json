@@ -30,16 +30,12 @@
     },
     "validation_checked_at": "2026-12-17T14:24:40+00:00",
     "recovery": {
-      "checked": 26,
-      "result_connection_error": 6,
-      "result_not_found": 6,
-      "result_reachable_hls": 9,
-      "result_server_error": 3,
-      "result_timeout": 2,
-      "skipped_retry_window": 494,
-      "skipped_stable_hls": 989
+      "checked": 1,
+      "result_timeout": 1,
+      "skipped_retry_window": 510,
+      "skipped_stable_hls": 998
     },
-    "recovery_checked_at": "2026-12-18T05:12:19+00:00",
+    "recovery_checked_at": "2026-12-18T12:34:59+00:00",
     "classification": {
       "desenhos": 29,
       "documentarios": 34,
@@ -7880,7 +7876,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-17T14:26:37+00:00",
+            "checked_at": "2026-12-18T12:34:59+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -7890,9 +7886,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-12-17T05:44:25+00:00",
-            "next_retry_at": "2026-12-18T05:44:25+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-18T12:34:59+00:00",
+            "next_retry_at": "2026-12-21T12:34:59+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -120539,7 +120535,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-18T05:12:19+00:00",
+    "checked_at": "2026-12-18T12:34:59+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
