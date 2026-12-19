@@ -23,20 +23,19 @@
       "forbidden_or_geo_restricted": 42,
       "http_error": 69,
       "not_found": 25,
-      "reachable_hls": 179,
+      "reachable_hls": 180,
       "reachable_non_hls": 9,
       "server_error": 4,
-      "timeout": 60
+      "timeout": 59
     },
     "validation_checked_at": "2026-12-19T13:17:12+00:00",
     "recovery": {
-      "checked": 2,
+      "checked": 1,
       "result_reachable_hls": 1,
-      "result_reachable_non_hls": 1,
-      "skipped_retry_window": 273,
-      "skipped_stable_hls": 180
+      "skipped_retry_window": 275,
+      "skipped_stable_hls": 179
     },
-    "recovery_checked_at": "2026-12-19T11:55:51+00:00",
+    "recovery_checked_at": "2026-12-19T16:57:42+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -25032,15 +25031,24 @@
           "source_file": "streams/br.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-19T13:18:11+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
-            "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "checked_at": "2026-12-19T16:57:42+00:00",
+            "http_status": 206,
+            "final_url": "https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-19T16:57:42+00:00",
+            "next_retry_at": "2026-12-26T16:57:42+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -31581,7 +31589,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-19T11:55:51+00:00",
+    "checked_at": "2026-12-19T16:57:42+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,

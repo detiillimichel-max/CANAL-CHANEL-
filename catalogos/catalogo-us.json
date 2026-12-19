@@ -23,22 +23,19 @@
       "forbidden_or_geo_restricted": 89,
       "http_error": 21,
       "not_found": 69,
-      "reachable_hls": 1109,
+      "reachable_hls": 1112,
       "reachable_non_hls": 35,
       "server_error": 27,
-      "timeout": 100
+      "timeout": 97
     },
     "validation_checked_at": "2026-12-19T13:17:12+00:00",
     "recovery": {
-      "checked": 9,
-      "result_connection_error": 1,
-      "result_reachable_hls": 4,
-      "result_server_error": 1,
-      "result_timeout": 3,
-      "skipped_retry_window": 394,
-      "skipped_stable_hls": 1106
+      "checked": 3,
+      "result_reachable_hls": 3,
+      "skipped_retry_window": 397,
+      "skipped_stable_hls": 1109
     },
-    "recovery_checked_at": "2026-12-19T11:55:51+00:00",
+    "recovery_checked_at": "2026-12-19T16:57:42+00:00",
     "classification": {
       "desenhos": 29,
       "documentarios": 34,
@@ -49597,15 +49594,24 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-19T13:20:20+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
-            "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "checked_at": "2026-12-19T16:57:42+00:00",
+            "http_status": 200,
+            "final_url": "http://181.78.12.119:16123/play/ch53/index.m3u8",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-19T16:57:42+00:00",
+            "next_retry_at": "2026-12-26T16:57:42+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -49720,15 +49726,24 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-19T13:20:21+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
-            "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "checked_at": "2026-12-19T16:57:42+00:00",
+            "http_status": 200,
+            "final_url": "http://181.78.12.119:16123/play/ch54/index.m3u8",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-19T16:57:42+00:00",
+            "next_retry_at": "2026-12-26T16:57:42+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -49814,15 +49829,24 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-19T13:20:23+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
-            "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "checked_at": "2026-12-19T16:57:42+00:00",
+            "http_status": 200,
+            "final_url": "http://181.78.12.119:16123/play/ch55/index.m3u8",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-19T16:57:42+00:00",
+            "next_retry_at": "2026-12-26T16:57:42+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -120590,7 +120614,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-19T11:55:51+00:00",
+    "checked_at": "2026-12-19T16:57:42+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
