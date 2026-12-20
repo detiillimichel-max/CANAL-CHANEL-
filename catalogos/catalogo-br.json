@@ -30,14 +30,12 @@
     },
     "validation_checked_at": "2026-12-19T13:17:12+00:00",
     "recovery": {
-      "checked": 8,
-      "result_reachable_hls": 6,
-      "result_reachable_non_hls": 1,
-      "result_timeout": 1,
-      "skipped_retry_window": 273,
-      "skipped_stable_hls": 174
+      "checked": 3,
+      "result_forbidden_or_geo_restricted": 3,
+      "skipped_retry_window": 272,
+      "skipped_stable_hls": 180
     },
-    "recovery_checked_at": "2026-12-20T04:52:25+00:00",
+    "recovery_checked_at": "2026-12-20T12:03:04+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -2612,7 +2610,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-12-19T13:17:17+00:00",
+            "checked_at": "2026-12-20T12:03:04+00:00",
             "http_status": 403,
             "final_url": "https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -2622,9 +2620,9 @@
           },
           "recovery": {
             "state": "restricted_review",
-            "attempt_count": 6,
-            "last_attempt_at": "2026-11-20T07:06:46+00:00",
-            "next_retry_at": "2026-12-20T07:06:46+00:00",
+            "attempt_count": 7,
+            "last_attempt_at": "2026-12-20T12:03:04+00:00",
+            "next_retry_at": "2027-01-19T12:03:04+00:00",
             "last_result": "forbidden_or_geo_restricted",
             "previous_result": "forbidden_or_geo_restricted",
             "reason": "retry_window"
@@ -7934,7 +7932,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-12-19T13:17:30+00:00",
+            "checked_at": "2026-12-20T12:03:04+00:00",
             "http_status": 403,
             "final_url": "https://video01.logicahost.com.br/ypetv/ypetv/playlist.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -7944,9 +7942,9 @@
           },
           "recovery": {
             "state": "restricted_review",
-            "attempt_count": 6,
-            "last_attempt_at": "2026-11-20T07:07:02+00:00",
-            "next_retry_at": "2026-12-20T07:07:02+00:00",
+            "attempt_count": 7,
+            "last_attempt_at": "2026-12-20T12:03:04+00:00",
+            "next_retry_at": "2027-01-19T12:03:04+00:00",
             "last_result": "forbidden_or_geo_restricted",
             "previous_result": "forbidden_or_geo_restricted",
             "reason": "retry_window"
@@ -11036,7 +11034,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-12-19T13:17:37+00:00",
+            "checked_at": "2026-12-20T12:03:04+00:00",
             "http_status": 403,
             "final_url": "https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -11046,9 +11044,9 @@
           },
           "recovery": {
             "state": "restricted_review",
-            "attempt_count": 6,
-            "last_attempt_at": "2026-11-20T07:07:10+00:00",
-            "next_retry_at": "2026-12-20T07:07:10+00:00",
+            "attempt_count": 7,
+            "last_attempt_at": "2026-12-20T12:03:04+00:00",
+            "next_retry_at": "2027-01-19T12:03:04+00:00",
             "last_result": "forbidden_or_geo_restricted",
             "previous_result": "forbidden_or_geo_restricted",
             "reason": "retry_window"
@@ -31591,7 +31589,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-20T04:52:25+00:00",
+    "checked_at": "2026-12-20T12:03:04+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
