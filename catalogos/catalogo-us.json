@@ -22,22 +22,22 @@
       "dns_error": 9,
       "forbidden_or_geo_restricted": 144,
       "http_error": 20,
-      "not_found": 69,
-      "reachable_hls": 1060,
+      "not_found": 70,
+      "reachable_hls": 1063,
       "reachable_non_hls": 33,
       "server_error": 25,
-      "timeout": 102
+      "timeout": 98
     },
     "validation_checked_at": "2026-12-20T14:47:46+00:00",
     "recovery": {
-      "checked": 24,
+      "checked": 5,
       "result_not_found": 1,
-      "result_reachable_hls": 13,
-      "result_timeout": 10,
-      "skipped_retry_window": 382,
-      "skipped_stable_hls": 1103
+      "result_reachable_hls": 3,
+      "result_timeout": 1,
+      "skipped_retry_window": 444,
+      "skipped_stable_hls": 1060
     },
-    "recovery_checked_at": "2026-12-20T04:52:25+00:00",
+    "recovery_checked_at": "2026-12-20T17:15:11+00:00",
     "classification": {
       "desenhos": 29,
       "documentarios": 34,
@@ -12052,15 +12052,24 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-20T14:49:50+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
-            "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "checked_at": "2026-12-20T17:15:11+00:00",
+            "http_status": 206,
+            "final_url": "https://mumbai-edge.smartplaytv.in/Bloomberg/index.m3u8",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-20T17:15:11+00:00",
+            "next_retry_at": "2026-12-27T17:15:11+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         },
         {
@@ -29180,13 +29189,22 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-20T14:50:17+00:00",
+            "checked_at": "2026-12-20T17:15:11+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
             "hls_status": "not_confirmed",
             "detail": "connection_timeout",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-20T17:15:11+00:00",
+            "next_retry_at": "2026-12-20T18:15:11+00:00",
+            "last_result": "timeout",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -35839,15 +35857,24 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-20T14:50:34+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
-            "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "checked_at": "2026-12-20T17:15:11+00:00",
+            "http_status": 206,
+            "final_url": "https://mumbai-edge.smartplaytv.in/HappyKids/index.m3u8",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-20T17:15:11+00:00",
+            "next_retry_at": "2026-12-27T17:15:11+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         },
         {
@@ -60260,15 +60287,24 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-12-20T14:51:27+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
+            "checked_at": "2026-12-20T17:15:11+00:00",
+            "http_status": 404,
+            "final_url": "https://mumbai-edge.smartplaytv.in/PeopleAreAwesome/index.m3u8",
+            "result": "not_found",
             "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "detail": "http_404",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "slow_recheck",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-20T17:15:11+00:00",
+            "next_retry_at": "2026-12-27T17:15:11+00:00",
+            "last_result": "not_found",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -71581,15 +71617,24 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-20T14:51:43+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
-            "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "checked_at": "2026-12-20T17:15:11+00:00",
+            "http_status": 206,
+            "final_url": "https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-20T17:15:11+00:00",
+            "next_retry_at": "2026-12-27T17:15:11+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -120645,7 +120690,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-20T04:52:25+00:00",
+    "checked_at": "2026-12-20T17:15:11+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
