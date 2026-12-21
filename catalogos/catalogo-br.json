@@ -84,7 +84,7 @@
         "regionais": 11,
         "religiao": 1
       },
-      "enriched_at": "2026-12-21T16:59:23+00:00"
+      "enriched_at": "2026-12-21T19:11:30+00:00"
     }
   },
   "channels": [
@@ -31634,7 +31634,7 @@
   "enrichment": {
     "source": "https://github.com/iptv-org/api",
     "source_license": "Unlicense",
-    "checked_at": "2026-12-21T16:59:23+00:00",
+    "checked_at": "2026-12-21T19:11:30+00:00",
     "logo_policy": "official_in_use_https_preferred; existing_playlist_logo_fallback",
     "stream_urls_modified": false
   }
