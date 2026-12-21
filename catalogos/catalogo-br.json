@@ -30,16 +30,13 @@
     },
     "validation_checked_at": "2026-12-20T14:47:46+00:00",
     "recovery": {
-      "checked": 41,
-      "result_connection_error": 5,
-      "result_forbidden_or_geo_restricted": 1,
-      "result_http_error": 31,
-      "result_not_found": 3,
-      "result_timeout": 1,
-      "skipped_retry_window": 238,
+      "checked": 4,
+      "result_connection_error": 3,
+      "result_dns_error": 1,
+      "skipped_retry_window": 275,
       "skipped_stable_hls": 176
     },
-    "recovery_checked_at": "2026-12-20T21:30:24+00:00",
+    "recovery_checked_at": "2026-12-21T05:27:26+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -7576,7 +7573,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-20T21:30:24+00:00",
+            "checked_at": "2026-12-21T05:27:26+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -7586,9 +7583,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-12-20T21:30:24+00:00",
-            "next_retry_at": "2026-12-21T03:30:24+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-21T05:27:26+00:00",
+            "next_retry_at": "2026-12-22T05:27:26+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -7737,7 +7734,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-20T21:30:24+00:00",
+            "checked_at": "2026-12-21T05:27:26+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -7747,9 +7744,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-12-20T21:30:24+00:00",
-            "next_retry_at": "2026-12-21T03:30:24+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-21T05:27:26+00:00",
+            "next_retry_at": "2026-12-22T05:27:26+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -7840,7 +7837,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-20T21:30:24+00:00",
+            "checked_at": "2026-12-21T05:27:26+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -7850,9 +7847,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-12-20T21:30:24+00:00",
-            "next_retry_at": "2026-12-21T03:30:24+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-21T05:27:26+00:00",
+            "next_retry_at": "2026-12-22T05:27:26+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -24032,7 +24029,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-12-20T14:48:41+00:00",
+            "checked_at": "2026-12-21T05:27:26+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -24042,9 +24039,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-12-17T21:59:21+00:00",
-            "next_retry_at": "2026-12-20T21:59:21+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-12-21T05:27:26+00:00",
+            "next_retry_at": "2026-12-28T05:27:26+00:00",
             "last_result": "dns_error",
             "previous_result": "dns_error",
             "reason": "retry_window"
@@ -31620,7 +31617,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-20T21:30:24+00:00",
+    "checked_at": "2026-12-21T05:27:26+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
