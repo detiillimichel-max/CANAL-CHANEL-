@@ -23,20 +23,19 @@
       "forbidden_or_geo_restricted": 42,
       "http_error": 69,
       "not_found": 24,
-      "reachable_hls": 179,
+      "reachable_hls": 181,
       "reachable_non_hls": 9,
       "server_error": 4,
-      "timeout": 57
+      "timeout": 55
     },
     "validation_checked_at": "2026-12-21T16:54:13+00:00",
     "recovery": {
-      "checked": 3,
-      "result_connection_error": 2,
-      "result_reachable_hls": 1,
-      "skipped_retry_window": 277,
-      "skipped_stable_hls": 175
+      "checked": 2,
+      "result_reachable_hls": 2,
+      "skipped_retry_window": 274,
+      "skipped_stable_hls": 179
     },
-    "recovery_checked_at": "2026-12-21T15:00:11+00:00",
+    "recovery_checked_at": "2026-12-22T00:28:08+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -1089,15 +1088,24 @@
           "source_file": "streams/br.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-21T16:54:14+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
-            "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "checked_at": "2026-12-22T00:28:08+00:00",
+            "http_status": 206,
+            "final_url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-22T00:28:08+00:00",
+            "next_retry_at": "2026-12-29T00:28:08+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -18030,15 +18038,24 @@
           "source_file": "streams/br.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-21T16:54:52+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
-            "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "checked_at": "2026-12-22T00:28:08+00:00",
+            "http_status": 206,
+            "final_url": "https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-22T00:28:08+00:00",
+            "next_retry_at": "2026-12-29T00:28:08+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -31617,7 +31634,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-21T15:00:11+00:00",
+    "checked_at": "2026-12-22T00:28:08+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
