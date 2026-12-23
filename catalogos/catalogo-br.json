@@ -30,12 +30,12 @@
     },
     "validation_checked_at": "2026-12-22T15:01:53+00:00",
     "recovery": {
-      "checked": 1,
-      "result_forbidden_or_geo_restricted": 1,
-      "skipped_retry_window": 273,
-      "skipped_stable_hls": 181
+      "checked": 2,
+      "result_reachable_hls": 2,
+      "skipped_retry_window": 274,
+      "skipped_stable_hls": 179
     },
-    "recovery_checked_at": "2026-12-22T22:59:36+00:00",
+    "recovery_checked_at": "2026-12-23T13:38:28+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -337,7 +337,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-22T15:01:53+00:00",
+            "checked_at": "2026-12-23T13:38:28+00:00",
             "http_status": 200,
             "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8",
             "result": "reachable_hls",
@@ -347,12 +347,12 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-12-16T08:29:41+00:00",
-            "next_retry_at": "2026-12-23T08:29:41+00:00",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-23T13:38:28+00:00",
+            "next_retry_at": "2026-12-30T13:38:28+00:00",
             "last_result": "reachable_hls",
-            "previous_result": "timeout",
-            "reason": "retry_window"
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ],
@@ -16920,7 +16920,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-22T15:02:31+00:00",
+            "checked_at": "2026-12-23T13:38:28+00:00",
             "http_status": 200,
             "final_url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
             "result": "reachable_hls",
@@ -16929,13 +16929,13 @@
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "slow_recheck",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-12-16T08:29:41+00:00",
-            "next_retry_at": "2026-12-23T08:29:41+00:00",
-            "last_result": "not_found",
-            "previous_result": "timeout",
-            "reason": "retry_window"
+            "state": "stable_hls",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-23T13:38:28+00:00",
+            "next_retry_at": "2026-12-30T13:38:28+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ],
@@ -31634,7 +31634,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-22T22:59:36+00:00",
+    "checked_at": "2026-12-23T13:38:28+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
