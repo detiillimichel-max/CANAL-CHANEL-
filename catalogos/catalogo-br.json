@@ -31,11 +31,11 @@
     "validation_checked_at": "2026-12-24T14:53:09+00:00",
     "recovery": {
       "checked": 1,
-      "result_reachable_non_hls": 1,
-      "skipped_retry_window": 274,
-      "skipped_stable_hls": 180
+      "result_forbidden_or_geo_restricted": 1,
+      "skipped_retry_window": 278,
+      "skipped_stable_hls": 176
     },
-    "recovery_checked_at": "2026-12-24T13:44:01+00:00",
+    "recovery_checked_at": "2026-12-24T22:47:56+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -23698,7 +23698,7 @@
           "authorization_status": "unknown",
           "availability_status": "forbidden_or_geo_restricted",
           "validation": {
-            "checked_at": "2026-12-24T14:54:04+00:00",
+            "checked_at": "2026-12-24T22:47:56+00:00",
             "http_status": 403,
             "final_url": "https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/playlist.m3u8",
             "result": "forbidden_or_geo_restricted",
@@ -23708,11 +23708,11 @@
           },
           "recovery": {
             "state": "restricted_review",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-11-24T22:21:28+00:00",
-            "next_retry_at": "2026-12-24T22:21:28+00:00",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-24T22:47:56+00:00",
+            "next_retry_at": "2027-01-23T22:47:56+00:00",
             "last_result": "forbidden_or_geo_restricted",
-            "previous_result": "timeout",
+            "previous_result": "forbidden_or_geo_restricted",
             "reason": "retry_window"
           }
         }
@@ -31643,7 +31643,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-24T13:44:01+00:00",
+    "checked_at": "2026-12-24T22:47:56+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
