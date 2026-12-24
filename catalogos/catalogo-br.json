@@ -18,25 +18,24 @@
     "authorization": "not_verified",
     "playback": "not_tested",
     "validation": {
-      "connection_error": 43,
+      "connection_error": 42,
       "dns_error": 28,
       "forbidden_or_geo_restricted": 42,
       "http_error": 69,
       "not_found": 26,
       "reachable_hls": 180,
-      "reachable_non_hls": 8,
+      "reachable_non_hls": 9,
       "server_error": 4,
       "timeout": 55
     },
     "validation_checked_at": "2026-12-23T14:56:29+00:00",
     "recovery": {
-      "checked": 2,
-      "result_connection_error": 1,
-      "result_timeout": 1,
-      "skipped_retry_window": 273,
+      "checked": 1,
+      "result_reachable_non_hls": 1,
+      "skipped_retry_window": 274,
       "skipped_stable_hls": 180
     },
-    "recovery_checked_at": "2026-12-24T05:57:10+00:00",
+    "recovery_checked_at": "2026-12-24T13:44:01+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -16123,22 +16122,22 @@
           "source_file": "streams/br.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "connection_error",
+          "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-12-24T05:57:10+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "connection_error",
+            "checked_at": "2026-12-24T13:44:01+00:00",
+            "http_status": 200,
+            "final_url": "http://46.151.196.223:14244",
+            "result": "reachable_non_hls",
             "hls_status": "not_confirmed",
-            "detail": "[Errno 111] Connection refused",
+            "detail": "http_ok_not_hls",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "retry_scheduled",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-12-24T05:57:10+00:00",
-            "next_retry_at": "2026-12-24T11:57:10+00:00",
-            "last_result": "connection_error",
+            "state": "non_hls_review",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-24T13:44:01+00:00",
+            "next_retry_at": "2026-12-31T13:44:01+00:00",
+            "last_result": "reachable_non_hls",
             "previous_result": "connection_error",
             "reason": "retry_window"
           }
@@ -31644,7 +31643,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-24T05:57:10+00:00",
+    "checked_at": "2026-12-24T13:44:01+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,

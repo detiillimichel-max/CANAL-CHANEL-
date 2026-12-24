@@ -30,18 +30,13 @@
     },
     "validation_checked_at": "2026-12-23T14:56:29+00:00",
     "recovery": {
-      "checked": 32,
-      "result_connection_error": 14,
-      "result_dns_error": 1,
-      "result_forbidden_or_geo_restricted": 2,
-      "result_not_found": 1,
-      "result_reachable_hls": 9,
-      "result_server_error": 3,
-      "result_timeout": 2,
-      "skipped_retry_window": 427,
-      "skipped_stable_hls": 1050
+      "checked": 6,
+      "result_connection_error": 1,
+      "result_server_error": 5,
+      "skipped_retry_window": 444,
+      "skipped_stable_hls": 1059
     },
-    "recovery_checked_at": "2026-12-24T05:57:10+00:00",
+    "recovery_checked_at": "2026-12-24T13:44:01+00:00",
     "classification": {
       "desenhos": 29,
       "documentarios": 34,
@@ -22270,7 +22265,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-24T05:57:19+00:00",
+            "checked_at": "2026-12-24T13:44:01+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -22280,9 +22275,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-12-24T05:57:19+00:00",
-            "next_retry_at": "2026-12-24T11:57:19+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-24T13:44:01+00:00",
+            "next_retry_at": "2026-12-25T13:44:01+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -22301,7 +22296,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-24T05:57:19+00:00",
+            "checked_at": "2026-12-24T13:44:01+00:00",
             "http_status": 503,
             "final_url": "https://pb-cpf6bqkmt2btj.akamaized.net/master.m3u8",
             "result": "server_error",
@@ -22311,9 +22306,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-12-24T05:57:19+00:00",
-            "next_retry_at": "2026-12-24T11:57:19+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-24T13:44:01+00:00",
+            "next_retry_at": "2026-12-25T13:44:01+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -37798,7 +37793,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-23T14:59:21+00:00",
+            "checked_at": "2026-12-24T13:44:01+00:00",
             "http_status": 502,
             "final_url": "https://freem3u.xyz/api/live/play.m3u8?vid=99",
             "result": "server_error",
@@ -37808,9 +37803,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-12-23T13:38:29+00:00",
-            "next_retry_at": "2026-12-24T13:38:29+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-24T13:44:01+00:00",
+            "next_retry_at": "2026-12-27T13:44:01+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -38545,7 +38540,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-23T14:59:21+00:00",
+            "checked_at": "2026-12-24T13:44:01+00:00",
             "http_status": 502,
             "final_url": "https://freem3u.xyz/api/live/play.m3u8?vid=9856",
             "result": "server_error",
@@ -38555,9 +38550,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-12-23T13:38:29+00:00",
-            "next_retry_at": "2026-12-24T13:38:29+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-24T13:44:01+00:00",
+            "next_retry_at": "2026-12-27T13:44:01+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -58989,7 +58984,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-23T15:00:07+00:00",
+            "checked_at": "2026-12-24T13:44:01+00:00",
             "http_status": 502,
             "final_url": "https://freem3u.xyz/api/live/play.m3u8?vid=216",
             "result": "server_error",
@@ -58999,9 +58994,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-12-23T13:38:29+00:00",
-            "next_retry_at": "2026-12-24T13:38:29+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-24T13:44:01+00:00",
+            "next_retry_at": "2026-12-27T13:44:01+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -116028,7 +116023,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-24T05:57:19+00:00",
+            "checked_at": "2026-12-24T13:44:01+00:00",
             "http_status": 502,
             "final_url": "https://d37kx062o4ii0p.cloudfront.net/master.m3u8",
             "result": "server_error",
@@ -116038,9 +116033,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-12-24T05:57:19+00:00",
-            "next_retry_at": "2026-12-24T11:57:19+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-24T13:44:01+00:00",
+            "next_retry_at": "2026-12-25T13:44:01+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -120802,7 +120797,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-24T05:57:10+00:00",
+    "checked_at": "2026-12-24T13:44:01+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
