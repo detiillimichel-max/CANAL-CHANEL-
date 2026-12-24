@@ -30,15 +30,13 @@
     },
     "validation_checked_at": "2026-12-23T14:56:29+00:00",
     "recovery": {
-      "checked": 30,
-      "result_connection_error": 22,
-      "result_http_error": 1,
-      "result_reachable_hls": 6,
+      "checked": 2,
+      "result_connection_error": 1,
       "result_timeout": 1,
-      "skipped_retry_window": 251,
-      "skipped_stable_hls": 174
+      "skipped_retry_window": 273,
+      "skipped_stable_hls": 180
     },
-    "recovery_checked_at": "2026-12-23T22:51:51+00:00",
+    "recovery_checked_at": "2026-12-24T05:57:10+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -6033,7 +6031,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-23T14:56:42+00:00",
+            "checked_at": "2026-12-24T05:57:10+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -6043,9 +6041,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-12-17T05:44:16+00:00",
-            "next_retry_at": "2026-12-24T05:44:16+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-24T05:57:10+00:00",
+            "next_retry_at": "2026-12-31T05:57:10+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -16127,7 +16125,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-23T22:51:52+00:00",
+            "checked_at": "2026-12-24T05:57:10+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -16137,9 +16135,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-12-23T22:51:52+00:00",
-            "next_retry_at": "2026-12-23T23:51:52+00:00",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-24T05:57:10+00:00",
+            "next_retry_at": "2026-12-24T11:57:10+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -31646,7 +31644,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-23T22:51:51+00:00",
+    "checked_at": "2026-12-24T05:57:10+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
