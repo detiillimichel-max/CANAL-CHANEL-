@@ -27,12 +27,12 @@
     },
     "validation_checked_at": "2026-12-24T14:53:09+00:00",
     "recovery": {
-      "checked": 2,
-      "result_reachable_hls": 2,
-      "skipped_retry_window": 29,
-      "skipped_stable_hls": 31
+      "checked": 1,
+      "result_http_error": 1,
+      "skipped_retry_window": 28,
+      "skipped_stable_hls": 33
     },
-    "recovery_checked_at": "2026-12-22T13:53:35+00:00",
+    "recovery_checked_at": "2026-12-25T05:52:21+00:00",
     "classification": {
       "documentarios": 1,
       "educacao_cultura": 1,
@@ -2687,7 +2687,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-24T14:54:34+00:00",
+            "checked_at": "2026-12-25T05:52:22+00:00",
             "http_status": 204,
             "final_url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8",
             "result": "http_error",
@@ -2697,9 +2697,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 8,
-            "last_attempt_at": "2026-12-18T05:12:19+00:00",
-            "next_retry_at": "2026-12-25T05:12:19+00:00",
+            "attempt_count": 9,
+            "last_attempt_at": "2026-12-25T05:52:22+00:00",
+            "next_retry_at": "2027-01-01T05:52:22+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -5863,7 +5863,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-22T13:53:35+00:00",
+    "checked_at": "2026-12-25T05:52:21+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
