@@ -21,18 +21,18 @@
       "forbidden_or_geo_restricted": 3,
       "http_error": 2,
       "not_found": 5,
-      "reachable_hls": 31,
-      "server_error": 3,
+      "reachable_hls": 33,
+      "server_error": 1,
       "timeout": 18
     },
     "validation_checked_at": "2026-12-25T14:49:14+00:00",
     "recovery": {
-      "checked": 1,
-      "result_http_error": 1,
-      "skipped_retry_window": 28,
-      "skipped_stable_hls": 33
+      "checked": 2,
+      "result_reachable_hls": 2,
+      "skipped_retry_window": 29,
+      "skipped_stable_hls": 31
     },
-    "recovery_checked_at": "2026-12-25T05:52:21+00:00",
+    "recovery_checked_at": "2026-12-25T22:48:39+00:00",
     "classification": {
       "documentarios": 1,
       "educacao_cultura": 1,
@@ -5326,15 +5326,24 @@
           "source_file": "streams/pt.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "server_error",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-25T14:50:59+00:00",
-            "http_status": 503,
+            "checked_at": "2026-12-25T22:48:41+00:00",
+            "http_status": 206,
             "final_url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8",
-            "result": "server_error",
-            "hls_status": "not_confirmed",
-            "detail": "http_503",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-25T22:48:41+00:00",
+            "next_retry_at": "2027-01-01T22:48:41+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "server_error",
+            "reason": "retry_window"
           }
         },
         {
@@ -5540,15 +5549,24 @@
           "source_file": "streams/pt.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "server_error",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-25T14:50:59+00:00",
-            "http_status": 503,
+            "checked_at": "2026-12-25T22:48:41+00:00",
+            "http_status": 206,
             "final_url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8",
-            "result": "server_error",
-            "hls_status": "not_confirmed",
-            "detail": "http_503",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-25T22:48:41+00:00",
+            "next_retry_at": "2027-01-01T22:48:41+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "server_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -5863,7 +5881,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-25T05:52:21+00:00",
+    "checked_at": "2026-12-25T22:48:39+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,

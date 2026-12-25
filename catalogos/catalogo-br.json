@@ -23,19 +23,23 @@
       "forbidden_or_geo_restricted": 41,
       "http_error": 69,
       "not_found": 26,
-      "reachable_hls": 180,
+      "reachable_hls": 179,
       "reachable_non_hls": 9,
-      "server_error": 4,
+      "server_error": 5,
       "timeout": 56
     },
     "validation_checked_at": "2026-12-25T14:49:14+00:00",
     "recovery": {
-      "checked": 3,
-      "result_connection_error": 3,
-      "skipped_retry_window": 272,
-      "skipped_stable_hls": 180
+      "checked": 9,
+      "result_connection_error": 2,
+      "result_not_found": 1,
+      "result_reachable_hls": 2,
+      "result_reachable_non_hls": 3,
+      "result_server_error": 1,
+      "skipped_retry_window": 269,
+      "skipped_stable_hls": 177
     },
-    "recovery_checked_at": "2026-12-25T14:54:23+00:00",
+    "recovery_checked_at": "2026-12-25T22:48:39+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -8954,7 +8958,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-12-25T14:49:37+00:00",
+            "checked_at": "2026-12-25T22:48:39+00:00",
             "http_status": 200,
             "final_url": "http://79.127.238.228:14093",
             "result": "reachable_non_hls",
@@ -8964,9 +8968,9 @@
           },
           "recovery": {
             "state": "non_hls_review",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-12-18T21:54:13+00:00",
-            "next_retry_at": "2026-12-25T21:54:13+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-25T22:48:39+00:00",
+            "next_retry_at": "2027-01-01T22:48:39+00:00",
             "last_result": "reachable_non_hls",
             "previous_result": "reachable_non_hls",
             "reason": "retry_window"
@@ -9054,7 +9058,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-12-25T14:49:37+00:00",
+            "checked_at": "2026-12-25T22:48:39+00:00",
             "http_status": 200,
             "final_url": "http://79.127.238.228:14455",
             "result": "reachable_non_hls",
@@ -9064,9 +9068,9 @@
           },
           "recovery": {
             "state": "non_hls_review",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-12-18T21:54:13+00:00",
-            "next_retry_at": "2026-12-25T21:54:13+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-25T22:48:39+00:00",
+            "next_retry_at": "2027-01-01T22:48:39+00:00",
             "last_result": "reachable_non_hls",
             "previous_result": "reachable_non_hls",
             "reason": "retry_window"
@@ -10968,7 +10972,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-12-25T14:49:42+00:00",
+            "checked_at": "2026-12-25T22:48:39+00:00",
             "http_status": 200,
             "final_url": "https://play.mbcbrasil.tv.br/playlist.m3u8",
             "result": "reachable_non_hls",
@@ -10978,9 +10982,9 @@
           },
           "recovery": {
             "state": "non_hls_review",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-12-18T21:54:13+00:00",
-            "next_retry_at": "2026-12-25T21:54:13+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-25T22:48:39+00:00",
+            "next_retry_at": "2027-01-01T22:48:39+00:00",
             "last_result": "reachable_non_hls",
             "previous_result": "reachable_non_hls",
             "reason": "retry_window"
@@ -14083,22 +14087,22 @@
           "source_file": "streams/br.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "reachable_hls",
+          "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-25T14:49:46+00:00",
-            "http_status": 206,
+            "checked_at": "2026-12-25T22:48:39+00:00",
+            "http_status": 500,
             "final_url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
-            "result": "reachable_hls",
-            "hls_status": "accessible",
-            "detail": "hls_accessible",
+            "result": "server_error",
+            "hls_status": "not_confirmed",
+            "detail": "http_500",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "stable_hls",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-12-18T21:54:13+00:00",
-            "next_retry_at": "2026-12-25T21:54:13+00:00",
-            "last_result": "reachable_hls",
+            "state": "retry_scheduled",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-25T22:48:39+00:00",
+            "next_retry_at": "2027-01-01T22:48:39+00:00",
+            "last_result": "server_error",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
           }
@@ -14671,7 +14675,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-25T14:49:47+00:00",
+            "checked_at": "2026-12-25T22:48:39+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -14681,9 +14685,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 9,
-            "last_attempt_at": "2026-12-18T21:54:13+00:00",
-            "next_retry_at": "2026-12-25T21:54:13+00:00",
+            "attempt_count": 10,
+            "last_attempt_at": "2026-12-25T22:48:39+00:00",
+            "next_retry_at": "2027-01-01T22:48:39+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -16414,7 +16418,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-25T14:49:50+00:00",
+            "checked_at": "2026-12-25T22:48:39+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -16423,12 +16427,12 @@
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "slow_recheck",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-12-18T21:54:13+00:00",
-            "next_retry_at": "2026-12-25T21:54:13+00:00",
-            "last_result": "not_found",
-            "previous_result": "timeout",
+            "state": "retry_scheduled",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-12-25T22:48:39+00:00",
+            "next_retry_at": "2027-01-01T22:48:39+00:00",
+            "last_result": "connection_error",
+            "previous_result": "connection_error",
             "reason": "retry_window"
           }
         }
@@ -21703,7 +21707,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-25T14:50:04+00:00",
+            "checked_at": "2026-12-25T22:48:39+00:00",
             "http_status": 200,
             "final_url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
             "result": "reachable_hls",
@@ -21713,12 +21717,12 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-12-18T21:54:13+00:00",
-            "next_retry_at": "2026-12-25T21:54:13+00:00",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-25T22:48:39+00:00",
+            "next_retry_at": "2027-01-01T22:48:39+00:00",
             "last_result": "reachable_hls",
-            "previous_result": "timeout",
-            "reason": "retry_window"
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ],
@@ -21808,7 +21812,7 @@
           "authorization_status": "unknown",
           "availability_status": "not_found",
           "validation": {
-            "checked_at": "2026-12-25T14:50:04+00:00",
+            "checked_at": "2026-12-25T22:48:39+00:00",
             "http_status": 404,
             "final_url": "https://stream3.camara.gov.br/tv2/manifest.m3u8",
             "result": "not_found",
@@ -21818,11 +21822,11 @@
           },
           "recovery": {
             "state": "slow_recheck",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-12-18T21:54:13+00:00",
-            "next_retry_at": "2026-12-25T21:54:13+00:00",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-25T22:48:39+00:00",
+            "next_retry_at": "2027-01-01T22:48:39+00:00",
             "last_result": "not_found",
-            "previous_result": "timeout",
+            "previous_result": "not_found",
             "reason": "retry_window"
           }
         }
@@ -28466,7 +28470,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-25T14:50:21+00:00",
+            "checked_at": "2026-12-25T22:48:39+00:00",
             "http_status": 200,
             "final_url": "https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8",
             "result": "reachable_hls",
@@ -28476,9 +28480,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-12-18T21:54:14+00:00",
-            "next_retry_at": "2026-12-25T21:54:14+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-25T22:48:39+00:00",
+            "next_retry_at": "2027-01-01T22:48:39+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -31643,7 +31647,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-25T14:54:23+00:00",
+    "checked_at": "2026-12-25T22:48:39+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
