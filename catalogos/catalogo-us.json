@@ -18,27 +18,30 @@
     "authorization": "not_verified",
     "playback": "not_tested",
     "validation": {
-      "connection_error": 54,
+      "connection_error": 53,
       "dns_error": 9,
       "forbidden_or_geo_restricted": 97,
       "http_error": 20,
       "not_found": 84,
-      "reachable_hls": 1088,
+      "reachable_hls": 1089,
       "reachable_non_hls": 29,
       "server_error": 28,
       "timeout": 100
     },
     "validation_checked_at": "2026-12-25T14:49:14+00:00",
     "recovery": {
-      "checked": 12,
-      "result_connection_error": 2,
-      "result_not_found": 2,
-      "result_reachable_hls": 7,
-      "result_timeout": 1,
-      "skipped_retry_window": 416,
-      "skipped_stable_hls": 1081
+      "checked": 127,
+      "result_connection_error": 14,
+      "result_dns_error": 8,
+      "result_http_error": 16,
+      "result_reachable_hls": 13,
+      "result_reachable_non_hls": 1,
+      "result_server_error": 17,
+      "result_timeout": 58,
+      "skipped_retry_window": 306,
+      "skipped_stable_hls": 1076
     },
-    "recovery_checked_at": "2026-12-25T22:48:39+00:00",
+    "recovery_checked_at": "2026-12-26T05:44:59+00:00",
     "classification": {
       "desenhos": 29,
       "documentarios": 34,
@@ -396,7 +399,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:51:07+00:00",
+            "checked_at": "2026-12-26T05:47:19+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -406,9 +409,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:37+00:00",
-            "next_retry_at": "2026-12-26T05:03:37+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:19+00:00",
+            "next_retry_at": "2027-01-02T05:47:19+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -1592,7 +1595,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:51:08+00:00",
+            "checked_at": "2026-12-26T05:47:19+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -1602,9 +1605,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:37+00:00",
-            "next_retry_at": "2026-12-26T05:03:37+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:19+00:00",
+            "next_retry_at": "2027-01-02T05:47:19+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -2147,7 +2150,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:51:08+00:00",
+            "checked_at": "2026-12-26T05:47:19+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -2157,9 +2160,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:37+00:00",
-            "next_retry_at": "2026-12-26T05:03:37+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:19+00:00",
+            "next_retry_at": "2027-01-02T05:47:19+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -2544,7 +2547,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-25T14:51:09+00:00",
+            "checked_at": "2026-12-26T05:47:19+00:00",
             "http_status": 200,
             "final_url": "http://170.244.209.30:8000/play/a02v/index.m3u8",
             "result": "reachable_hls",
@@ -2553,13 +2556,13 @@
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:37+00:00",
-            "next_retry_at": "2026-12-26T05:03:37+00:00",
-            "last_result": "timeout",
-            "previous_result": "timeout",
-            "reason": "retry_window"
+            "state": "stable_hls",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:19+00:00",
+            "next_retry_at": "2027-01-02T05:47:19+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ],
@@ -2673,7 +2676,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-25T14:51:09+00:00",
+            "checked_at": "2026-12-26T05:47:19+00:00",
             "http_status": 400,
             "final_url": "http://168.197.104.22/ADULT_SWIM/index.m3u8",
             "result": "http_error",
@@ -2683,9 +2686,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:37+00:00",
-            "next_retry_at": "2026-12-26T05:03:37+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:19+00:00",
+            "next_retry_at": "2027-01-02T05:47:19+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -5048,7 +5051,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:51:10+00:00",
+            "checked_at": "2026-12-26T05:47:19+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -5058,9 +5061,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:37+00:00",
-            "next_retry_at": "2026-12-26T05:03:37+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:19+00:00",
+            "next_retry_at": "2027-01-02T05:47:19+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -5179,7 +5182,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-12-25T14:51:11+00:00",
+            "checked_at": "2026-12-26T05:47:19+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -5189,9 +5192,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:45+00:00",
-            "next_retry_at": "2026-12-26T05:03:45+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:19+00:00",
+            "next_retry_at": "2027-01-02T05:47:19+00:00",
             "last_result": "dns_error",
             "previous_result": "dns_error",
             "reason": "retry_window"
@@ -6332,7 +6335,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-25T14:51:13+00:00",
+            "checked_at": "2026-12-26T05:47:19+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -6342,9 +6345,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:45+00:00",
-            "next_retry_at": "2026-12-26T05:03:45+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:19+00:00",
+            "next_retry_at": "2027-01-02T05:47:19+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -6432,7 +6435,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-25T14:51:13+00:00",
+            "checked_at": "2026-12-26T05:47:20+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8",
             "result": "reachable_hls",
@@ -6442,9 +6445,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 6,
-            "last_attempt_at": "2026-12-19T05:03:45+00:00",
-            "next_retry_at": "2026-12-26T05:03:45+00:00",
+            "attempt_count": 7,
+            "last_attempt_at": "2026-12-26T05:47:20+00:00",
+            "next_retry_at": "2027-01-02T05:47:20+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -6461,7 +6464,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:51:13+00:00",
+            "checked_at": "2026-12-26T05:47:20+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -6471,9 +6474,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:45+00:00",
-            "next_retry_at": "2026-12-26T05:03:45+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:20+00:00",
+            "next_retry_at": "2027-01-02T05:47:20+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -8072,7 +8075,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-12-25T14:51:16+00:00",
+            "checked_at": "2026-12-26T05:47:27+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -8082,9 +8085,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:45+00:00",
-            "next_retry_at": "2026-12-26T05:03:45+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:27+00:00",
+            "next_retry_at": "2027-01-02T05:47:27+00:00",
             "last_result": "dns_error",
             "previous_result": "dns_error",
             "reason": "retry_window"
@@ -8507,7 +8510,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:51:17+00:00",
+            "checked_at": "2026-12-26T05:47:27+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -8517,9 +8520,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:45+00:00",
-            "next_retry_at": "2026-12-26T05:03:45+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:27+00:00",
+            "next_retry_at": "2027-01-02T05:47:27+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -8700,7 +8703,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-12-25T14:51:18+00:00",
+            "checked_at": "2026-12-26T05:47:27+00:00",
             "http_status": 200,
             "final_url": "https://onyx1.mofta1.cfd/axwhite/usergenx23rnd.m3u8",
             "result": "reachable_non_hls",
@@ -8710,9 +8713,9 @@
           },
           "recovery": {
             "state": "non_hls_review",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:45+00:00",
-            "next_retry_at": "2026-12-26T05:03:45+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:27+00:00",
+            "next_retry_at": "2027-01-02T05:47:27+00:00",
             "last_result": "reachable_non_hls",
             "previous_result": "reachable_non_hls",
             "reason": "retry_window"
@@ -9085,7 +9088,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:51:20+00:00",
+            "checked_at": "2026-12-26T05:47:27+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -9095,9 +9098,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:45+00:00",
-            "next_retry_at": "2026-12-26T05:03:45+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:27+00:00",
+            "next_retry_at": "2027-01-02T05:47:27+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -9215,7 +9218,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:51:21+00:00",
+            "checked_at": "2026-12-26T05:47:27+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -9225,9 +9228,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:45+00:00",
-            "next_retry_at": "2026-12-26T05:03:45+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:27+00:00",
+            "next_retry_at": "2027-01-02T05:47:27+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -9952,7 +9955,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:51:25+00:00",
+            "checked_at": "2026-12-26T05:47:28+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -9962,9 +9965,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:48+00:00",
-            "next_retry_at": "2026-12-26T05:03:48+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:28+00:00",
+            "next_retry_at": "2027-01-02T05:47:28+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -10882,7 +10885,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:51:27+00:00",
+            "checked_at": "2026-12-26T05:47:28+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -10892,9 +10895,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:53+00:00",
-            "next_retry_at": "2026-12-26T05:03:53+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:28+00:00",
+            "next_retry_at": "2027-01-02T05:47:28+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -11468,7 +11471,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-25T14:51:28+00:00",
+            "checked_at": "2026-12-26T05:47:35+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_BTN/index.m3u8",
             "result": "reachable_hls",
@@ -11478,9 +11481,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 6,
-            "last_attempt_at": "2026-12-19T05:03:53+00:00",
-            "next_retry_at": "2026-12-26T05:03:53+00:00",
+            "attempt_count": 7,
+            "last_attempt_at": "2026-12-26T05:47:35+00:00",
+            "next_retry_at": "2027-01-02T05:47:35+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -15486,7 +15489,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:51:32+00:00",
+            "checked_at": "2026-12-26T05:47:35+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -15496,9 +15499,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:53+00:00",
-            "next_retry_at": "2026-12-26T05:03:53+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:35+00:00",
+            "next_retry_at": "2027-01-02T05:47:35+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -15544,7 +15547,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-25T14:51:32+00:00",
+            "checked_at": "2026-12-26T05:47:35+00:00",
             "http_status": 200,
             "final_url": "http://170.244.209.30:8000/play/a027/index.m3u8",
             "result": "reachable_hls",
@@ -15553,13 +15556,13 @@
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:53+00:00",
-            "next_retry_at": "2026-12-26T05:03:53+00:00",
-            "last_result": "timeout",
-            "previous_result": "timeout",
-            "reason": "retry_window"
+            "state": "stable_hls",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:35+00:00",
+            "next_retry_at": "2027-01-02T05:47:35+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ],
@@ -19110,7 +19113,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-25T14:51:37+00:00",
+            "checked_at": "2026-12-26T05:47:35+00:00",
             "http_status": 504,
             "final_url": "https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8",
             "result": "server_error",
@@ -19120,9 +19123,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:53+00:00",
-            "next_retry_at": "2026-12-26T05:03:53+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:35+00:00",
+            "next_retry_at": "2027-01-02T05:47:35+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -19434,7 +19437,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-25T14:51:37+00:00",
+            "checked_at": "2026-12-26T05:47:35+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_CMT/index.m3u8",
             "result": "reachable_hls",
@@ -19444,9 +19447,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 6,
-            "last_attempt_at": "2026-12-19T05:03:53+00:00",
-            "next_retry_at": "2026-12-26T05:03:53+00:00",
+            "attempt_count": 7,
+            "last_attempt_at": "2026-12-26T05:47:35+00:00",
+            "next_retry_at": "2027-01-02T05:47:35+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -23344,7 +23347,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:51:41+00:00",
+            "checked_at": "2026-12-26T05:47:36+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -23354,9 +23357,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:53+00:00",
-            "next_retry_at": "2026-12-26T05:03:53+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:36+00:00",
+            "next_retry_at": "2027-01-02T05:47:36+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -23373,7 +23376,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:51:41+00:00",
+            "checked_at": "2026-12-26T05:47:36+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -23383,9 +23386,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:03:56+00:00",
-            "next_retry_at": "2026-12-26T05:03:56+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:36+00:00",
+            "next_retry_at": "2027-01-02T05:47:36+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -25915,7 +25918,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-25T14:51:45+00:00",
+            "checked_at": "2026-12-26T05:47:36+00:00",
             "http_status": 200,
             "final_url": "https://stream.diyatvinc.com/diya.m3u8",
             "result": "reachable_hls",
@@ -25925,9 +25928,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:01+00:00",
-            "next_retry_at": "2026-12-26T05:04:01+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:36+00:00",
+            "next_retry_at": "2027-01-02T05:47:36+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -26448,7 +26451,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:51:45+00:00",
+            "checked_at": "2026-12-26T05:47:36+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -26458,11 +26461,11 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:01+00:00",
-            "next_retry_at": "2026-12-26T05:04:01+00:00",
-            "last_result": "server_error",
-            "previous_result": "server_error",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:36+00:00",
+            "next_retry_at": "2027-01-02T05:47:36+00:00",
+            "last_result": "timeout",
+            "previous_result": "timeout",
             "reason": "retry_window"
           }
         },
@@ -26477,7 +26480,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:51:45+00:00",
+            "checked_at": "2026-12-26T05:47:36+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -26487,9 +26490,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:01+00:00",
-            "next_retry_at": "2026-12-26T05:04:01+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:36+00:00",
+            "next_retry_at": "2027-01-02T05:47:36+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -26597,7 +26600,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-25T14:51:46+00:00",
+            "checked_at": "2026-12-26T05:47:43+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -26607,9 +26610,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:01+00:00",
-            "next_retry_at": "2026-12-26T05:04:01+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:43+00:00",
+            "next_retry_at": "2027-01-02T05:47:43+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -26717,7 +26720,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-25T14:51:46+00:00",
+            "checked_at": "2026-12-26T05:47:43+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -26727,9 +26730,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:01+00:00",
-            "next_retry_at": "2026-12-26T05:04:01+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:43+00:00",
+            "next_retry_at": "2027-01-02T05:47:43+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -26746,7 +26749,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:51:46+00:00",
+            "checked_at": "2026-12-26T05:47:44+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -26756,9 +26759,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:01+00:00",
-            "next_retry_at": "2026-12-26T05:04:01+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:44+00:00",
+            "next_retry_at": "2027-01-02T05:47:44+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -27343,7 +27346,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-25T14:51:50+00:00",
+            "checked_at": "2026-12-26T05:47:44+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -27353,9 +27356,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:01+00:00",
-            "next_retry_at": "2026-12-26T05:04:01+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:44+00:00",
+            "next_retry_at": "2027-01-02T05:47:44+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -27734,7 +27737,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:51:50+00:00",
+            "checked_at": "2026-12-26T05:47:44+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -27744,9 +27747,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:01+00:00",
-            "next_retry_at": "2026-12-26T05:04:01+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:44+00:00",
+            "next_retry_at": "2027-01-02T05:47:44+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -27763,7 +27766,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:51:50+00:00",
+            "checked_at": "2026-12-26T05:47:44+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -27773,9 +27776,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:03+00:00",
-            "next_retry_at": "2026-12-26T05:04:03+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:44+00:00",
+            "next_retry_at": "2027-01-02T05:47:44+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -29046,7 +29049,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:51:54+00:00",
+            "checked_at": "2026-12-26T05:47:44+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -29056,9 +29059,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:04+00:00",
-            "next_retry_at": "2026-12-26T05:04:04+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:44+00:00",
+            "next_retry_at": "2027-01-02T05:47:44+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -31900,7 +31903,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:02+00:00",
+            "checked_at": "2026-12-26T05:47:44+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -31910,9 +31913,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:09+00:00",
-            "next_retry_at": "2026-12-26T05:04:09+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:44+00:00",
+            "next_retry_at": "2027-01-02T05:47:44+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -32001,7 +32004,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:02+00:00",
+            "checked_at": "2026-12-26T05:47:52+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -32011,9 +32014,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:09+00:00",
-            "next_retry_at": "2026-12-26T05:04:09+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:52+00:00",
+            "next_retry_at": "2027-01-02T05:47:52+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -32535,7 +32538,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:03+00:00",
+            "checked_at": "2026-12-26T05:47:52+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -32545,9 +32548,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:09+00:00",
-            "next_retry_at": "2026-12-26T05:04:09+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:52+00:00",
+            "next_retry_at": "2027-01-02T05:47:52+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -32877,7 +32880,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:04+00:00",
+            "checked_at": "2026-12-26T05:47:52+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -32887,9 +32890,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:10+00:00",
-            "next_retry_at": "2026-12-26T05:04:10+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:52+00:00",
+            "next_retry_at": "2027-01-02T05:47:52+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -35045,7 +35048,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:10+00:00",
+            "checked_at": "2026-12-26T05:47:52+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -35055,9 +35058,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:11+00:00",
-            "next_retry_at": "2026-12-26T05:04:11+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:52+00:00",
+            "next_retry_at": "2027-01-02T05:47:52+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -35074,7 +35077,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:10+00:00",
+            "checked_at": "2026-12-26T05:47:52+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -35084,9 +35087,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:12+00:00",
-            "next_retry_at": "2026-12-26T05:04:12+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:52+00:00",
+            "next_retry_at": "2027-01-02T05:47:52+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -38015,24 +38018,24 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "connection_error",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-25T22:48:41+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "connection_error",
-            "hls_status": "not_confirmed",
-            "detail": "[Errno 101] Network is unreachable",
+            "checked_at": "2026-12-26T05:47:52+00:00",
+            "http_status": 206,
+            "final_url": "https://streamer1.connectto.com/HIGHVISION_WEB_1205/index.m3u8",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "retry_scheduled",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-12-25T22:48:41+00:00",
-            "next_retry_at": "2026-12-26T04:48:41+00:00",
-            "last_result": "connection_error",
-            "previous_result": "reachable_hls",
-            "reason": "scheduled_health_check"
+            "state": "stable_hls",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-26T05:47:52+00:00",
+            "next_retry_at": "2027-01-02T05:47:52+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "connection_error",
+            "reason": "retry_window"
           }
         }
       ],
@@ -38441,7 +38444,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:16+00:00",
+            "checked_at": "2026-12-26T05:47:52+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -38451,9 +38454,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:12+00:00",
-            "next_retry_at": "2026-12-26T05:04:12+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:47:52+00:00",
+            "next_retry_at": "2027-01-02T05:47:52+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -40497,7 +40500,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:19+00:00",
+            "checked_at": "2026-12-26T05:48:00+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -40507,9 +40510,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:17+00:00",
-            "next_retry_at": "2026-12-26T05:04:17+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:00+00:00",
+            "next_retry_at": "2027-01-02T05:48:00+00:00",
             "last_result": "dns_error",
             "previous_result": "dns_error",
             "reason": "retry_window"
@@ -40580,7 +40583,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:19+00:00",
+            "checked_at": "2026-12-26T05:48:00+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -40590,9 +40593,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:17+00:00",
-            "next_retry_at": "2026-12-26T05:04:17+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:00+00:00",
+            "next_retry_at": "2027-01-02T05:48:00+00:00",
             "last_result": "dns_error",
             "previous_result": "dns_error",
             "reason": "retry_window"
@@ -40660,7 +40663,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:19+00:00",
+            "checked_at": "2026-12-26T05:48:00+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -40670,9 +40673,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:17+00:00",
-            "next_retry_at": "2026-12-26T05:04:17+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:00+00:00",
+            "next_retry_at": "2027-01-02T05:48:00+00:00",
             "last_result": "dns_error",
             "previous_result": "dns_error",
             "reason": "retry_window"
@@ -41910,7 +41913,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:19+00:00",
+            "checked_at": "2026-12-26T05:48:00+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -41920,11 +41923,11 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:17+00:00",
-            "next_retry_at": "2026-12-26T05:04:17+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:00+00:00",
+            "next_retry_at": "2027-01-02T05:48:00+00:00",
             "last_result": "timeout",
-            "previous_result": "connection_error",
+            "previous_result": "timeout",
             "reason": "retry_window"
           }
         }
@@ -42010,7 +42013,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:19+00:00",
+            "checked_at": "2026-12-26T05:48:00+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -42020,9 +42023,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:18+00:00",
-            "next_retry_at": "2026-12-26T05:04:18+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:00+00:00",
+            "next_retry_at": "2027-01-02T05:48:00+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -42110,7 +42113,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:19+00:00",
+            "checked_at": "2026-12-26T05:48:00+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -42120,9 +42123,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:19+00:00",
-            "next_retry_at": "2026-12-26T05:04:19+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:00+00:00",
+            "next_retry_at": "2027-01-02T05:48:00+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -42833,7 +42836,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:21+00:00",
+            "checked_at": "2026-12-26T05:48:00+00:00",
             "http_status": 400,
             "final_url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13171",
             "result": "http_error",
@@ -42843,9 +42846,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:20+00:00",
-            "next_retry_at": "2026-12-26T05:04:20+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:00+00:00",
+            "next_retry_at": "2027-01-02T05:48:00+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -44675,7 +44678,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:23+00:00",
+            "checked_at": "2026-12-26T05:48:00+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -44685,9 +44688,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:20+00:00",
-            "next_retry_at": "2026-12-26T05:04:20+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:00+00:00",
+            "next_retry_at": "2027-01-02T05:48:00+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -45578,7 +45581,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:25+00:00",
+            "checked_at": "2026-12-26T05:48:01+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -45588,11 +45591,11 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:25+00:00",
-            "next_retry_at": "2026-12-26T05:04:25+00:00",
-            "last_result": "server_error",
-            "previous_result": "server_error",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:01+00:00",
+            "next_retry_at": "2027-01-02T05:48:01+00:00",
+            "last_result": "timeout",
+            "previous_result": "timeout",
             "reason": "retry_window"
           }
         }
@@ -48161,7 +48164,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:29+00:00",
+            "checked_at": "2026-12-26T05:48:08+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -48171,9 +48174,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:25+00:00",
-            "next_retry_at": "2026-12-26T05:04:25+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:08+00:00",
+            "next_retry_at": "2027-01-02T05:48:08+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -49437,7 +49440,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:30+00:00",
+            "checked_at": "2026-12-26T05:48:08+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -49447,9 +49450,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:26+00:00",
-            "next_retry_at": "2026-12-26T05:04:26+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:08+00:00",
+            "next_retry_at": "2027-01-02T05:48:08+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -49825,7 +49828,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:30+00:00",
+            "checked_at": "2026-12-26T05:48:08+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -49835,9 +49838,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:26+00:00",
-            "next_retry_at": "2026-12-26T05:04:26+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:08+00:00",
+            "next_retry_at": "2027-01-02T05:48:08+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -51526,7 +51529,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-25T14:52:34+00:00",
+            "checked_at": "2026-12-26T05:48:08+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_MTV/index.m3u8",
             "result": "reachable_hls",
@@ -51536,9 +51539,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 6,
-            "last_attempt_at": "2026-12-19T05:04:27+00:00",
-            "next_retry_at": "2026-12-26T05:04:27+00:00",
+            "attempt_count": 7,
+            "last_attempt_at": "2026-12-26T05:48:08+00:00",
+            "next_retry_at": "2027-01-02T05:48:08+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -51555,7 +51558,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:35+00:00",
+            "checked_at": "2026-12-26T05:48:08+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -51565,9 +51568,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:27+00:00",
-            "next_retry_at": "2026-12-26T05:04:27+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:08+00:00",
+            "next_retry_at": "2027-01-02T05:48:08+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -51663,7 +51666,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:35+00:00",
+            "checked_at": "2026-12-26T05:48:08+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -51673,9 +51676,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:27+00:00",
-            "next_retry_at": "2026-12-26T05:04:27+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:08+00:00",
+            "next_retry_at": "2027-01-02T05:48:08+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -52642,7 +52645,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:39+00:00",
+            "checked_at": "2026-12-26T05:48:09+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -52652,9 +52655,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:28+00:00",
-            "next_retry_at": "2026-12-26T05:04:28+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:09+00:00",
+            "next_retry_at": "2027-01-02T05:48:09+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -52938,7 +52941,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:39+00:00",
+            "checked_at": "2026-12-26T05:48:16+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -52948,9 +52951,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:33+00:00",
-            "next_retry_at": "2026-12-26T05:04:33+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:16+00:00",
+            "next_retry_at": "2027-01-02T05:48:16+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -53072,7 +53075,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:39+00:00",
+            "checked_at": "2026-12-26T05:48:16+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -53082,9 +53085,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:34+00:00",
-            "next_retry_at": "2026-12-26T05:04:34+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:16+00:00",
+            "next_retry_at": "2027-01-02T05:48:16+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -53217,7 +53220,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:40+00:00",
+            "checked_at": "2026-12-26T05:48:16+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -53227,9 +53230,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:35+00:00",
-            "next_retry_at": "2026-12-26T05:04:35+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:16+00:00",
+            "next_retry_at": "2027-01-02T05:48:16+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -53246,7 +53249,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:40+00:00",
+            "checked_at": "2026-12-26T05:48:16+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -53256,9 +53259,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:35+00:00",
-            "next_retry_at": "2026-12-26T05:04:35+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:16+00:00",
+            "next_retry_at": "2027-01-02T05:48:16+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -53818,7 +53821,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:43+00:00",
+            "checked_at": "2026-12-26T05:48:17+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -53828,9 +53831,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:36+00:00",
-            "next_retry_at": "2026-12-26T05:04:36+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:17+00:00",
+            "next_retry_at": "2027-01-02T05:48:17+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -54105,7 +54108,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:43+00:00",
+            "checked_at": "2026-12-26T05:48:24+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -54115,9 +54118,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:41+00:00",
-            "next_retry_at": "2026-12-26T05:04:41+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:24+00:00",
+            "next_retry_at": "2027-01-02T05:48:24+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -54320,7 +54323,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:43+00:00",
+            "checked_at": "2026-12-26T05:48:24+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -54330,9 +54333,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:42+00:00",
-            "next_retry_at": "2026-12-26T05:04:42+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:24+00:00",
+            "next_retry_at": "2027-01-02T05:48:24+00:00",
             "last_result": "dns_error",
             "previous_result": "dns_error",
             "reason": "retry_window"
@@ -54422,7 +54425,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:44+00:00",
+            "checked_at": "2026-12-26T05:48:24+00:00",
             "http_status": 408,
             "final_url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_CT_A1/index_new.m3u8",
             "result": "http_error",
@@ -54432,9 +54435,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:42+00:00",
-            "next_retry_at": "2026-12-26T05:04:42+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:24+00:00",
+            "next_retry_at": "2027-01-02T05:48:24+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -54525,7 +54528,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:47+00:00",
+            "checked_at": "2026-12-26T05:48:24+00:00",
             "http_status": 408,
             "final_url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_WC_A1/index_new.m3u8",
             "result": "http_error",
@@ -54535,9 +54538,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:43+00:00",
-            "next_retry_at": "2026-12-26T05:04:43+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:24+00:00",
+            "next_retry_at": "2027-01-02T05:48:24+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -54650,7 +54653,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:47+00:00",
+            "checked_at": "2026-12-26T05:48:25+00:00",
             "http_status": 408,
             "final_url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_LI_A1/index_new.m3u8",
             "result": "http_error",
@@ -54660,9 +54663,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:48+00:00",
-            "next_retry_at": "2026-12-26T05:04:48+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:25+00:00",
+            "next_retry_at": "2027-01-02T05:48:25+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -54753,7 +54756,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:48+00:00",
+            "checked_at": "2026-12-26T05:48:31+00:00",
             "http_status": 408,
             "final_url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NJ_A1/index_new.m3u8",
             "result": "http_error",
@@ -54763,9 +54766,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:49+00:00",
-            "next_retry_at": "2026-12-26T05:04:49+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:31+00:00",
+            "next_retry_at": "2027-01-02T05:48:31+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -54856,7 +54859,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:48+00:00",
+            "checked_at": "2026-12-26T05:48:31+00:00",
             "http_status": 408,
             "final_url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NYC_A1/index_new.m3u8",
             "result": "http_error",
@@ -54866,9 +54869,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:49+00:00",
-            "next_retry_at": "2026-12-26T05:04:49+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:31+00:00",
+            "next_retry_at": "2027-01-02T05:48:31+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -54959,7 +54962,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:50+00:00",
+            "checked_at": "2026-12-26T05:48:32+00:00",
             "http_status": 408,
             "final_url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12XH_A1/index_new.m3u8?omap=https",
             "result": "http_error",
@@ -54969,9 +54972,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:51+00:00",
-            "next_retry_at": "2026-12-26T05:04:51+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:32+00:00",
+            "next_retry_at": "2027-01-02T05:48:32+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -55061,7 +55064,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:51+00:00",
+            "checked_at": "2026-12-26T05:48:33+00:00",
             "http_status": 408,
             "final_url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12KH_A1/index_new.m3u8?omap=https",
             "result": "http_error",
@@ -55071,9 +55074,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:52+00:00",
-            "next_retry_at": "2026-12-26T05:04:52+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:33+00:00",
+            "next_retry_at": "2027-01-02T05:48:33+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -55163,7 +55166,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:53+00:00",
+            "checked_at": "2026-12-26T05:48:33+00:00",
             "http_status": 408,
             "final_url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12CH_FFLD_MILF_A1/index_new.m3u8?omap=https",
             "result": "http_error",
@@ -55173,9 +55176,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:55+00:00",
-            "next_retry_at": "2026-12-26T05:04:55+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:33+00:00",
+            "next_retry_at": "2027-01-02T05:48:33+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -55265,19 +55268,19 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:54+00:00",
-            "http_status": 408,
+            "checked_at": "2026-12-26T05:48:37+00:00",
+            "http_status": 400,
             "final_url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12HH_A1/index_new.m3u8?omap=https",
             "result": "http_error",
             "hls_status": "not_confirmed",
-            "detail": "http_408",
+            "detail": "http_400",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:55+00:00",
-            "next_retry_at": "2026-12-26T05:04:55+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:37+00:00",
+            "next_retry_at": "2027-01-02T05:48:37+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -55367,7 +55370,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:54+00:00",
+            "checked_at": "2026-12-26T05:48:37+00:00",
             "http_status": 408,
             "final_url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8?omap=https",
             "result": "http_error",
@@ -55377,9 +55380,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:55+00:00",
-            "next_retry_at": "2026-12-26T05:04:55+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:37+00:00",
+            "next_retry_at": "2027-01-02T05:48:37+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -55469,7 +55472,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:54+00:00",
+            "checked_at": "2026-12-26T05:48:38+00:00",
             "http_status": 408,
             "final_url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12JH_CENT_A1/index_new.m3u8?omap=https",
             "result": "http_error",
@@ -55479,9 +55482,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:57+00:00",
-            "next_retry_at": "2026-12-26T05:04:57+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:38+00:00",
+            "next_retry_at": "2027-01-02T05:48:38+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -55571,7 +55574,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:55+00:00",
+            "checked_at": "2026-12-26T05:48:39+00:00",
             "http_status": 408,
             "final_url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12WH_A1/index_new.m3u8?omap=https",
             "result": "http_error",
@@ -55581,9 +55584,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:04:59+00:00",
-            "next_retry_at": "2026-12-26T05:04:59+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:39+00:00",
+            "next_retry_at": "2027-01-02T05:48:39+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -55691,7 +55694,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:55+00:00",
+            "checked_at": "2026-12-26T05:48:39+00:00",
             "http_status": 503,
             "final_url": "https://newsmax-samsungus.amagi.tv/playlist.m3u8",
             "result": "server_error",
@@ -55701,9 +55704,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:01+00:00",
-            "next_retry_at": "2026-12-26T05:05:01+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:39+00:00",
+            "next_retry_at": "2027-01-02T05:48:39+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -56064,7 +56067,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:52:56+00:00",
+            "checked_at": "2026-12-26T05:48:39+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -56074,9 +56077,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:01+00:00",
-            "next_retry_at": "2026-12-26T05:05:01+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:39+00:00",
+            "next_retry_at": "2027-01-02T05:48:39+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -56452,7 +56455,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-25T14:52:58+00:00",
+            "checked_at": "2026-12-26T05:48:43+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -56462,9 +56465,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:01+00:00",
-            "next_retry_at": "2026-12-26T05:05:01+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:43+00:00",
+            "next_retry_at": "2027-01-02T05:48:43+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -58885,7 +58888,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-25T14:53:00+00:00",
+            "checked_at": "2026-12-26T05:48:44+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8",
             "result": "reachable_hls",
@@ -58895,9 +58898,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 6,
-            "last_attempt_at": "2026-12-19T05:05:02+00:00",
-            "next_retry_at": "2026-12-26T05:05:02+00:00",
+            "attempt_count": 7,
+            "last_attempt_at": "2026-12-26T05:48:44+00:00",
+            "next_retry_at": "2027-01-02T05:48:44+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -59298,7 +59301,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:53:00+00:00",
+            "checked_at": "2026-12-26T05:48:44+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -59308,9 +59311,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:02+00:00",
-            "next_retry_at": "2026-12-26T05:05:02+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:44+00:00",
+            "next_retry_at": "2027-01-02T05:48:44+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -60945,7 +60948,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:01+00:00",
+            "checked_at": "2026-12-26T05:48:44+00:00",
             "http_status": 400,
             "final_url": "https://cdn.jwplayer.com/v2/sites/fGLyccP5/media/FoWynVnP/ssai.m3u8?ad_config_id=0",
             "result": "http_error",
@@ -60955,9 +60958,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:02+00:00",
-            "next_retry_at": "2026-12-26T05:05:02+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:44+00:00",
+            "next_retry_at": "2027-01-02T05:48:44+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -63296,7 +63299,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:03+00:00",
+            "checked_at": "2026-12-26T05:48:44+00:00",
             "http_status": 503,
             "final_url": "https://rfdtv-jw.cdn.vustreams.com/live/7cba1a3b-318a-4097-8492-374478370b91/live.isml/7cba1a3b-318a-4097-8492-374478370b91.m3u8",
             "result": "server_error",
@@ -63306,9 +63309,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:02+00:00",
-            "next_retry_at": "2026-12-26T05:05:02+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:44+00:00",
+            "next_retry_at": "2027-01-02T05:48:44+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -65171,7 +65174,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:53:04+00:00",
+            "checked_at": "2026-12-26T05:48:44+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -65181,9 +65184,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:02+00:00",
-            "next_retry_at": "2026-12-26T05:05:02+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:44+00:00",
+            "next_retry_at": "2027-01-02T05:48:44+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -65200,7 +65203,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:53:04+00:00",
+            "checked_at": "2026-12-26T05:48:45+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -65210,9 +65213,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:04+00:00",
-            "next_retry_at": "2026-12-26T05:05:04+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:45+00:00",
+            "next_retry_at": "2027-01-02T05:48:45+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -65358,7 +65361,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:05+00:00",
+            "checked_at": "2026-12-26T05:48:45+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -65368,9 +65371,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:05+00:00",
-            "next_retry_at": "2026-12-26T05:05:05+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:45+00:00",
+            "next_retry_at": "2027-01-02T05:48:45+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -65856,7 +65859,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:53:05+00:00",
+            "checked_at": "2026-12-26T05:48:46+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -65866,9 +65869,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:05+00:00",
-            "next_retry_at": "2026-12-26T05:05:05+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:46+00:00",
+            "next_retry_at": "2027-01-02T05:48:46+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -65994,7 +65997,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:53:05+00:00",
+            "checked_at": "2026-12-26T05:48:47+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -66004,9 +66007,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:09+00:00",
-            "next_retry_at": "2026-12-26T05:05:09+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:47+00:00",
+            "next_retry_at": "2027-01-02T05:48:47+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -66920,7 +66923,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:53:07+00:00",
+            "checked_at": "2026-12-26T05:48:52+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -66930,9 +66933,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:10+00:00",
-            "next_retry_at": "2026-12-26T05:05:10+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:52+00:00",
+            "next_retry_at": "2027-01-02T05:48:52+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -67664,7 +67667,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:53:10+00:00",
+            "checked_at": "2026-12-26T05:48:52+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -67674,9 +67677,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:10+00:00",
-            "next_retry_at": "2026-12-26T05:05:10+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:52+00:00",
+            "next_retry_at": "2027-01-02T05:48:52+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -68907,7 +68910,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-25T14:53:13+00:00",
+            "checked_at": "2026-12-26T05:48:53+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_SYFY/index.m3u8",
             "result": "reachable_hls",
@@ -68917,9 +68920,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 6,
-            "last_attempt_at": "2026-12-19T05:05:12+00:00",
-            "next_retry_at": "2026-12-26T05:05:12+00:00",
+            "attempt_count": 7,
+            "last_attempt_at": "2026-12-26T05:48:53+00:00",
+            "next_retry_at": "2027-01-02T05:48:53+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -70486,7 +70489,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:53:14+00:00",
+            "checked_at": "2026-12-26T05:48:53+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -70496,9 +70499,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:12+00:00",
-            "next_retry_at": "2026-12-26T05:05:12+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:53+00:00",
+            "next_retry_at": "2027-01-02T05:48:53+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -70586,7 +70589,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:14+00:00",
+            "checked_at": "2026-12-26T05:48:54+00:00",
             "http_status": 504,
             "final_url": "https://d3f4oii5n0oeqi.cloudfront.net/11701/88814573/hls/master.m3u8?ads.xumo_channelId=88814573",
             "result": "server_error",
@@ -70596,9 +70599,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:14+00:00",
-            "next_retry_at": "2026-12-26T05:05:14+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:54+00:00",
+            "next_retry_at": "2027-01-02T05:48:54+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -70615,7 +70618,7 @@
           "authorization_status": "unknown",
           "availability_status": "http_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:14+00:00",
+            "checked_at": "2026-12-26T05:48:55+00:00",
             "http_status": 400,
             "final_url": "https://d1rqgw5gocwo9i.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-stitched/10a44c37-f976-4d2b-ab23-8637a7a094ca/3.m3u8",
             "result": "http_error",
@@ -70625,9 +70628,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:14+00:00",
-            "next_retry_at": "2026-12-26T05:05:14+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:55+00:00",
+            "next_retry_at": "2027-01-02T05:48:55+00:00",
             "last_result": "http_error",
             "previous_result": "http_error",
             "reason": "retry_window"
@@ -71147,7 +71150,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:14+00:00",
+            "checked_at": "2026-12-26T05:48:55+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -71157,9 +71160,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:14+00:00",
-            "next_retry_at": "2026-12-26T05:05:14+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:55+00:00",
+            "next_retry_at": "2027-01-02T05:48:55+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -71457,7 +71460,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:53:15+00:00",
+            "checked_at": "2026-12-26T05:48:55+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -71467,9 +71470,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:14+00:00",
-            "next_retry_at": "2026-12-26T05:05:14+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:55+00:00",
+            "next_retry_at": "2027-01-02T05:48:55+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -71616,7 +71619,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:15+00:00",
+            "checked_at": "2026-12-26T05:48:56+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -71626,9 +71629,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:18+00:00",
-            "next_retry_at": "2026-12-26T05:05:18+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:56+00:00",
+            "next_retry_at": "2027-01-02T05:48:56+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -72006,7 +72009,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:15+00:00",
+            "checked_at": "2026-12-26T05:48:56+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -72016,9 +72019,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:18+00:00",
-            "next_retry_at": "2026-12-26T05:05:18+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:56+00:00",
+            "next_retry_at": "2027-01-02T05:48:56+00:00",
             "last_result": "dns_error",
             "previous_result": "dns_error",
             "reason": "retry_window"
@@ -73791,7 +73794,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-25T14:53:18+00:00",
+            "checked_at": "2026-12-26T05:48:56+00:00",
             "http_status": 206,
             "final_url": "https://hls.tmtv.live/hls/stream.m3u8",
             "result": "reachable_hls",
@@ -73801,9 +73804,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:18+00:00",
-            "next_retry_at": "2026-12-26T05:05:18+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:56+00:00",
+            "next_retry_at": "2027-01-02T05:48:56+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -75962,7 +75965,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:21+00:00",
+            "checked_at": "2026-12-26T05:48:56+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -75972,9 +75975,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:18+00:00",
-            "next_retry_at": "2026-12-26T05:05:18+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:56+00:00",
+            "next_retry_at": "2027-01-02T05:48:56+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -76390,7 +76393,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:53:21+00:00",
+            "checked_at": "2026-12-26T05:48:57+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -76400,9 +76403,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:18+00:00",
-            "next_retry_at": "2026-12-26T05:05:18+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:48:57+00:00",
+            "next_retry_at": "2027-01-02T05:48:57+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -80399,7 +80402,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:53:24+00:00",
+            "checked_at": "2026-12-26T05:49:00+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -80409,9 +80412,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:18+00:00",
-            "next_retry_at": "2026-12-26T05:05:18+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:00+00:00",
+            "next_retry_at": "2027-01-02T05:49:00+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -80601,7 +80604,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:53:24+00:00",
+            "checked_at": "2026-12-26T05:49:00+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -80611,9 +80614,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:18+00:00",
-            "next_retry_at": "2026-12-26T05:05:18+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:00+00:00",
+            "next_retry_at": "2027-01-02T05:49:00+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -81225,7 +81228,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:53:25+00:00",
+            "checked_at": "2026-12-26T05:49:01+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -81235,9 +81238,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:20+00:00",
-            "next_retry_at": "2026-12-26T05:05:20+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:01+00:00",
+            "next_retry_at": "2027-01-02T05:49:01+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -81254,7 +81257,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:53:25+00:00",
+            "checked_at": "2026-12-26T05:49:03+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -81264,9 +81267,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:22+00:00",
-            "next_retry_at": "2026-12-26T05:05:22+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:03+00:00",
+            "next_retry_at": "2027-01-02T05:49:03+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -81376,7 +81379,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:53:27+00:00",
+            "checked_at": "2026-12-26T05:49:05+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -81386,9 +81389,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:26+00:00",
-            "next_retry_at": "2026-12-26T05:05:26+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:05+00:00",
+            "next_retry_at": "2027-01-02T05:49:05+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -81477,7 +81480,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:29+00:00",
+            "checked_at": "2026-12-26T05:49:08+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -81487,9 +81490,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:26+00:00",
-            "next_retry_at": "2026-12-26T05:05:26+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:08+00:00",
+            "next_retry_at": "2027-01-02T05:49:08+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -81700,7 +81703,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:53:29+00:00",
+            "checked_at": "2026-12-26T05:49:08+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -81710,9 +81713,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:26+00:00",
-            "next_retry_at": "2026-12-26T05:05:26+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:08+00:00",
+            "next_retry_at": "2027-01-02T05:49:08+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -81729,7 +81732,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-25T14:53:32+00:00",
+            "checked_at": "2026-12-26T05:49:08+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -81739,9 +81742,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:26+00:00",
-            "next_retry_at": "2026-12-26T05:05:26+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:08+00:00",
+            "next_retry_at": "2027-01-02T05:49:08+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -81948,7 +81951,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:32+00:00",
+            "checked_at": "2026-12-26T05:49:09+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -81958,9 +81961,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:28+00:00",
-            "next_retry_at": "2026-12-26T05:05:28+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:09+00:00",
+            "next_retry_at": "2027-01-02T05:49:09+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -89418,7 +89421,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-25T14:53:37+00:00",
+            "checked_at": "2026-12-26T05:49:09+00:00",
             "http_status": 206,
             "final_url": "http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8",
             "result": "reachable_hls",
@@ -89428,9 +89431,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 6,
-            "last_attempt_at": "2026-12-19T05:05:28+00:00",
-            "next_retry_at": "2026-12-26T05:05:28+00:00",
+            "attempt_count": 7,
+            "last_attempt_at": "2026-12-26T05:49:09+00:00",
+            "next_retry_at": "2027-01-02T05:49:09+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -93409,7 +93412,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:39+00:00",
+            "checked_at": "2026-12-26T05:49:09+00:00",
             "http_status": 502,
             "final_url": "https://d3vm2nhw5t7pkh.cloudfront.net/v1/cinedigm_entertainment_corp_barneyandfriends_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
             "result": "server_error",
@@ -93419,9 +93422,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:28+00:00",
-            "next_retry_at": "2026-12-26T05:05:28+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:09+00:00",
+            "next_retry_at": "2027-01-02T05:49:09+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -94083,7 +94086,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:40+00:00",
+            "checked_at": "2026-12-26T05:49:09+00:00",
             "http_status": 502,
             "final_url": "https://dmr1h4skdal9h.cloudfront.net/playlist.m3u8",
             "result": "server_error",
@@ -94093,9 +94096,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:28+00:00",
-            "next_retry_at": "2026-12-26T05:05:28+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:09+00:00",
+            "next_retry_at": "2027-01-02T05:49:09+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -95763,7 +95766,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:41+00:00",
+            "checked_at": "2026-12-26T05:49:10+00:00",
             "http_status": 502,
             "final_url": "https://d2mshoh3usf646.cloudfront.net/playlist.m3u8",
             "result": "server_error",
@@ -95773,9 +95776,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:29+00:00",
-            "next_retry_at": "2026-12-26T05:05:29+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:10+00:00",
+            "next_retry_at": "2027-01-02T05:49:10+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -98103,7 +98106,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:42+00:00",
+            "checked_at": "2026-12-26T05:49:10+00:00",
             "http_status": 502,
             "final_url": "https://d3537vnymvfque.cloudfront.net/playlist.m3u8",
             "result": "server_error",
@@ -98113,9 +98116,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:29+00:00",
-            "next_retry_at": "2026-12-26T05:05:29+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:10+00:00",
+            "next_retry_at": "2027-01-02T05:49:10+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -98605,7 +98608,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:42+00:00",
+            "checked_at": "2026-12-26T05:49:11+00:00",
             "http_status": 502,
             "final_url": "https://d274b7i6eihzn5.cloudfront.net/do.m3u8",
             "result": "server_error",
@@ -98615,9 +98618,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:30+00:00",
-            "next_retry_at": "2026-12-26T05:05:30+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:11+00:00",
+            "next_retry_at": "2027-01-02T05:49:11+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -100128,7 +100131,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:43+00:00",
+            "checked_at": "2026-12-26T05:49:11+00:00",
             "http_status": 502,
             "final_url": "https://d1x2mlky5ieruz.cloudfront.net/v1/fanduelgroup_fandueltv_01/samsungheadend_us/latest/main/hls/playlist.m3u8",
             "result": "server_error",
@@ -100138,9 +100141,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:30+00:00",
-            "next_retry_at": "2026-12-26T05:05:30+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:11+00:00",
+            "next_retry_at": "2027-01-02T05:49:11+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -104335,7 +104338,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:44+00:00",
+            "checked_at": "2026-12-26T05:49:11+00:00",
             "http_status": 502,
             "final_url": "https://d3tf2qfyke992n.cloudfront.net/v1/scripps_laffmore_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
             "result": "server_error",
@@ -104345,9 +104348,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:30+00:00",
-            "next_retry_at": "2026-12-26T05:05:30+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:11+00:00",
+            "next_retry_at": "2027-01-02T05:49:11+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -104435,7 +104438,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:45+00:00",
+            "checked_at": "2026-12-26T05:49:11+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -104445,9 +104448,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:30+00:00",
-            "next_retry_at": "2026-12-26T05:05:30+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:11+00:00",
+            "next_retry_at": "2027-01-02T05:49:11+00:00",
             "last_result": "dns_error",
             "previous_result": "dns_error",
             "reason": "retry_window"
@@ -104992,7 +104995,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:45+00:00",
+            "checked_at": "2026-12-26T05:49:11+00:00",
             "http_status": 502,
             "final_url": "https://d1kt53vrikzr5o.cloudfront.net/v1/lol_lolnetwork_5/samsungheadend_us/latest/main/hls/playlist.m3u8",
             "result": "server_error",
@@ -105002,9 +105005,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:30+00:00",
-            "next_retry_at": "2026-12-26T05:05:30+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:11+00:00",
+            "next_retry_at": "2027-01-02T05:49:11+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -108170,7 +108173,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:46+00:00",
+            "checked_at": "2026-12-26T05:49:12+00:00",
             "http_status": 500,
             "final_url": "https://wurlnosey.global.transmit.live/hls/678a8e220d785cafbf154147/v1/nosey_2/samsung_us/latest/main/hls/playlist.m3u8",
             "result": "server_error",
@@ -108180,9 +108183,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:31+00:00",
-            "next_retry_at": "2026-12-26T05:05:31+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:12+00:00",
+            "next_retry_at": "2027-01-02T05:49:12+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -111478,7 +111481,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:47+00:00",
+            "checked_at": "2026-12-26T05:49:12+00:00",
             "http_status": 502,
             "final_url": "https://dt1kh32hg3tft.cloudfront.net/v1/world_rugby_rugbypasstv_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
             "result": "server_error",
@@ -111488,9 +111491,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:31+00:00",
-            "next_retry_at": "2026-12-26T05:05:31+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:12+00:00",
+            "next_retry_at": "2027-01-02T05:49:12+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -112684,7 +112687,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:47+00:00",
+            "checked_at": "2026-12-26T05:49:12+00:00",
             "http_status": 502,
             "final_url": "https://d30n46zt9yce2k.cloudfront.net/playlist.m3u8",
             "result": "server_error",
@@ -112694,9 +112697,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:31+00:00",
-            "next_retry_at": "2026-12-26T05:05:31+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:12+00:00",
+            "next_retry_at": "2027-01-02T05:49:12+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -112764,7 +112767,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:48+00:00",
+            "checked_at": "2026-12-26T05:49:12+00:00",
             "http_status": 502,
             "final_url": "https://d2n3o8b1tdnc4w.cloudfront.net/playlist.m3u8",
             "result": "server_error",
@@ -112774,9 +112777,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:31+00:00",
-            "next_retry_at": "2026-12-26T05:05:31+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:12+00:00",
+            "next_retry_at": "2027-01-02T05:49:12+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -112938,7 +112941,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-25T14:53:48+00:00",
+            "checked_at": "2026-12-26T05:49:12+00:00",
             "http_status": 200,
             "final_url": "https://wurl120sports.global.transmit.live/hls/679a907dce42a042c23ace37/v1/stadium_gracenote/samsung_us/latest/main/hls/playlist.m3u8",
             "result": "reachable_hls",
@@ -112948,9 +112951,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:31+00:00",
-            "next_retry_at": "2026-12-26T05:05:31+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:12+00:00",
+            "next_retry_at": "2027-01-02T05:49:12+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -118510,7 +118513,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-25T14:53:49+00:00",
+            "checked_at": "2026-12-26T05:49:13+00:00",
             "http_status": 503,
             "final_url": "https://pb-idvkhrn30b0jf.akamaized.net/cw.m3u8",
             "result": "server_error",
@@ -118520,9 +118523,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 10,
-            "last_attempt_at": "2026-12-19T05:05:31+00:00",
-            "next_retry_at": "2026-12-26T05:05:31+00:00",
+            "attempt_count": 11,
+            "last_attempt_at": "2026-12-26T05:49:13+00:00",
+            "next_retry_at": "2027-01-02T05:49:13+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -120799,7 +120802,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-25T22:48:39+00:00",
+    "checked_at": "2026-12-26T05:44:59+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
