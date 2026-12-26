@@ -30,13 +30,12 @@
     },
     "validation_checked_at": "2026-12-26T14:13:12+00:00",
     "recovery": {
-      "checked": 2,
+      "checked": 1,
       "result_reachable_hls": 1,
-      "result_reachable_non_hls": 1,
-      "skipped_retry_window": 275,
-      "skipped_stable_hls": 178
+      "skipped_retry_window": 277,
+      "skipped_stable_hls": 177
     },
-    "recovery_checked_at": "2026-12-26T12:54:17+00:00",
+    "recovery_checked_at": "2026-12-26T21:43:30+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -25088,7 +25087,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-26T14:14:11+00:00",
+            "checked_at": "2026-12-26T21:43:30+00:00",
             "http_status": 206,
             "final_url": "https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8",
             "result": "reachable_hls",
@@ -25098,12 +25097,12 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-12-19T16:57:42+00:00",
-            "next_retry_at": "2026-12-26T16:57:42+00:00",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-26T21:43:30+00:00",
+            "next_retry_at": "2027-01-02T21:43:30+00:00",
             "last_result": "reachable_hls",
-            "previous_result": "timeout",
-            "reason": "retry_window"
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ],
@@ -31644,7 +31643,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-26T12:54:17+00:00",
+    "checked_at": "2026-12-26T21:43:30+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
