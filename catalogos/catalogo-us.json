@@ -30,14 +30,13 @@
     },
     "validation_checked_at": "2026-12-26T14:13:12+00:00",
     "recovery": {
-      "checked": 31,
-      "result_connection_error": 5,
-      "result_reachable_hls": 4,
-      "result_timeout": 22,
-      "skipped_retry_window": 387,
-      "skipped_stable_hls": 1091
+      "checked": 2,
+      "result_server_error": 1,
+      "result_timeout": 1,
+      "skipped_retry_window": 412,
+      "skipped_stable_hls": 1095
     },
-    "recovery_checked_at": "2026-12-27T05:36:23+00:00",
+    "recovery_checked_at": "2026-12-27T13:04:44+00:00",
     "classification": {
       "desenhos": 29,
       "documentarios": 34,
@@ -68468,7 +68467,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-27T05:36:50+00:00",
+            "checked_at": "2026-12-27T13:04:44+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -68478,9 +68477,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-12-27T05:36:50+00:00",
-            "next_retry_at": "2026-12-27T11:36:50+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-27T13:04:44+00:00",
+            "next_retry_at": "2026-12-28T13:04:44+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -89844,7 +89843,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-26T14:17:18+00:00",
+            "checked_at": "2026-12-27T13:04:44+00:00",
             "http_status": 521,
             "final_url": "https://live.zoomnews.info/live/Zoom_playlist.m3u8",
             "result": "server_error",
@@ -89853,11 +89852,11 @@
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "restricted_review",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-11-27T08:23:58+00:00",
-            "next_retry_at": "2026-12-27T08:23:58+00:00",
-            "last_result": "forbidden_or_geo_restricted",
+            "state": "retry_scheduled",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-27T13:04:44+00:00",
+            "next_retry_at": "2027-01-03T13:04:44+00:00",
+            "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
           }
@@ -120807,7 +120806,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-27T05:36:23+00:00",
+    "checked_at": "2026-12-27T13:04:44+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
