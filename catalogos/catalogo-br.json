@@ -30,12 +30,13 @@
     },
     "validation_checked_at": "2026-12-26T14:13:12+00:00",
     "recovery": {
-      "checked": 1,
-      "result_reachable_hls": 1,
-      "skipped_retry_window": 277,
-      "skipped_stable_hls": 177
+      "checked": 8,
+      "result_reachable_hls": 7,
+      "result_reachable_non_hls": 1,
+      "skipped_retry_window": 276,
+      "skipped_stable_hls": 171
     },
-    "recovery_checked_at": "2026-12-26T21:43:30+00:00",
+    "recovery_checked_at": "2026-12-27T05:36:23+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -9891,7 +9892,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-26T14:13:37+00:00",
+            "checked_at": "2026-12-27T05:36:23+00:00",
             "http_status": 206,
             "final_url": "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8",
             "result": "reachable_hls",
@@ -9901,9 +9902,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-12-20T04:52:25+00:00",
-            "next_retry_at": "2026-12-27T04:52:25+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-27T05:36:23+00:00",
+            "next_retry_at": "2027-01-03T05:36:23+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -12021,7 +12022,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-26T14:13:40+00:00",
+            "checked_at": "2026-12-27T05:36:23+00:00",
             "http_status": 206,
             "final_url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8",
             "result": "reachable_hls",
@@ -12031,9 +12032,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-12-20T04:52:25+00:00",
-            "next_retry_at": "2026-12-27T04:52:25+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-27T05:36:23+00:00",
+            "next_retry_at": "2027-01-03T05:36:23+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -13977,7 +13978,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2026-12-26T14:13:43+00:00",
+            "checked_at": "2026-12-27T05:36:23+00:00",
             "http_status": 200,
             "final_url": "http://200.77.176.130:8000/udp/224.0.0.4:49152",
             "result": "reachable_non_hls",
@@ -13987,9 +13988,9 @@
           },
           "recovery": {
             "state": "non_hls_review",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-12-20T04:52:25+00:00",
-            "next_retry_at": "2026-12-27T04:52:25+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-27T05:36:23+00:00",
+            "next_retry_at": "2027-01-03T05:36:23+00:00",
             "last_result": "reachable_non_hls",
             "previous_result": "reachable_non_hls",
             "reason": "retry_window"
@@ -16313,7 +16314,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-26T14:13:46+00:00",
+            "checked_at": "2026-12-27T05:36:23+00:00",
             "http_status": 206,
             "final_url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8",
             "result": "reachable_hls",
@@ -16323,9 +16324,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-12-20T04:52:25+00:00",
-            "next_retry_at": "2026-12-27T04:52:25+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-12-27T05:36:23+00:00",
+            "next_retry_at": "2027-01-03T05:36:23+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -17163,7 +17164,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-26T14:13:48+00:00",
+            "checked_at": "2026-12-27T05:36:23+00:00",
             "http_status": 206,
             "final_url": "https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8",
             "result": "reachable_hls",
@@ -17173,9 +17174,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-12-20T04:52:25+00:00",
-            "next_retry_at": "2026-12-27T04:52:25+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-27T05:36:23+00:00",
+            "next_retry_at": "2027-01-03T05:36:23+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -20912,7 +20913,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-26T14:13:54+00:00",
+            "checked_at": "2026-12-27T05:36:23+00:00",
             "http_status": 206,
             "final_url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
             "result": "reachable_hls",
@@ -20921,13 +20922,13 @@
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
-            "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-12-20T04:52:25+00:00",
-            "next_retry_at": "2026-12-27T04:52:25+00:00",
-            "last_result": "timeout",
-            "previous_result": "timeout",
-            "reason": "retry_window"
+            "state": "stable_hls",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-27T05:36:23+00:00",
+            "next_retry_at": "2027-01-03T05:36:23+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ],
@@ -29607,7 +29608,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-26T14:14:17+00:00",
+            "checked_at": "2026-12-27T05:36:23+00:00",
             "http_status": 206,
             "final_url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
             "result": "reachable_hls",
@@ -29617,9 +29618,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-12-20T04:52:25+00:00",
-            "next_retry_at": "2026-12-27T04:52:25+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-27T05:36:23+00:00",
+            "next_retry_at": "2027-01-03T05:36:23+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -29737,7 +29738,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-26T14:14:17+00:00",
+            "checked_at": "2026-12-27T05:36:23+00:00",
             "http_status": 206,
             "final_url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
             "result": "reachable_hls",
@@ -29747,9 +29748,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-12-20T04:52:26+00:00",
-            "next_retry_at": "2026-12-27T04:52:26+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-27T05:36:23+00:00",
+            "next_retry_at": "2027-01-03T05:36:23+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -31643,7 +31644,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-26T21:43:30+00:00",
+    "checked_at": "2026-12-27T05:36:23+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,

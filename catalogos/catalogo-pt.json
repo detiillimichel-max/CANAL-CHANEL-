@@ -28,10 +28,10 @@
     "recovery": {
       "checked": 1,
       "result_reachable_hls": 1,
-      "skipped_retry_window": 28,
-      "skipped_stable_hls": 33
+      "skipped_retry_window": 27,
+      "skipped_stable_hls": 34
     },
-    "recovery_checked_at": "2026-12-26T12:54:17+00:00",
+    "recovery_checked_at": "2026-12-27T05:36:23+00:00",
     "classification": {
       "documentarios": 1,
       "educacao_cultura": 1,
@@ -2490,7 +2490,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-26T14:14:38+00:00",
+            "checked_at": "2026-12-27T05:36:24+00:00",
             "http_status": 206,
             "final_url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -2500,9 +2500,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-12-20T04:52:34+00:00",
-            "next_retry_at": "2026-12-27T04:52:34+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2026-12-27T05:36:24+00:00",
+            "next_retry_at": "2027-01-03T05:36:24+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -5880,7 +5880,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-26T12:54:17+00:00",
+    "checked_at": "2026-12-27T05:36:23+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
