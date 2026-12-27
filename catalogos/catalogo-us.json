@@ -30,13 +30,12 @@
     },
     "validation_checked_at": "2026-12-27T14:37:05+00:00",
     "recovery": {
-      "checked": 2,
-      "result_server_error": 1,
-      "result_timeout": 1,
-      "skipped_retry_window": 412,
-      "skipped_stable_hls": 1095
+      "checked": 3,
+      "result_server_error": 3,
+      "skipped_retry_window": 415,
+      "skipped_stable_hls": 1091
     },
-    "recovery_checked_at": "2026-12-27T13:04:44+00:00",
+    "recovery_checked_at": "2026-12-27T14:42:16+00:00",
     "classification": {
       "desenhos": 29,
       "documentarios": 34,
@@ -17879,7 +17878,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-27T14:40:06+00:00",
+            "checked_at": "2026-12-27T14:42:16+00:00",
             "http_status": 502,
             "final_url": "https://freem3u.xyz/api/live/play.m3u8?vid=99",
             "result": "server_error",
@@ -17889,9 +17888,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-12-24T13:44:01+00:00",
-            "next_retry_at": "2026-12-27T13:44:01+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-12-27T14:42:16+00:00",
+            "next_retry_at": "2027-01-03T14:42:16+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -18245,7 +18244,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-27T14:40:07+00:00",
+            "checked_at": "2026-12-27T14:42:16+00:00",
             "http_status": 502,
             "final_url": "https://freem3u.xyz/api/live/play.m3u8?vid=9856",
             "result": "server_error",
@@ -18255,9 +18254,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-12-24T13:44:01+00:00",
-            "next_retry_at": "2026-12-27T13:44:01+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-12-27T14:42:16+00:00",
+            "next_retry_at": "2027-01-03T14:42:16+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -27754,7 +27753,7 @@
           "authorization_status": "unknown",
           "availability_status": "server_error",
           "validation": {
-            "checked_at": "2026-12-27T14:40:49+00:00",
+            "checked_at": "2026-12-27T14:42:16+00:00",
             "http_status": 502,
             "final_url": "https://freem3u.xyz/api/live/play.m3u8?vid=216",
             "result": "server_error",
@@ -27764,9 +27763,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-12-24T13:44:01+00:00",
-            "next_retry_at": "2026-12-27T13:44:01+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-12-27T14:42:16+00:00",
+            "next_retry_at": "2027-01-03T14:42:16+00:00",
             "last_result": "server_error",
             "previous_result": "server_error",
             "reason": "retry_window"
@@ -57040,7 +57039,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-27T13:04:44+00:00",
+    "checked_at": "2026-12-27T14:42:16+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
