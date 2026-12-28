@@ -78,7 +78,7 @@
         "esportes": 87,
         "filmes": 107,
         "geral": 150,
-        "jornalismo": 81,
+        "jornalismo": 80,
         "lifestyle": 71,
         "musica": 62,
         "negocios": 11,
@@ -87,7 +87,7 @@
         "regionais": 1,
         "religiao": 6
       },
-      "enriched_at": "2026-12-28T17:57:59+00:00"
+      "enriched_at": "2026-12-28T20:10:23+00:00"
     }
   },
   "channels": [
@@ -53390,8 +53390,7 @@
       },
       "playlist_name": "NBC 5 Chicago Live News",
       "categories": [
-        "geral",
-        "jornalismo"
+        "geral"
       ],
       "logo_metadata": {
         "source": "iptv-org/api/logos.json",
@@ -53402,8 +53401,7 @@
         "in_use": true
       },
       "category_labels": [
-        "Geral",
-        "Jornalismo"
+        "Geral"
       ],
       "playback_summary": {
         "status": "hls_confirmed",
@@ -53414,7 +53412,6 @@
         "normalized_name": "nbc",
         "terms": [
           "geral",
-          "jornalismo",
           "nbc",
           "nbcuswmaqtv"
         ]
@@ -53426,12 +53423,10 @@
         "country": "us",
         "country_name": "Estados Unidos",
         "categories": [
-          "geral",
-          "jornalismo"
+          "geral"
         ],
         "category_labels": [
-          "Geral",
-          "Jornalismo"
+          "Geral"
         ],
         "playback_status": "hls_confirmed",
         "hls_confirmed": true,
@@ -120855,7 +120850,7 @@
   "enrichment": {
     "source": "https://github.com/iptv-org/api",
     "source_license": "Unlicense",
-    "checked_at": "2026-12-28T17:57:59+00:00",
+    "checked_at": "2026-12-28T20:10:23+00:00",
     "logo_policy": "official_in_use_https_preferred; existing_playlist_logo_fallback",
     "stream_urls_modified": false
   }
