@@ -30,12 +30,13 @@
     },
     "validation_checked_at": "2026-12-28T17:52:43+00:00",
     "recovery": {
-      "checked": 1,
-      "result_dns_error": 1,
-      "skipped_retry_window": 278,
-      "skipped_stable_hls": 176
+      "checked": 3,
+      "result_connection_error": 2,
+      "result_reachable_hls": 1,
+      "skipped_retry_window": 270,
+      "skipped_stable_hls": 182
     },
-    "recovery_checked_at": "2026-12-28T06:13:10+00:00",
+    "recovery_checked_at": "2026-12-28T17:57:34+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -7850,7 +7851,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-28T17:53:15+00:00",
+            "checked_at": "2026-12-28T17:57:34+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -7860,9 +7861,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-12-21T15:00:11+00:00",
-            "next_retry_at": "2026-12-28T15:00:11+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-28T17:57:34+00:00",
+            "next_retry_at": "2027-01-04T17:57:34+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -8412,7 +8413,7 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-28T17:53:18+00:00",
+            "checked_at": "2026-12-28T17:57:34+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
@@ -8422,9 +8423,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 7,
-            "last_attempt_at": "2026-12-21T15:00:11+00:00",
-            "next_retry_at": "2026-12-28T15:00:11+00:00",
+            "attempt_count": 8,
+            "last_attempt_at": "2026-12-28T17:57:34+00:00",
+            "next_retry_at": "2027-01-04T17:57:34+00:00",
             "last_result": "connection_error",
             "previous_result": "connection_error",
             "reason": "retry_window"
@@ -14019,7 +14020,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-28T17:53:45+00:00",
+            "checked_at": "2026-12-28T17:57:34+00:00",
             "http_status": 206,
             "final_url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8",
             "result": "reachable_hls",
@@ -14029,9 +14030,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-12-21T15:00:11+00:00",
-            "next_retry_at": "2026-12-28T15:00:11+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-28T17:57:34+00:00",
+            "next_retry_at": "2027-01-04T17:57:34+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -16630,7 +16631,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-28T06:13:10+00:00",
+    "checked_at": "2026-12-28T17:57:34+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,

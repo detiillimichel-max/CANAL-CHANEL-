@@ -27,12 +27,12 @@
     },
     "validation_checked_at": "2026-12-28T17:52:43+00:00",
     "recovery": {
-      "checked": 1,
-      "result_not_found": 1,
-      "skipped_retry_window": 29,
+      "checked": 2,
+      "result_reachable_hls": 2,
+      "skipped_retry_window": 28,
       "skipped_stable_hls": 32
     },
-    "recovery_checked_at": "2026-12-27T22:10:06+00:00",
+    "recovery_checked_at": "2026-12-28T17:57:34+00:00",
     "classification": {
       "documentarios": 1,
       "educacao_cultura": 1,
@@ -1054,7 +1054,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-28T17:54:12+00:00",
+            "checked_at": "2026-12-28T17:57:35+00:00",
             "http_status": 206,
             "final_url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -1064,9 +1064,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-12-21T15:00:12+00:00",
-            "next_retry_at": "2026-12-28T15:00:12+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-28T17:57:35+00:00",
+            "next_retry_at": "2027-01-04T17:57:35+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -1102,7 +1102,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-28T17:54:12+00:00",
+            "checked_at": "2026-12-28T17:57:35+00:00",
             "http_status": 206,
             "final_url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpacores.smil/playlist.m3u8",
             "result": "reachable_hls",
@@ -1112,9 +1112,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-12-21T15:00:12+00:00",
-            "next_retry_at": "2026-12-28T15:00:12+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-28T17:57:35+00:00",
+            "next_retry_at": "2027-01-04T17:57:35+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -2682,7 +2682,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-27T22:10:06+00:00",
+    "checked_at": "2026-12-28T17:57:34+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
