@@ -23,22 +23,21 @@
       "forbidden_or_geo_restricted": 106,
       "http_error": 20,
       "not_found": 84,
-      "reachable_hls": 1098,
+      "reachable_hls": 1100,
       "reachable_non_hls": 30,
       "server_error": 30,
-      "timeout": 78
+      "timeout": 76
     },
     "validation_checked_at": "2026-12-29T15:49:07+00:00",
     "recovery": {
-      "checked": 45,
+      "checked": 4,
       "result_connection_error": 1,
-      "result_not_found": 6,
-      "result_reachable_hls": 37,
+      "result_reachable_hls": 2,
       "result_timeout": 1,
-      "skipped_retry_window": 403,
-      "skipped_stable_hls": 1061
+      "skipped_retry_window": 407,
+      "skipped_stable_hls": 1098
     },
-    "recovery_checked_at": "2026-12-29T15:53:39+00:00",
+    "recovery_checked_at": "2026-12-29T19:53:51+00:00",
     "classification": {
       "desenhos": 29,
       "documentarios": 34,
@@ -616,13 +615,22 @@
           "authorization_status": "unknown",
           "availability_status": "connection_error",
           "validation": {
-            "checked_at": "2026-12-29T15:50:54+00:00",
+            "checked_at": "2026-12-29T19:53:51+00:00",
             "http_status": null,
             "final_url": null,
             "result": "connection_error",
             "hls_status": "not_confirmed",
             "detail": "[Errno 111] Connection refused",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-29T19:53:51+00:00",
+            "next_retry_at": "2026-12-29T20:53:51+00:00",
+            "last_result": "connection_error",
+            "previous_result": "connection_error",
+            "reason": "retry_window"
           }
         },
         {
@@ -9493,13 +9501,22 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-29T15:51:07+00:00",
+            "checked_at": "2026-12-29T19:53:51+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
             "hls_status": "not_confirmed",
             "detail": "connection_timeout",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "retry_scheduled",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-29T19:53:51+00:00",
+            "next_retry_at": "2026-12-29T20:53:51+00:00",
+            "last_result": "timeout",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -38659,15 +38676,24 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-29T15:51:49+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
-            "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "checked_at": "2026-12-29T19:53:51+00:00",
+            "http_status": 206,
+            "final_url": "http://15.204.246.24:8080/HistoryHD/index.m3u8",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-29T19:53:51+00:00",
+            "next_retry_at": "2027-01-05T19:53:51+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         },
         {
@@ -66947,15 +66973,24 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-29T15:52:33+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
-            "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "checked_at": "2026-12-29T19:53:51+00:00",
+            "http_status": 206,
+            "final_url": "http://15.204.246.24:8080/SonyMoviesHD/index.m3u8",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-29T19:53:51+00:00",
+            "next_retry_at": "2027-01-05T19:53:51+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         },
         {
@@ -120772,7 +120807,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-29T15:53:39+00:00",
+    "checked_at": "2026-12-29T19:53:51+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
