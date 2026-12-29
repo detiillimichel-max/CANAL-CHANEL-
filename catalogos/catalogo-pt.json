@@ -20,8 +20,8 @@
     "validation": {
       "forbidden_or_geo_restricted": 3,
       "not_found": 5,
-      "reachable_hls": 29,
-      "reachable_non_hls": 6,
+      "reachable_hls": 30,
+      "reachable_non_hls": 5,
       "server_error": 1,
       "timeout": 18
     },
@@ -29,10 +29,10 @@
     "recovery": {
       "checked": 2,
       "result_reachable_hls": 2,
-      "skipped_retry_window": 28,
-      "skipped_stable_hls": 32
+      "skipped_retry_window": 32,
+      "skipped_stable_hls": 28
     },
-    "recovery_checked_at": "2026-12-28T17:57:34+00:00",
+    "recovery_checked_at": "2026-12-29T15:53:39+00:00",
     "classification": {
       "documentarios": 1,
       "educacao_cultura": 1,
@@ -197,7 +197,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-29T15:50:29+00:00",
+            "checked_at": "2026-12-29T15:53:40+00:00",
             "http_status": 206,
             "final_url": "https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8",
             "result": "reachable_hls",
@@ -207,9 +207,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 6,
-            "last_attempt_at": "2026-12-22T13:53:37+00:00",
-            "next_retry_at": "2026-12-29T13:53:37+00:00",
+            "attempt_count": 7,
+            "last_attempt_at": "2026-12-29T15:53:40+00:00",
+            "next_retry_at": "2027-01-05T15:53:40+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -2788,24 +2788,24 @@
           "source_file": "streams/pt.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "reachable_non_hls",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-29T15:50:31+00:00",
+            "checked_at": "2026-12-29T15:53:40+00:00",
             "http_status": 206,
             "final_url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpi.smil/playlist.m3u8",
-            "result": "reachable_non_hls",
-            "hls_status": "not_confirmed",
-            "detail": "http_ok_not_hls",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 8,
-            "last_attempt_at": "2026-12-22T13:53:37+00:00",
-            "next_retry_at": "2026-12-29T13:53:37+00:00",
+            "attempt_count": 9,
+            "last_attempt_at": "2026-12-29T15:53:40+00:00",
+            "next_retry_at": "2027-01-05T15:53:40+00:00",
             "last_result": "reachable_hls",
-            "previous_result": "reachable_hls",
-            "reason": "scheduled_health_check"
+            "previous_result": "reachable_non_hls",
+            "reason": "retry_window"
           }
         }
       ],
@@ -5881,7 +5881,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-28T17:57:34+00:00",
+    "checked_at": "2026-12-29T15:53:39+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
