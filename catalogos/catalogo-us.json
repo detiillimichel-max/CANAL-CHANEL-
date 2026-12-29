@@ -23,19 +23,20 @@
       "forbidden_or_geo_restricted": 106,
       "http_error": 20,
       "not_found": 82,
-      "reachable_hls": 1093,
-      "reachable_non_hls": 39,
+      "reachable_hls": 1094,
+      "reachable_non_hls": 38,
       "server_error": 29,
       "timeout": 78
     },
     "validation_checked_at": "2026-12-28T17:52:43+00:00",
     "recovery": {
-      "checked": 1,
+      "checked": 6,
+      "result_reachable_hls": 5,
       "result_timeout": 1,
-      "skipped_retry_window": 415,
-      "skipped_stable_hls": 1093
+      "skipped_retry_window": 414,
+      "skipped_stable_hls": 1089
     },
-    "recovery_checked_at": "2026-12-28T22:22:10+00:00",
+    "recovery_checked_at": "2026-12-29T06:58:42+00:00",
     "classification": {
       "desenhos": 29,
       "documentarios": 33,
@@ -14496,7 +14497,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-28T17:54:56+00:00",
+            "checked_at": "2026-12-29T06:58:43+00:00",
             "http_status": 206,
             "final_url": "https://cantv.streamguys1.com/cantv/cantv19hls/playlist.m3u8",
             "result": "reachable_hls",
@@ -14506,12 +14507,12 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-12-22T00:28:09+00:00",
-            "next_retry_at": "2026-12-29T00:28:09+00:00",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-29T06:58:43+00:00",
+            "next_retry_at": "2027-01-05T06:58:43+00:00",
             "last_result": "reachable_hls",
-            "previous_result": "dns_error",
-            "reason": "retry_window"
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ],
@@ -14596,7 +14597,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-28T17:54:56+00:00",
+            "checked_at": "2026-12-29T06:58:43+00:00",
             "http_status": 206,
             "final_url": "https://cantv.streamguys1.com/cantv/cantv21hls/playlist.m3u8",
             "result": "reachable_hls",
@@ -14606,12 +14607,12 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-12-22T00:28:09+00:00",
-            "next_retry_at": "2026-12-29T00:28:09+00:00",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-29T06:58:43+00:00",
+            "next_retry_at": "2027-01-05T06:58:43+00:00",
             "last_result": "reachable_hls",
-            "previous_result": "dns_error",
-            "reason": "retry_window"
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ],
@@ -14696,7 +14697,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-28T17:54:56+00:00",
+            "checked_at": "2026-12-29T06:58:43+00:00",
             "http_status": 206,
             "final_url": "https://cantv.streamguys1.com/cantv/cantv27hls/playlist.m3u8",
             "result": "reachable_hls",
@@ -14706,12 +14707,12 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-12-22T00:28:09+00:00",
-            "next_retry_at": "2026-12-29T00:28:09+00:00",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-29T06:58:43+00:00",
+            "next_retry_at": "2027-01-05T06:58:43+00:00",
             "last_result": "reachable_hls",
-            "previous_result": "dns_error",
-            "reason": "retry_window"
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ],
@@ -14796,7 +14797,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-28T17:54:56+00:00",
+            "checked_at": "2026-12-29T06:58:43+00:00",
             "http_status": 206,
             "final_url": "https://cantv.streamguys1.com/cantv/cantv36hls/playlist.m3u8",
             "result": "reachable_hls",
@@ -14806,12 +14807,12 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-12-22T00:28:09+00:00",
-            "next_retry_at": "2026-12-29T00:28:09+00:00",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-29T06:58:43+00:00",
+            "next_retry_at": "2027-01-05T06:58:43+00:00",
             "last_result": "reachable_hls",
-            "previous_result": "dns_error",
-            "reason": "retry_window"
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ],
@@ -19326,23 +19327,23 @@
           "source_file": "streams/us.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "reachable_non_hls",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-28T17:55:02+00:00",
+            "checked_at": "2026-12-29T06:58:43+00:00",
             "http_status": 206,
             "final_url": "https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8",
-            "result": "reachable_non_hls",
-            "hls_status": "not_confirmed",
-            "detail": "http_ok_not_hls",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-12-22T00:28:09+00:00",
-            "next_retry_at": "2026-12-29T00:28:09+00:00",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-29T06:58:43+00:00",
+            "next_retry_at": "2027-01-05T06:58:43+00:00",
             "last_result": "reachable_hls",
-            "previous_result": "timeout",
+            "previous_result": "reachable_non_hls",
             "reason": "retry_window"
           }
         }
@@ -34851,7 +34852,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-28T22:22:10+00:00",
+            "checked_at": "2026-12-29T06:58:43+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -34861,9 +34862,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-12-28T22:22:10+00:00",
-            "next_retry_at": "2026-12-28T23:22:10+00:00",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-29T06:58:43+00:00",
+            "next_retry_at": "2026-12-29T12:58:43+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -120838,7 +120839,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-28T22:22:10+00:00",
+    "checked_at": "2026-12-29T06:58:42+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,

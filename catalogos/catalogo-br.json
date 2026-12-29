@@ -30,12 +30,12 @@
     },
     "validation_checked_at": "2026-12-28T17:52:43+00:00",
     "recovery": {
-      "checked": 1,
-      "result_reachable_non_hls": 1,
-      "skipped_retry_window": 271,
-      "skipped_stable_hls": 183
+      "checked": 2,
+      "result_reachable_hls": 2,
+      "skipped_retry_window": 272,
+      "skipped_stable_hls": 181
     },
-    "recovery_checked_at": "2026-12-28T22:22:10+00:00",
+    "recovery_checked_at": "2026-12-29T06:58:42+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -1090,7 +1090,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-28T17:52:45+00:00",
+            "checked_at": "2026-12-29T06:58:42+00:00",
             "http_status": 206,
             "final_url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8",
             "result": "reachable_hls",
@@ -1100,12 +1100,12 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-12-22T00:28:08+00:00",
-            "next_retry_at": "2026-12-29T00:28:08+00:00",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-29T06:58:42+00:00",
+            "next_retry_at": "2027-01-05T06:58:42+00:00",
             "last_result": "reachable_hls",
-            "previous_result": "timeout",
-            "reason": "retry_window"
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ],
@@ -18053,7 +18053,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-28T17:53:23+00:00",
+            "checked_at": "2026-12-29T06:58:42+00:00",
             "http_status": 206,
             "final_url": "https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8",
             "result": "reachable_hls",
@@ -18063,12 +18063,12 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 1,
-            "last_attempt_at": "2026-12-22T00:28:08+00:00",
-            "next_retry_at": "2026-12-29T00:28:08+00:00",
+            "attempt_count": 2,
+            "last_attempt_at": "2026-12-29T06:58:42+00:00",
+            "next_retry_at": "2027-01-05T06:58:42+00:00",
             "last_result": "reachable_hls",
-            "previous_result": "timeout",
-            "reason": "retry_window"
+            "previous_result": "reachable_hls",
+            "reason": "scheduled_health_check"
           }
         }
       ],
@@ -31654,7 +31654,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-28T22:22:10+00:00",
+    "checked_at": "2026-12-29T06:58:42+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
