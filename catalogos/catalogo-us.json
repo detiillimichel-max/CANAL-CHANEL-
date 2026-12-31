@@ -30,17 +30,13 @@
     },
     "validation_checked_at": "2026-12-30T15:14:39+00:00",
     "recovery": {
-      "checked": 30,
-      "result_connection_error": 13,
-      "result_dns_error": 4,
-      "result_not_found": 1,
-      "result_reachable_hls": 9,
-      "result_server_error": 1,
-      "result_timeout": 2,
-      "skipped_retry_window": 439,
-      "skipped_stable_hls": 1040
+      "checked": 7,
+      "result_dns_error": 3,
+      "result_timeout": 4,
+      "skipped_retry_window": 453,
+      "skipped_stable_hls": 1049
     },
-    "recovery_checked_at": "2026-12-31T06:08:42+00:00",
+    "recovery_checked_at": "2026-12-31T14:30:27+00:00",
     "classification": {
       "desenhos": 29,
       "documentarios": 34,
@@ -7049,7 +7045,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-12-31T06:08:50+00:00",
+            "checked_at": "2026-12-31T14:30:27+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -7059,9 +7055,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-12-31T06:08:50+00:00",
-            "next_retry_at": "2026-12-31T12:08:50+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-31T14:30:27+00:00",
+            "next_retry_at": "2027-01-01T14:30:27+00:00",
             "last_result": "dns_error",
             "previous_result": "dns_error",
             "reason": "retry_window"
@@ -7149,7 +7145,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-12-31T06:08:50+00:00",
+            "checked_at": "2026-12-31T14:30:27+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -7159,9 +7155,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-12-31T06:08:50+00:00",
-            "next_retry_at": "2026-12-31T12:08:50+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-31T14:30:27+00:00",
+            "next_retry_at": "2027-01-01T14:30:27+00:00",
             "last_result": "dns_error",
             "previous_result": "dns_error",
             "reason": "retry_window"
@@ -7255,7 +7251,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2026-12-31T06:08:50+00:00",
+            "checked_at": "2026-12-31T14:30:27+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -7265,9 +7261,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 2,
-            "last_attempt_at": "2026-12-31T06:08:50+00:00",
-            "next_retry_at": "2026-12-31T12:08:50+00:00",
+            "attempt_count": 3,
+            "last_attempt_at": "2026-12-31T14:30:27+00:00",
+            "next_retry_at": "2027-01-01T14:30:27+00:00",
             "last_result": "dns_error",
             "previous_result": "dns_error",
             "reason": "retry_window"
@@ -9531,7 +9527,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-30T15:16:47+00:00",
+            "checked_at": "2026-12-31T14:30:27+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -9541,9 +9537,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-12-30T14:20:52+00:00",
-            "next_retry_at": "2026-12-31T14:20:52+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2026-12-31T14:30:27+00:00",
+            "next_retry_at": "2027-01-03T14:30:27+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -49797,7 +49793,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-30T15:17:41+00:00",
+            "checked_at": "2026-12-31T14:30:27+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -49807,9 +49803,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-12-28T06:13:10+00:00",
-            "next_retry_at": "2026-12-31T06:13:10+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-12-31T14:30:27+00:00",
+            "next_retry_at": "2027-01-07T14:30:27+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -49929,7 +49925,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-30T15:17:41+00:00",
+            "checked_at": "2026-12-31T14:30:27+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -49939,9 +49935,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-12-28T06:13:10+00:00",
-            "next_retry_at": "2026-12-31T06:13:10+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-12-31T14:30:27+00:00",
+            "next_retry_at": "2027-01-07T14:30:27+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -50032,7 +50028,7 @@
           "authorization_status": "unknown",
           "availability_status": "timeout",
           "validation": {
-            "checked_at": "2026-12-30T15:17:41+00:00",
+            "checked_at": "2026-12-31T14:30:27+00:00",
             "http_status": null,
             "final_url": null,
             "result": "timeout",
@@ -50042,9 +50038,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 4,
-            "last_attempt_at": "2026-12-28T06:13:10+00:00",
-            "next_retry_at": "2026-12-31T06:13:10+00:00",
+            "attempt_count": 5,
+            "last_attempt_at": "2026-12-31T14:30:27+00:00",
+            "next_retry_at": "2027-01-07T14:30:27+00:00",
             "last_result": "timeout",
             "previous_result": "timeout",
             "reason": "retry_window"
@@ -120846,7 +120842,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-31T06:08:42+00:00",
+    "checked_at": "2026-12-31T14:30:27+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
