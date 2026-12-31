@@ -23,19 +23,19 @@
       "forbidden_or_geo_restricted": 42,
       "http_error": 70,
       "not_found": 26,
-      "reachable_hls": 177,
+      "reachable_hls": 178,
       "reachable_non_hls": 9,
       "server_error": 4,
-      "timeout": 59
+      "timeout": 58
     },
     "validation_checked_at": "2026-12-31T15:19:35+00:00",
     "recovery": {
       "checked": 1,
-      "result_reachable_non_hls": 1,
+      "result_reachable_hls": 1,
       "skipped_retry_window": 277,
       "skipped_stable_hls": 177
     },
-    "recovery_checked_at": "2026-12-31T14:30:27+00:00",
+    "recovery_checked_at": "2026-12-31T23:30:06+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -6160,15 +6160,24 @@
           "source_file": "streams/br.m3u",
           "source_type": "community_playlist",
           "authorization_status": "unknown",
-          "availability_status": "timeout",
+          "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2026-12-31T15:19:50+00:00",
-            "http_status": null,
-            "final_url": null,
-            "result": "timeout",
-            "hls_status": "not_confirmed",
-            "detail": "connection_timeout",
+            "checked_at": "2026-12-31T23:30:06+00:00",
+            "http_status": 206,
+            "final_url": "https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8",
+            "result": "reachable_hls",
+            "hls_status": "accessible",
+            "detail": "hls_accessible",
             "check_method": "GET_range_0_4095"
+          },
+          "recovery": {
+            "state": "stable_hls",
+            "attempt_count": 1,
+            "last_attempt_at": "2026-12-31T23:30:06+00:00",
+            "next_retry_at": "2027-01-07T23:30:06+00:00",
+            "last_result": "reachable_hls",
+            "previous_result": "timeout",
+            "reason": "retry_window"
           }
         }
       ],
@@ -31663,7 +31672,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2026-12-31T14:30:27+00:00",
+    "checked_at": "2026-12-31T23:30:06+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
