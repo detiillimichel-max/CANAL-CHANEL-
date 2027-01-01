@@ -30,17 +30,13 @@
     },
     "validation_checked_at": "2027-01-01T15:51:51+00:00",
     "recovery": {
-      "checked": 27,
-      "result_connection_error": 6,
-      "result_forbidden_or_geo_restricted": 1,
-      "result_not_found": 5,
-      "result_reachable_hls": 10,
-      "result_server_error": 3,
-      "result_timeout": 2,
-      "skipped_retry_window": 397,
-      "skipped_stable_hls": 1085
+      "checked": 4,
+      "result_dns_error": 3,
+      "result_reachable_hls": 1,
+      "skipped_retry_window": 405,
+      "skipped_stable_hls": 1100
     },
-    "recovery_checked_at": "2027-01-01T06:43:57+00:00",
+    "recovery_checked_at": "2027-01-01T15:56:41+00:00",
     "classification": {
       "desenhos": 29,
       "documentarios": 34,
@@ -3236,7 +3232,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2027-01-01T15:53:53+00:00",
+            "checked_at": "2027-01-01T15:56:42+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -3246,9 +3242,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-12-31T14:30:27+00:00",
-            "next_retry_at": "2027-01-01T14:30:27+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2027-01-01T15:56:42+00:00",
+            "next_retry_at": "2027-01-04T15:56:42+00:00",
             "last_result": "dns_error",
             "previous_result": "dns_error",
             "reason": "retry_window"
@@ -3282,7 +3278,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2027-01-01T15:53:53+00:00",
+            "checked_at": "2027-01-01T15:56:42+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -3292,9 +3288,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-12-31T14:30:27+00:00",
-            "next_retry_at": "2027-01-01T14:30:27+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2027-01-01T15:56:42+00:00",
+            "next_retry_at": "2027-01-04T15:56:42+00:00",
             "last_result": "dns_error",
             "previous_result": "dns_error",
             "reason": "retry_window"
@@ -3328,7 +3324,7 @@
           "authorization_status": "unknown",
           "availability_status": "dns_error",
           "validation": {
-            "checked_at": "2027-01-01T15:53:53+00:00",
+            "checked_at": "2027-01-01T15:56:42+00:00",
             "http_status": null,
             "final_url": null,
             "result": "dns_error",
@@ -3338,9 +3334,9 @@
           },
           "recovery": {
             "state": "retry_scheduled",
-            "attempt_count": 3,
-            "last_attempt_at": "2026-12-31T14:30:27+00:00",
-            "next_retry_at": "2027-01-01T14:30:27+00:00",
+            "attempt_count": 4,
+            "last_attempt_at": "2027-01-01T15:56:42+00:00",
+            "next_retry_at": "2027-01-04T15:56:42+00:00",
             "last_result": "dns_error",
             "previous_result": "dns_error",
             "reason": "retry_window"
@@ -13789,7 +13785,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2027-01-01T15:54:30+00:00",
+            "checked_at": "2027-01-01T15:56:42+00:00",
             "http_status": 206,
             "final_url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8",
             "result": "reachable_hls",
@@ -13799,9 +13795,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 5,
-            "last_attempt_at": "2026-12-25T14:54:23+00:00",
-            "next_retry_at": "2027-01-01T14:54:23+00:00",
+            "attempt_count": 6,
+            "last_attempt_at": "2027-01-01T15:56:42+00:00",
+            "next_retry_at": "2027-01-08T15:56:42+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -57134,7 +57130,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2027-01-01T06:43:57+00:00",
+    "checked_at": "2027-01-01T15:56:41+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
