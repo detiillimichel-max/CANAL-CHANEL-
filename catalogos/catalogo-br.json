@@ -30,19 +30,13 @@
     },
     "validation_checked_at": "2027-01-01T15:51:51+00:00",
     "recovery": {
-      "checked": 142,
-      "result_connection_error": 12,
-      "result_dns_error": 27,
-      "result_http_error": 38,
-      "result_not_found": 3,
-      "result_reachable_hls": 3,
-      "result_reachable_non_hls": 3,
-      "result_server_error": 4,
-      "result_timeout": 52,
-      "skipped_retry_window": 136,
-      "skipped_stable_hls": 177
+      "checked": 2,
+      "result_reachable_hls": 1,
+      "result_reachable_non_hls": 1,
+      "skipped_retry_window": 274,
+      "skipped_stable_hls": 179
     },
-    "recovery_checked_at": "2027-01-02T05:59:01+00:00",
+    "recovery_checked_at": "2027-01-02T13:34:12+00:00",
     "classification": {
       "agronegocio": 1,
       "desenhos": 5,
@@ -5853,7 +5847,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_non_hls",
           "validation": {
-            "checked_at": "2027-01-01T15:52:05+00:00",
+            "checked_at": "2027-01-02T13:34:12+00:00",
             "http_status": 200,
             "final_url": "https://play.redecinturaoverde.com.br/playlist.m3u8",
             "result": "reachable_non_hls",
@@ -5863,9 +5857,9 @@
           },
           "recovery": {
             "state": "non_hls_review",
-            "attempt_count": 6,
-            "last_attempt_at": "2026-12-26T12:54:17+00:00",
-            "next_retry_at": "2027-01-02T12:54:17+00:00",
+            "attempt_count": 7,
+            "last_attempt_at": "2027-01-02T13:34:12+00:00",
+            "next_retry_at": "2027-01-09T13:34:12+00:00",
             "last_result": "reachable_non_hls",
             "previous_result": "reachable_non_hls",
             "reason": "retry_window"
@@ -7504,7 +7498,7 @@
           "authorization_status": "unknown",
           "availability_status": "reachable_hls",
           "validation": {
-            "checked_at": "2027-01-01T15:52:10+00:00",
+            "checked_at": "2027-01-02T13:34:12+00:00",
             "http_status": 206,
             "final_url": "https://stmv1.srvsite.com/ely/ely/playlist.m3u8",
             "result": "reachable_hls",
@@ -7514,9 +7508,9 @@
           },
           "recovery": {
             "state": "stable_hls",
-            "attempt_count": 8,
-            "last_attempt_at": "2026-12-26T12:54:17+00:00",
-            "next_retry_at": "2027-01-02T12:54:17+00:00",
+            "attempt_count": 9,
+            "last_attempt_at": "2027-01-02T13:34:12+00:00",
+            "next_retry_at": "2027-01-09T13:34:12+00:00",
             "last_result": "reachable_hls",
             "previous_result": "reachable_hls",
             "reason": "scheduled_health_check"
@@ -31679,7 +31673,7 @@
     "geo_restrictions_bypassed": false
   },
   "recovery": {
-    "checked_at": "2027-01-02T05:59:01+00:00",
+    "checked_at": "2027-01-02T13:34:12+00:00",
     "policy": "retry_due_only_with_progressive_backoff",
     "workers": 5,
     "stable_hls_recheck_days": 7,
